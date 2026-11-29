@@ -2,6 +2,33 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-11-29
+
+- **[Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)** · HN · HN 新聞
+  - 為什麼爆紅：Tim Sweeney 對 AI 模型性能退化（Model Drift）的抨擊，引發了公眾對封閉源代碼模型決策透明度與穩定性的質疑。
+  - 架構亮點：資料不足。
+  - 安全風險：模型靜默降級可能導致依賴 AI 進行自動決策的系統出現邏輯錯誤或安全性災難，且缺乏可觀測性機制來偵測此類變更。
+
+- **[Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)** · HN · HN 新聞
+  - 為什麼爆紅：觸動了數位內容所有權的爭議神經，使用者對於購買後的數位內容無法離線下載感到恐慌，引發數位內容訂閱制與所有權的辯論。
+  - 架構亮點：資料不足。
+  - 安全風險：未見明顯風險；此為商業模式調整引發的消費者權益爭議。
+
+- **[Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer)** · GitHub · 其他
+  - 為什麼爆紅：Windows 11 使用者對於系統美化有極高需求，此工具填補了微軟原生系統缺乏自訂 Mica 與 Acrylic 透明效果深度設置的缺口。
+  - 架構亮點：利用 Win32 API 介入 DWM (Desktop Window Manager) 渲染進程，動態調整應用程式背景渲染層級。
+  - 安全風險：透過注入 DLL 或 Hook 系統渲染流程，可能導致系統穩定性下降、崩潰，或被惡意軟體利用作為隱藏進程的載體。
+
+- **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** · GitHub · Skills / Claude
+  - 為什麼爆紅：利用「前 Cursor 工程師」頭銜與 AI 程式碼生成熱潮，承諾直接產生「形式驗證過」且「生產就緒」的程式碼，直擊開發者痛點。
+  - 架構亮點：資料不足。
+  - 安全風險：生成的自動化程式碼可能存在隱蔽的邏輯漏洞或安全後門，若缺乏人工稽核，會導致嚴重的資安供應鏈風險。
+
+- **[Reukix/Reloc](https://github.com/Reukix/Reloc)** · GitHub · 其他
+  - 為什麼爆紅：解決了 iOS 開發者在測試地理位置相關應用時，需要真實移動設備或極端複雜的模擬器設置痛點，提供低延遲的存取方式。
+  - 架構亮點：透過 iAP2 / MFi-v3 協議與系統層級溝通，利用本地迴路（local loopback）注入 NMEA 格式位置數據，繞過標準模擬器限制。
+  - 安全風險：可能被用於偽造位置以規避地理圍欄限制、欺騙打卡軟體或進行電競作弊，涉及嚴重系統層級繞過風險。
+
 ## 2026-11-28
 
 - **[Michael Nielsen took down his book on neural nets](https://neuralnetworksanddeeplearning.com/)** · HN · HN 新聞
@@ -2642,30 +2669,3 @@
   - 為什麼爆紅：搭上 AI Agent 與多代理協作（Multi-player swarms）趨勢，提供開箱即用的架構框架，降低自動化開發門檻。
   - 架構亮點：整合自適應記憶、RAG 機制及多模型介面（Claude/Codex/Hermes），具備模組化的代理協作邏輯設計。
   - 安全風險：代理系統若對外部工具存取權限控管不當，可能引發非預期資源消耗或自動化指令濫用。
-
-- **[nvm-sh/nvm](https://github.com/nvm-sh/nvm)** · GitHub · 其他
-  - 為什麼爆紅：Node.js 開發者必備工具，用於切換多版本環境，解決相容性問題，具有極高的行業普及度。
-  - 架構亮點：採用 POSIX 相容的 Shell 腳本實現，不依賴額外運行環境，安裝配置簡單且具備高度可移植性。
-  - 安全風險：因需修改 Shell 環境變數（如 PATH），若腳本源碼遭劫持或惡意替換，可能導致系統級指令攔截風險。
-
-## 2026-09-06
-
-- **[anthropics/fermats-last-theorem](https://github.com/anthropics/fermats-last-theorem)** · GitHub · 其他
-  - 為什麼爆紅：由頂尖 AI 公司 Anthropic 發布，結合數學嚴謹驗證與 Lean 語言，展現 AI 在形式化驗證領域的突破潛力。
-  - 架構亮點：利用 Lean 形式化證明語言，將數學定理轉化為可由電腦驗證的邏輯證明流程。
-  - 安全風險：未見明顯風險
-
-- **[Actively exploited sandbox RCE in all Chromium versions](https://nvd.nist.gov/vuln/detail/cve-2026-85046)** · HN · HN 新聞
-  - 為什麼爆紅：涉及 Chromium 核心漏洞，且已被廣泛利用，對全球網頁瀏覽安全構成極大威脅，引起技術社群高度警戒。
-  - 架構亮點：沙盒 (Sandbox) 機制遭突破，導致遠端程式碼執行 (RCE)，顯示瀏覽器隔離層級存在邏輯缺陷。
-  - 安全風險：極高。攻擊者可利用此漏洞控制使用者瀏覽器，進行資料竊取、植入惡意軟體或進行進一步系統入侵。
-
-- **[yczz/oc-english](https://github.com/yczz/oc-english)** · GitHub · 其他
-  - 為什麼爆紅：將枯燥的語言學習結合遊戲化的「養成」要素，大幅降低學習門檻並提升使用者黏著度。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[2akouwu/reverify](https://github.com/2akouwu/reverify)** · GitHub · AI Agent
-  - 為什麼爆紅：針對 AI 常見的「幻覺」痛點，提出具體的驗證流程，透過確定性工具對抗機率模型的隨機性，引起開發者共鳴。
-  - 架構亮點：整合 MCP (Model Context Protocol) 伺服器與 CLI，將事實查核邏輯解耦至確定性系統中進行驗證。
-  - 安全風險：未見明顯風險
