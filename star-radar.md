@@ -2,6 +2,33 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-11-30
+
+- **[Banned from Google?](https://bannedfromgoogle.com/)** · HN · HN 新聞
+  - 為什麼爆紅：針對 Google 帳號無預警封禁的生存危機引發共鳴，討論平台依賴性及數位資產所有權的脆弱性。
+  - 架構亮點：資料不足
+  - 安全風險：此類網站若搜集遭封禁用戶的個資或敏感證據，需防範資訊被第三方惡意擷取或遭釣魚攻擊。
+
+- **[Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)** · HN · HN 新聞
+  - 為什麼爆紅：探討郵件服務營運背後的硬核成本與技術門檻，打破一般用戶對低價服務的認知迷思，引發架構與商業模式討論。
+  - 架構亮點：分析郵件代管的投遞穩定性、濫用防禦（Spam/Blacklist）及基礎設施維運成本對利潤的擠壓。
+  - 安全風險：未見明顯風險
+
+- **[Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager)** · GitHub · 開發工具
+  - 為什麼爆紅：跨裝置剪貼簿同步解決了多機作業的效率痛點，且為開源解決方案，較第三方雲端服務更受重視隱私者青睞。
+  - 架構亮點：資料不足
+  - 安全風險：剪貼簿內容可能包含密碼或金融資訊，若同步傳輸未嚴格加密或雲端儲存配置不當，存在截獲風險。
+
+- **[quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor)** · GitHub · 基礎設施
+  - 為什麼爆紅：PDF 編輯軟體常充斥訂閱制或廣告，開源且輕量的本機執行方案解決了用戶對免費工具的需求。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** · GitHub · 其他
+  - 為什麼爆紅：現代人對個資遭外洩與資料仲介濫用感到焦慮，自動化撤回請求（opt-out）的腳本切中隱私防禦需求。
+  - 架構亮點：資料不足
+  - 安全風險：自動化發送請求可能被惡意利用發送垃圾郵件，且腳本需處理用戶個資，若儲存不當有外洩隱憂。
+
 ## 2026-11-29
 
 - **[Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)** · HN · HN 新聞
@@ -2642,30 +2669,3 @@
   - 為什麼爆紅：AI 代理（Agent）開發者急需商業變現與增長能力，此庫將行銷策略轉化為 AI 可執行的指令邏輯，降低了技術人員跨足市場端的門檻。
   - 架構亮點：資料不足
   - 安全風險：生成的行銷文案或內容若未經審查，可能被濫用於惡意 SEO 或大規模垃圾訊息散佈。
-
-## 2026-09-07
-
-- **[pierrenade/short-video-generator-AI](https://github.com/pierrenade/short-video-generator-AI)** · GitHub · 媒體／創作
-  - 為什麼爆紅：捕捉社群媒體對自動化短影音生成的龐大市場需求，提供端到端的影音處理流水線，省去手動剪輯成本。
-  - 架構亮點：整合剪輯偵測、AI 翻譯、字幕生成與語音合成，提供模組化的 Python 處理流水線架構。
-  - 安全風險：若自動化爬取 YouTube 內容未經授權，可能觸發版權侵權風險或違反平台機器人使用政策。
-
-- **[Rion-Wu-tech/wechat-intelligence-hub](https://github.com/Rion-Wu-tech/wechat-intelligence-hub)** · GitHub · 開發工具
-  - 為什麼爆紅：解決封閉式通訊軟體資料提取難題，自動化整理社交歷史與機會追蹤，對職場與銷售領域具高度吸引力。
-  - 架構亮點：採用 Local-first 架構與唯讀 CLI 工具，透過本地處理與 AI 技能模組整合，保護隱私同時提升檢索效率。
-  - 安全風險：涉及微信通訊隱私數據之爬取與處理，違反平台服務條款，且本地端數據若加密不當存在外洩疑慮。
-
-- **[ashemag/human-atlas](https://github.com/ashemag/human-atlas)** · GitHub · 基礎設施
-  - 為什麼爆紅：視覺化與醫療教育數據的剛性需求，結合 3D 渲染技術，降低了解剖學資源獲取的門檻。
-  - 架構亮點：基於 TypeScript 開發，整合大量 3D 網格數據（BodyParts3D）並支援系統層次化顯示與互動搜尋。
-  - 安全風險：未見明顯風險。
-
-- **[herdrdev/herdr](https://github.com/herdrdev/herdr)** · GitHub · AI Agent
-  - 為什麼爆紅：針對 AI Agent 運行時（Runtime）進行效能優化，填補目前代理開發缺乏標準化底層環境的市場空缺。
-  - 架構亮點：使用 Rust 編寫，強調記憶體安全性與高併發處理能力，提供專為代理程式設計的隔離環境。
-  - 安全風險：作為運行時底層，若沙盒隔離機制不完整，可能允許惡意代碼從 Agent 環境滲透至宿主主機。
-
-- **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** · GitHub · AI Agent
-  - 為什麼爆紅：搭上 AI Agent 與多代理協作（Multi-player swarms）趨勢，提供開箱即用的架構框架，降低自動化開發門檻。
-  - 架構亮點：整合自適應記憶、RAG 機制及多模型介面（Claude/Codex/Hermes），具備模組化的代理協作邏輯設計。
-  - 安全風險：代理系統若對外部工具存取權限控管不當，可能引發非預期資源消耗或自動化指令濫用。
