@@ -2,6 +2,33 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-01
+
+- **[Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/)** · HN · HN 新聞
+  - 為什麼爆紅：反映串流媒體內容授權的不穩定性，實體媒體回歸象徵數位資產擁有權議題引起數位原住民的共鳴。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險。
+
+- **[Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)** · HN · HN 新聞
+  - 為什麼爆紅：量子運算威脅逼近，Anthropic 發布的研究針對晶格密碼學的安全性評估，觸發資安界對後量子密碼的焦慮。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險，但研究若指出晶格密碼演算法存在潛在弱點，可能影響當前金融與通訊加密標準的安全性。
+
+- **[hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager)** · GitHub · 其他
+  - 為什麼爆紅：資料不足
+  - 架構亮點：資料不足
+  - 安全風險：資料不足
+
+- **[readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound)** · GitHub · 其他
+  - 為什麼爆紅：滿足遊戲玩家需求，透過模擬層將 Xbox 遊戲畫質提升並強行支援 NVIDIA DLSS 與幀生成技術。
+  - 架構亮點：針對 Xbox Series 遊戲配置檔進行優化，以 Rust 實作相容層來攔截並重定向繪圖管線與 DLSS 指令。
+  - 安全風險：作為遊戲修改工具，可能觸發反作弊系統（Anti-Cheat）偵測，導致帳號封禁；需依賴用戶自備遊戲檔案有版權爭議。
+
+- **[QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver)** · GitHub · 其他
+  - 為什麼爆紅：名稱暗示與 NVIDIA 驅動程式底層互動相關，Rust 實作吸引了系統程式開發社群的極高關注。
+  - 架構亮點：資料不足
+  - 安全風險：涉及 GPU 核心層級驅動程式的存取，若處理不當可能導致系統崩潰（BSOD）或核心層級漏洞風險。
+
 ## 2026-11-30
 
 - **[Banned from Google?](https://bannedfromgoogle.com/)** · HN · HN 新聞
@@ -2644,28 +2671,3 @@
   - 為什麼爆紅：將語意描述自動轉換為 Blender 3D 與 Three.js 可視化輸出，實現從概念到網頁展示的自動化鏈條，極大提升原型設計效率。
   - 架構亮點：結合 Blender Python API 與 Three.js 模板，將 LLM 輸出序列化為 3D 資產參數與渲染腳本。
   - 安全風險：自動化生成的腳本若未經沙盒處理，執行時可能存在代碼注入風險，建議在隔離環境中運行生成的程式碼。
-
-- **[vinzdg/codenotch](https://github.com/vinzdg/codenotch)** · GitHub · 其他
-  - 為什麼爆紅：AI 工具訂閱制成本高昂，該應用提供直觀的即時監控介面，精準擊中開發者對「用量超額」的焦慮感。
-  - 架構亮點：原生 macOS 應用，透過 UI Overlay 或狀態列整合，監控各類 AI 服務 API 的計量數據。
-  - 安全風險：若需接入 API Key 以獲取監控數據，需確保金鑰儲存於 macOS Keychain，避免遭惡意軟體竊取。
-
-- **[Keep Our Servers Running](https://blog.archive.org/2026/09/01/keep-our-servers-running-your-recurring-donation-goes-3x-this-september/)** · HN · HN 新聞
-  - 為什麼爆紅：Internet Archive 的公益屬性引發社群共鳴，加上募資配對活動（3x）提供強大財務誘因，觸發了開發者與數位保存愛好者的支持。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)** · GitHub · AI Agent
-  - 為什麼爆紅：利用 DeepSeek 模型特性結合終端機開發工作流，透過 prefix-cache 優化解決長上下文計算成本，提升 coding agent 執行效率。
-  - 架構亮點：針對 DeepSeek 模型優化 prefix-cache 機制，實現狀態持久化，適合長期運行的終端任務。
-  - 安全風險：若 Agent 權限配置不當，長期運行的進程可能被惡意指令劫持，直接存取系統檔案或執行有害腳本。
-
-- **[blader/humanizer](https://github.com/blader/humanizer)** · GitHub · 其他
-  - 為什麼爆紅：企業與學術界對 AI 偵測器的反制需求激增，該工具針對性地解決了 AI 生成內容「過於工整」而易被識別的痛點。
-  - 架構亮點：資料不足
-  - 安全風險：可能被用於學術詐欺、偽造文件或規避審查系統，隱匿 AI 參與生成的事實。
-
-- **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** · GitHub · Skills / Claude
-  - 為什麼爆紅：AI 代理（Agent）開發者急需商業變現與增長能力，此庫將行銷策略轉化為 AI 可執行的指令邏輯，降低了技術人員跨足市場端的門檻。
-  - 架構亮點：資料不足
-  - 安全風險：生成的行銷文案或內容若未經審查，可能被濫用於惡意 SEO 或大規模垃圾訊息散佈。
