@@ -2,6 +2,33 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-03
+
+- **[Don't Trust People Who Talk Like This](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this)** · HN · HN 新聞
+  - 為什麼爆紅：透過分析人類語言模式與欺詐行為的關聯，觸及了 AI 時代社交工程與公眾對「溝通話術」警覺性提升的集體焦慮。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯技術風險，主要涉及社會工程學與心理操作，建議提高對操縱性語言模式的識別能力。
+
+- **[NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)** · HN · HN 新聞
+  - 為什麼爆紅：由美國國安局（NSA）發布的官方警示，標誌著抗量子密碼學從理論研究轉向國家級強制部署的關鍵轉折點，引發資安界關注。
+  - 架構亮點：資料不足
+  - 安全風險：過渡期面臨「Store Now, Decrypt Later」威脅，若過渡期間實作錯誤或密碼學演算法未及時更新，將直接暴露於量子計算解密風險。
+
+- **[beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next)** · GitHub · 開發工具
+  - 為什麼爆紅：Telegram 媒體備份與傳輸工具需求穩定，Rust 語言確保了高併發處理速度，且結合 TUI 提供更友善的操作體驗。
+  - 架構亮點：利用 Rust 的高效記憶體管理與非同步處理架構，優化 Telegram 大規模數據傳輸與斷點續傳能力，提供完整的 CLI 與 TUI 介面。
+  - 安全風險：需存取用戶 Telegram 帳號權限（API Token），若私鑰保管不當或軟體被植入後門，有導致帳號被竊取或歷史紀錄外洩風險。
+
+- **[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)** · GitHub · 其他
+  - 為什麼爆紅：解決了在 Windows x86 平台上運行 macOS 並獲得 GPU 加速的長期技術痛點，該需求在開發者與逆向工程社群中極高。
+  - 架構亮點：使用 Go 語言編寫，實作了對 Windows 虛擬化平台的 GPU 透傳與加速優化，專注於解決虛擬機內的圖形渲染瓶頸。
+  - 安全風險：涉及高度硬體底層呼叫與虛擬機跳脫技術，若被惡意映像檔利用，可能造成主機核心層級的安全漏洞風險。
+
+- **[sol1560/Captae](https://github.com/sol1560/Captae)** · GitHub · AI Agent
+  - 為什麼爆紅：結合媒體下載、圖書館管理與 AI 代理（MCP server）整合，滿足了開發者對「AI 驅動本地媒體庫」的高度自動化需求。
+  - 架構亮點：以 Rust 構建，具備跨平台支援，核心架構包含瀏覽器擴充功能與標準化 MCP 伺服器介面，便於 AI 助手控制媒體下載流程。
+  - 安全風險：自動下載工具若未經適當沙箱處理，可能因解析惡意媒體網址或處理第三方內容而導致遠端代碼執行或隱私洩漏。
+
 ## 2026-12-01
 
 - **[Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/)** · HN · HN 新聞
@@ -2644,30 +2671,3 @@
   - 為什麼爆紅：OpenAI 介入數學證明領域，結合計算資源與 AI 模型嘗試挑戰傳統數學難題，引發公眾對於 AI 是否能解決複雜科學問題的熱烈辯論。
   - 架構亮點：資料不足
   - 安全風險：未見明顯風險
-
-- **[Navier-Stokes – Tristan Buckmaster [pdf]](https://cims.nyu.edu/~tristanb/statement.pdf)** · HN · HN 新聞
-  - 為什麼爆紅：Navier-Stokes 方程是數學千禧年大獎問題，任何關於其解法的學術進展都會引發數學界與科學社群的高度關注。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[Albert-Weasker/niubigeo](https://github.com/Albert-Weasker/niubigeo)** · GitHub · 其他
-  - 為什麼爆紅：直接瞄準商業競爭情報與品牌監測需求，透過自動化分析提供決策洞察，滿足企業對快速獲取市場競爭數據的渴望。
-  - 架構亮點：資料不足
-  - 安全風險：可能涉及大規模爬取受保護的公開平台數據，面臨反爬蟲機制封鎖風險及潛在的數據隱私合規問題。
-
-- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** · GitHub · AI Agent
-  - 為什麼爆紅：針對長期、複雜任務設計，整合記憶、沙盒環境及子代理調度，填補了單一 AI 代理無法執行長時程規劃的技術缺口。
-  - 架構亮點：包含記憶儲存、工具與技能庫、訊息閘道及獨立沙盒環境，架構具備多層次任務分解與長期執行規劃能力。
-  - 安全風險：賦予 AI 代理在沙盒外執行複雜邏輯與工具呼叫的權限，若沙盒逃逸或執行權限配置不當，可能導致主機遭到攻擊。
-
-- **[microsoft/markitdown](https://github.com/microsoft/markitdown)** · GitHub · 媒體／創作
-  - 為什麼爆紅：解決了 LLM 處理複雜 Office 文件（如 Excel、PPT）格式的痛點，提供高度一致的 Markdown 輸出，降低 RAG 系統的資料清理成本。
-  - 架構亮點：模組化轉換引擎，利用 Python 整合多種文件解析庫，將二進位或封閉格式統一轉為 Markdown，便於文字模型索引。
-  - 安全風險：處理惡意或畸形文件檔時，底層解析庫可能存在溢位或注入攻擊風險，需注意輸入來源的安全性。
-
-## 2026-09-08
-
-- **[EverettFish/holo-card-studio](https://github.com/EverettFish/holo-card-studio)** · GitHub · 其他
-  - 為什麼爆紅：將語意描述自動轉換為 Blender 3D 與 Three.js 可視化輸出，實現從概念到網頁展示的自動化鏈條，極大提升原型設計效率。
-  - 架構亮點：結合 Blender Python API 與 Three.js 模板，將 LLM 輸出序列化為 3D 資產參數與渲染腳本。
-  - 安全風險：自動化生成的腳本若未經沙盒處理，執行時可能存在代碼注入風險，建議在隔離環境中運行生成的程式碼。
