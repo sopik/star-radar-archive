@@ -2,6 +2,33 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-04
+
+- **[Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)** · HN · HN 新聞
+  - 為什麼爆紅：針對後量子密碼學（PQC）的部署時間表給出了具體承諾，回應了學界與業界對量子電腦威脅加密協議的迫切焦慮。
+  - 架構亮點：全面導入抗量子密碼演算法（如 Kyber 等）至網路層協議，並優化了金鑰交換與簽章機制的現代化遷移方案。
+  - 安全風險：過渡期的混合加密實作若有瑕疵，可能引入側通道攻擊漏洞；此外，PQC 協議的計算負載可能增加對抗 DoS 攻擊的難度。
+
+- **[Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)** · HN · HN 新聞
+  - 為什麼爆紅：在 AI 主權與本地化數據隱私的意識抬頭下，由歐洲主導的開源模型滿足了企業對非美國技術依賴的避險需求。
+  - 架構亮點：9B 參數量的輕量化架構，針對歐盟語言環境進行訓練與優化，強調在本地硬體執行的效率。
+  - 安全風險：模型權重可能被惡意微調以傳播偏見內容，且供應鏈安全需確保模型訓練資料不包含受版權保護或敏感的歐盟公民個資。
+
+- **[lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem)** · GitHub · 其他
+  - 為什麼爆紅：項目描述缺失但獲得大量關注，推測與 Rust 生態下的高效能記憶體管理或特定底層系統優化技術相關。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** · GitHub · 其他
+  - 為什麼爆紅：跨平台執行 macOS 應用的需求長期存在，此工具提供 Windows 桌面整合體驗，滿足開發者與一般用戶對原生體驗的渴望。
+  - 架構亮點：資料不足
+  - 安全風險：透過虛擬化或轉譯層執行 macOS 二進位檔，可能存在權限提升漏洞，或被用於繞過 macOS 軟體的 DRM 安全檢查。
+
+- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** · GitHub · AI Agent
+  - 為什麼爆紅：解決了 AI Agents 執行 3D 建模時對輕量化與自動化的需求，Rust 實作的高效能與僅 1.2MB 的體積極具吸引力。
+  - 架構亮點：以 Rust 編寫的無頭（headless）B-rep 建模引擎，內建 CLI 介面並支援 MCP (Model Context Protocol) 標準。
+  - 安全風險：作為自動化 Agent 工具，若與未經授權的 LLM 對接，可能透過指令注入執行惡意的 3D 建模操作或耗盡系統資源。
+
 ## 2026-12-03
 
 - **[Don't Trust People Who Talk Like This](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this)** · HN · HN 新聞
@@ -2644,30 +2671,3 @@
   - 為什麼爆紅：觸發科技愛好者對 Apple 硬體產品線延伸的預期心理，利用「iPhone Duo」名稱引發關於摺疊機或雙螢幕裝置的傳聞聯想。
   - 架構亮點：資料不足。
   - 安全風險：易成為釣魚網頁素材，利用用戶對新產品的期待進行個資搜集或惡意連結投放。
-
-- **[Claude, change the “Add to Cart” button to blue](https://opusfived.dev/)** · HN · HN 新聞
-  - 為什麼爆紅：展示了 AI 代理人直接操作 UI 與 CSS 的實務演進，從文字對話進化到視覺介面即時修改，引發大眾對 UI 開發流程被取代的討論。
-  - 架構亮點：整合 LLM Agent 與前端 CSS 動態注入技術，能解析 UI 結構並實時編譯樣式更新，實現即時的視覺回饋迴圈。
-  - 安全風險：若開放未授權的 UI 修改權限，可能被用於網頁釣魚（Phishing）或篡改支付按鈕等詐騙行為。
-
-- **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** · GitHub · 媒體／創作
-  - 為什麼爆紅：滿足開發者對「乾淨視覺化」的需求，厭惡 Mermaid 等自動化圖表的冗餘雜訊，提供高品質、語意清晰的 SVG 替代方案。
-  - 架構亮點：純 HTML 與 SVG 實現，強調零陰影的簡潔設計模式，並針對 AI 視覺辨識與生成工具進行格式優化，提高輸出穩定度。
-  - 安全風險：未見明顯風險。
-
-- **[multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills)** · GitHub · Skills / Claude
-  - 為什麼爆紅：利用 Karpathy 在 AI 圈的指標性影響力，透過 CLAUDE.md 系統化修正 LLM 編碼邏輯錯誤，精準解決開發者使用 Claude Code 時的痛點。
-  - 架構亮點：透過 Prompt Engineering 與系統指令優化（System Instructions），針對 LLM 在程式碼生成的常見邏輯陷阱進行特徵化導引。
-  - 安全風險：若該設定檔誘導模型執行惡意程式碼片段，可能導致開發者環境受損；需審視 prompt 注入風險。
-
-## 2026-09-09
-
-- **[openai/NavierStokesAndEuler](https://github.com/openai/NavierStokesAndEuler)** · GitHub · 其他
-  - 為什麼爆紅：這是 OpenAI 對外展示其 AI 系統在形式化數學驗證領域能力的載體，結合「AI+數學證明」話題，具極高專業知名度。
-  - 架構亮點：使用 Lean 語言進行形式化驗證，確保數學證明過程可由電腦程序執行邏輯一致性檢查，降低傳統人工推導的誤差。
-  - 安全風險：未見明顯風險
-
-- **[On the Navier–Stokes Millennium Prize Problem](https://openai.com/index/navier-stokes-solution/)** · HN · HN 新聞
-  - 為什麼爆紅：OpenAI 介入數學證明領域，結合計算資源與 AI 模型嘗試挑戰傳統數學難題，引發公眾對於 AI 是否能解決複雜科學問題的熱烈辯論。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
