@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-05
+
+- **[Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/)** · HN · HN 新聞
+  - 為什麼爆紅：提出對 AI 時代知識生產的深刻反思，討論「知識債」概念如何影響人類認知與未來的思維基礎，引起知識份子的共鳴。
+  - 架構亮點：資料不足。
+  - 安全風險：未見明顯風險。
+
+- **[Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html)** · HN · HN 新聞
+  - 為什麼爆紅：觸發技術社群對 AI 安全能力的恐懼與好奇，探討 AI 是否能自動發現人類情報機構（NSA）層級的密碼學漏洞。
+  - 架構亮點：資料不足。
+  - 安全風險：可能引發大眾對於現有加密協議（如 ECC）在 AI 攻擊下脆弱性的過度恐慌，或暗示對國家級密碼分析能力的威脅。
+
+- **[Wangdev0/ebti](https://github.com/Wangdev0/ebti)** · GitHub · 其他
+  - 為什麼爆紅：將多平台（Solana、Robinhood 等）的交易事件標準化並整合，提供可驗證的證明機制，符合金融數據追蹤與審計的剛性需求。
+  - 架構亮點：事件引擎架構，將分散的金融行為轉化為統一格式紀錄，並內建可重新計算（Recomputable）的證明邏輯，確保數據完整性與合規性。
+  - 安全風險：若處理金融憑證或私鑰，存在資料洩漏風險；同時需防範對第三方 API 資料來源的偽造與篡改。
+
+- **[paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** · GitHub · 其他
+  - 為什麼爆紅：整理並漢化了高需求的無審查 NSFW AI 工具與模型，對中文社群具備高度實用性，填補了技術應用的灰色地帶資訊空缺。
+  - 架構亮點：資料不足。
+  - 安全風險：包含 NSFW 內容與繞過審查工具，可能涉及平台服務條款違規、生成有害內容風險，及潛在的惡意軟體下載鏈接風險。
+
+- **[luka0x12/Lyra](https://github.com/luka0x12/Lyra)** · GitHub · 其他
+  - 為什麼爆紅：展示了在消費級硬體（RTX 3060 Ti）上實現完整 LLM 訓練管線的可能性，降低了個人研究者進入大型語言模型訓練的門檻。
+  - 架構亮點：326M 參數的 Decoder-only Transformer。提供從預訓練（Pretraining）到 SFT（監督式微調）及推理的全流程實現，針對資源受限環境優化。
+  - 安全風險：未見明顯風險。
+
+- **[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)** · GitHub · 媒體／創作
+  - 為什麼爆紅：滿足開發者對乾淨設計的需求，排斥常見的 Mermaid 或陰影效果，提供純 HTML/SVG 的高品質圖表模板，適合直接嵌入技術文檔。
+  - 架構亮點：採用自包含（Self-contained）設計，僅使用 HTML 與 SVG。捨棄外部相依，強調無陰影的簡約風格，極大化渲染效能與可移植性。
+  - 安全風險：未見明顯風險。
+
 ## 2026-12-04
 
 - **[Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)** · HN · HN 新聞
@@ -2639,35 +2671,3 @@
   - 為什麼爆紅：提供具有視覺辨識度的手繪風格工具與雙語提示詞（Prompt），降低設計與內容創作的門檻。
   - 架構亮點：採用 HTML 為主的輕量化呈現方式，結合提示詞工程實現特定美術風格輸出。
   - 安全風險：未見明顯風險。
-
-- **[Edge0-AI/Edge0](https://github.com/Edge0-AI/Edge0)** · GitHub · 其他
-  - 為什麼爆紅：作為 Python 新專案獲得極高星數成長，具備 AI 領域的高度關注度與市場擴散潛力。
-  - 架構亮點：資料不足。
-  - 安全風險：未見明顯風險。
-
-- **[ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd)** · GitHub · Skills / Claude
-  - 為什麼爆紅：透過技術手段解決 AI 編碼助手回應過於冗長、重點不明的問題，精準對應開發者的「資訊焦慮」痛點。
-  - 架構亮點：作為一種針對輸出層的 Filter 或提示工程 Skill，優化 LLM 輸出的結構化與簡潔度。
-  - 安全風險：未見明顯風險。
-
-- **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** · GitHub · AI Agent
-  - 為什麼爆紅：結合 LLM 與金融自動交易，切中開發者對於 AI 代理自動化獲利的技術焦慮與高報酬期待。
-  - 架構亮點：採用多代理（Multi-Agents）協作框架，強調不同角色代理在金融決策流程中的分工。
-  - 安全風險：自動交易涉及實質資產，若缺乏嚴格的風控與 Sandbox 機制，模型幻覺可能導致嚴重財務損失。
-
-## 2026-09-10
-
-- **[donvito/codex-astra-luna-orchestrator](https://github.com/donvito/codex-astra-luna-orchestrator)** · GitHub · AI Agent
-  - 為什麼爆紅：回應了 AI 多代理人（Multi-agent）協作的趨勢，提供架構化的指揮與執行分離模式，便於複雜任務的分解與調度。
-  - 架構亮點：採用指揮官（Astra）與執行代理人（Luna）的分層架構，實作任務卸載與子代理人生命週期管理邏輯。
-  - 安全風險：多層代理協作易產生不可控的遞迴呼叫或 API 濫用，導致 Token 消耗過大或權限擴散。
-
-- **[sdli1995/dlssg_for_sm86](https://github.com/sdli1995/dlssg_for_sm86)** · GitHub · 資安
-  - 為什麼爆紅：破解硬體限制，讓 RTX 30 系列顯卡也能使用原本限定 40 系列的 DLSS 3.0 幀生成技術，解決玩家升級硬體的成本需求。
-  - 架構亮點：透過逆向工程劫持 NVIDIA 驅動層 API，強制啟用 SM86 架構不支援的幀生成模組（DLSS Frame Generation）。
-  - 安全風險：可能導致遊戲反作弊系統誤判、驅動程式衝突，或被植入惡意 DLL 劫持檔案。
-
-- **[iPhone Duo](https://www.apple.com/iphone-duo/)** · HN · HN 新聞
-  - 為什麼爆紅：觸發科技愛好者對 Apple 硬體產品線延伸的預期心理，利用「iPhone Duo」名稱引發關於摺疊機或雙螢幕裝置的傳聞聯想。
-  - 架構亮點：資料不足。
-  - 安全風險：易成為釣魚網頁素材，利用用戶對新產品的期待進行個資搜集或惡意連結投放。
