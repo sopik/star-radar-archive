@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-06
+
+- **[Owls in Towels](https://owlsintowels.org/)** · HN · HN 新聞
+  - 為什麼爆紅：憑藉幽默名稱與獨特內容引發社群好奇，屬典型的 Hacker News 類軟性資訊分享，並非技術規格導向。
+  - 架構亮點：資料不足。
+  - 安全風險：未見明顯風險。
+
+- **[Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)** · HN · HN 新聞
+  - 為什麼爆紅：AI 兩大巨頭 Anthropic 與 OpenAI 罕見聯合發布，涉及密碼學重大進展，引發技術圈對未來加密標準變動的猜測。
+  - 架構亮點：資料不足。
+  - 安全風險：未見明顯風險。
+
+- **[rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api)** · GitHub · 其他
+  - 為什麼爆紅：標榜 MIT 名義提供 Claude、GPT 等頂級模型免費 API 存取，對開發者與低成本 AI 應用具有極高吸引力。
+  - 架構亮點：資料不足。
+  - 安全風險：極高。極可能是釣魚項目，偽造 MIT 名義獲取用戶 API Key 或進行中間人攻擊，存在數據隱私與憑證竊取風險。
+
+- **[openai/mcpfs](https://github.com/openai/mcpfs)** · GitHub · AI Agent
+  - 為什麼爆紅：由 OpenAI 官方發布，針對 Model Context Protocol (MCP) 建立檔案系統工具，直接解決 LLM 在處理本機檔案互動時的格式對齊需求。
+  - 架構亮點：採用 Rust 編寫，強調記憶體安全與高性能，將本地檔案系統映射為 LLM 可讀取的標準化上下文介面。
+  - 安全風險：若權限控管不當，可能導致 LLM 產生幻覺時誤刪除檔案，或因 Prompt Injection 導致模型洩露敏感檔案路徑內容。
+
+- **[gamingwithhomie/larp](https://github.com/gamingwithhomie/larp)** · GitHub · 其他
+  - 為什麼爆紅：實現了 Xbox Series 平台至 Windows 的 D3D12 相容性層，解決了特定遊戲平台移植與跨平台遊玩的技術瓶頸。
+  - 架構亮點：使用 HLSL 語言編寫，專注於底層圖形 API 轉譯，將 Xbox 獨有的顯示邏輯轉換為 Windows 通用的 D3D12 介面。
+  - 安全風險：可能繞過遊戲平台的 DRM 與反作弊機制，若被用於遊戲外掛開發或未經授權的軟體移植，存在版權與合規風險。
+
+- **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** · GitHub · 資安
+  - 為什麼爆紅：提供自動化滲透測試工具，且支援模型無關（Model-agnostic）架構與自託管，降低了資安紅隊測試的門檻。
+  - 架構亮點：基於 Go 語言開發，支援模組化模型整合，強調提供基於證據的分析報告，屬於典型的自動化攻擊模擬框架。
+  - 安全風險：極高。該工具若遭惡意利用，可進行大規模自動化漏洞掃描與利用，極易被黑客用於攻擊基礎設施。
+
 ## 2026-12-05
 
 - **[Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/)** · HN · HN 新聞
@@ -2639,35 +2671,3 @@
   - 為什麼爆紅：結合 Blender 3D 與 AI 代理流程，實現了生成式 AI 在複雜 3D 場景上的自動化視覺創作，具視覺衝擊力。
   - 架構亮點：採用分層代理（Sub-agent）架構，透過 Critic 模式進行視覺品質回饋與疊代修正，強化生成輸出控制。
   - 安全風險：若結合惡意 Prompt 攻擊，可能自動化產生具有高度欺騙性的 3D 模擬影片。
-
-- **[Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer)** · GitHub · Skills / Claude
-  - 為什麼爆紅：將抽象概念轉化為專業解說影片，結合 Claude Code 等代理流程，實現了全自動化內容生產（生成式 AI + 動態影像）。
-  - 架構亮點：利用 Remotion 框架進行基於程式碼的動態繪圖，自動整合 TTS 語音生成、字幕與進度條功能。
-  - 安全風險：可能被濫用於大量生產深度偽造或誤導性的科普影片，造成惡意內容農場氾濫。
-
-- **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** · GitHub · 其他
-  - 為什麼爆紅：開發者常面臨無法評估硬體對模型推論的適配性，此工具提供一行指令即可識別適合本地運行的模型，降低入門門檻。
-  - 架構亮點：基於 Rust 語言編寫，具備高效能運算特徵；能偵測在地硬體配置並與模型參數需求進行自動化匹配。
-  - 安全風險：未見明顯風險
-
-- **[diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)** · GitHub · AI Agent
-  - 為什麼爆紅：聚合超過 352 個 AI 模型供應商且提供免費額度，並支援 Cursor 等主流開發工具，解決開發者需維護多個 API 金鑰與付費訂閱的痛點。
-  - 架構亮點：採用 quota-aware 自動後備機制；結合 RTK 與 Caveman 壓縮技術，可節省 15-95% Token 消耗；支援 MCP/A2A 協議。
-  - 安全風險：集中式代理架構，若後端 API 金鑰管理不當，恐導致敏感帳戶憑證外洩，且存在中間人數據側錄風險。
-
-## 2026-09-11
-
-- **[Shopify is moving from React Native back to Swift and Kotlin](https://shopify.engineering/back-to-native)** · HN · HN 新聞
-  - 為什麼爆紅：大型電商 Shopify 放棄跨平台框架轉回原生開發，引發開發者對「跨平台開發 vs 效能體驗」的長期辯論。
-  - 架構亮點：放棄 React Native 架構，全面重構為 Swift (iOS) 與 Kotlin (Android) 原生開發，旨在提升 UI 渲染效能。
-  - 安全風險：未見明顯風險。
-
-- **[Faizpi/bank-sampah](https://github.com/Faizpi/bank-sampah)** · GitHub · 其他
-  - 為什麼爆紅：具備極高的每日增長率，可能因其功能針對特定區域化或資源回收管理需求而快速聚集使用者。
-  - 架構亮點：資料不足。
-  - 安全風險：需關注原始碼中的個資處理與權限驗證邏輯，PHP 專案常見 SQL 注入與驗證漏洞。
-
-- **[yang0/handraw-style](https://github.com/yang0/handraw-style)** · GitHub · 其他
-  - 為什麼爆紅：提供具有視覺辨識度的手繪風格工具與雙語提示詞（Prompt），降低設計與內容創作的門檻。
-  - 架構亮點：採用 HTML 為主的輕量化呈現方式，結合提示詞工程實現特定美術風格輸出。
-  - 安全風險：未見明顯風險。
