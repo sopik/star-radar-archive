@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-07
+
+- **[LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)** · HN · HN 新聞
+  - 為什麼爆紅：點出 AI 產品設計中常見的交互漏洞（UI smells），針對當前 LLM 應用泛濫提供設計與除錯準則。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[seeARMS/keystone](https://github.com/seeARMS/keystone)** · GitHub · 其他
+  - 為什麼爆紅：滿足 UniFi Protect 用戶對於本地 AI 監控分析的剛性需求，實現無需雲端的智慧物件檢索。
+  - 架構亮點：以 Python 為核心，整合本機模型進行事件描述處理，提供 AI 驅動的搜尋與監控事件過濾架構。
+  - 安全風險：影像資料存取權限控管風險，若未妥善加密，監控影像恐遭未授權第三方截取或存取。
+
+- **[okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon)** · GitHub · AI Agent
+  - 為什麼爆紅：透過 MCP 協議將 AI 能力引入 3D 工作流，簡化了複雜的 Blender 腳本與場景編輯流程。
+  - 架構亮點：基於 MCP 協議框架設計，整合 LLM 進行 API 呼叫，實現自然語言控制 bpy Python 腳本。
+  - 安全風險：AI 執行的自動化腳本可能產生意外的破壞性操作或讀寫惡意檔案，需嚴格限制 Python 執行權限。
+
+- **[larpcity/larp](https://github.com/larpcity/larp)** · GitHub · 其他
+  - 為什麼爆紅：提供 Xbox Series 至 Windows 的 D3D12 相容層，解決了跨平台遊戲移植或模擬的技術門檻。
+  - 架構亮點：使用 HLSL 進行 shader 轉譯，實作底層圖形 API 橋接，達成跨平台硬體指令集的相容性。
+  - 安全風險：涉及逆向工程與模擬技術，可能侵犯遊戲平台原始碼權利，存在版權法規及潛在惡意程式碼植入風險。
+
+- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** · GitHub · 其他
+  - 為什麼爆紅：顯著降低大型模型微調的硬體需求，提升訓練速度，滿足開發者對本地化高效能運算的強烈需求。
+  - 架構亮點：透過優化算子（Triton/CUDA）重構反向傳播機制，大幅減少記憶體佔用並提升訓練吞吐量。
+  - 安全風險：本地執行 AI 模型可能因權限控管不當，導致模型路徑注入或敏感資料在訓練過程中洩漏。
+
+- **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** · GitHub · 其他
+  - 為什麼爆紅：作為加密貨幣領域的核心參考實作，持續吸引開發者關注區塊鏈技術演進與底層協議穩定性。
+  - 架構亮點：採用嚴謹的 C++ 架構，具備去中心化網路協議、UTXO 模型處理及高效的共識驗證引擎。
+  - 安全風險：因涉及大量金融交易，任何原始碼變更均具高風險，易成為惡意攻擊或漏洞利用的目標。
+
 ## 2026-12-06
 
 - **[Owls in Towels](https://owlsintowels.org/)** · HN · HN 新聞
@@ -2639,35 +2671,3 @@
   - 為什麼爆紅：針對現代遠端工作痛點，提供輕量化的「梗圖」溝通手段，具備極高的社群傳播性與娛樂價值。
   - 架構亮點：資料不足
   - 安全風險：未見明顯風險
-
-- **[zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill)** · GitHub · Skills / Claude
-  - 為什麼爆紅：精準切入 AI 輔助開發（如 Cursor/Cline）痛點，透過自動化工具鏈串接與知識庫路由，降低逆向工程與滲透測試的學習門檻。
-  - 架構亮點：AI 驅動路由架構，具備按需自舉（Bootstrapping）機制與可自我演進的知識庫系統。
-  - 安全風險：高度敏感，極易被用於開發恶意軟體或輔助未經授權的駭客行為，存在工具被惡意行為人濫用的風險。
-
-- **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** · GitHub · 其他
-  - 為什麼爆紅：結合 3D 視覺化與即時空間數據，以「間諜衛星」為切入點，呈現視覺衝擊強的技術演示，滿足開發者對地理空間智慧的好奇心。
-  - 架構亮點：利用 WebGL 或相關 3D 渲染技術在瀏覽器實現高擬真地球建模，整合即時空間數據流。
-  - 安全風險：可能整合敏感公開地理數據，存在被濫用進行目標定位監控的倫理隱憂。
-
-- **[github/spec-kit](https://github.com/github/spec-kit)** · GitHub · 其他
-  - 為什麼爆紅：GitHub 官方出品背書，且 Spec-Driven Development（規格驅動開發）是當前解決 LLM 生成程式碼一致性與驗證問題的熱門解方。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-## 2026-09-12
-
-- **[A misalignment of AI in mathematics](https://mathandai.org/)** · HN · HN 新聞
-  - 為什麼爆紅：探討數學領域中 AI 的不對齊問題，觸及學術與 AI 安全社群對「AI 邏輯正確性」與「幻覺」的根本性焦慮。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[jtydhr88/screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills)** · GitHub · Skills / Claude
-  - 為什麼爆紅：針對 AI 代理開發的腳本編寫技能集，滿足開發者提升 AI 對戲劇結構與敘事邏輯掌控能力的需求。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[achimala/dream-loop](https://github.com/achimala/dream-loop)** · GitHub · AI Agent
-  - 為什麼爆紅：結合 Blender 3D 與 AI 代理流程，實現了生成式 AI 在複雜 3D 場景上的自動化視覺創作，具視覺衝擊力。
-  - 架構亮點：採用分層代理（Sub-agent）架構，透過 Critic 模式進行視覺品質回饋與疊代修正，強化生成輸出控制。
-  - 安全風險：若結合惡意 Prompt 攻擊，可能自動化產生具有高度欺騙性的 3D 模擬影片。
