@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-08
+
+- **[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** · GitHub · 其他
+  - 為什麼爆紅：由 MiniMax 推出，針對大語言模型推理關鍵的 KV Cache 進行硬體級別加速與記憶體優化。
+  - 架構亮點：高效的 KV Cache 管理機制，利用 C++ 實現底層記憶體操作優化，提升模型並行處理效率。
+  - 安全風險：未見明顯風險，主要是底層效能最佳化工具，風險層面取決於整合此工具的模型系統。
+
+- **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** · GitHub · 其他
+  - 為什麼爆紅：資料不足
+  - 架構亮點：資料不足
+  - 安全風險：資料不足
+
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** · GitHub · AI Agent
+  - 為什麼爆紅：極致輕量化（1.2MB）的 Rust 重構，解決了傳統 Blender 運行 AI Agent 過於沈重的效能痛點。
+  - 架構亮點：基於 Rust 的純淨重構，整合 B-rep 建模引擎，並原生支援 MCP（Model Context Protocol）伺服器。
+  - 安全風險：作為自動化建模工具，若指令注入處理不當，可能導致惡意 AI 生成具危險性的 3D 模型實體。
+
+- **[jundot/omlx](https://github.com/jundot/omlx)** · GitHub · 其他
+  - 為什麼爆紅：針對 Apple Silicon 進行深度優化，讓 Mac 用戶能在桌面環境以高效率運行 LLM 推理。
+  - 架構亮點：採用連續批處理（Continuous Batching）技術與 SSD 緩存機制，針對 Apple M 系列晶片的架構優化。
+  - 安全風險：未見明顯風險，但若本地模型儲存空間未加密，可能導致敏感推理數據在磁碟中被側錄。
+
+- **[Infisical/infisical](https://github.com/Infisical/infisical)** · GitHub · AI Agent
+  - 為什麼爆紅：解決開發者在管理密鑰（Secrets）、憑證與 AI Agent 權限時的複雜性，提供統一化的開源資安託管解決方案。
+  - 架構亮點：模組化密鑰生命週期管理架構，支援自動化輪換與加密儲存，並具備針對 AI Agent 的訪問控制層。
+  - 安全風險：若部署配置錯誤，系統將成為攻擊者獲取全站敏感憑證的單點故障核心，需嚴格控管存取權限。
+
+- **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** · GitHub · 其他
+  - 為什麼爆紅：將衛星地理空間數據視覺化，滿足了使用者對「即時全域監控」的科技好奇心，且具備高震撼力的互動式 3D 介面。
+  - 架構亮點：利用瀏覽器進行 3D 渲染，整合即時開放地理空間數據庫，具備高擬真渲染引擎架構。
+  - 安全風險：可能引發隱私隱憂與國安敏感數據暴露風險，存在地理位置資訊被惡意濫用進行偵察的可能。
+
 ## 2026-12-07
 
 - **[LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)** · HN · HN 新聞
@@ -2639,35 +2671,3 @@
   - 為什麼爆紅：針對收費軟體 IDM 提供免費激活與維護功能，滿足使用者對於破解軟體工具的剛需，在非官方領域傳播速度極快。
   - 架構亮點：資料不足
   - 安全風險：屬破解類工具，可能捆綁惡意軟體、木馬或後門，嚴重危害使用者系統安全與隱私。
-
-- **[Colafornia/short-video-generator-AI](https://github.com/Colafornia/short-video-generator-AI)** · GitHub · 媒體／創作
-  - 為什麼爆紅：自動化處理「長片轉短影音」的痛點，結合高光偵測、翻譯與旁白，直接解決了短影音創作者的高成本負擔，具有極高的商業實作價值。
-  - 架構亮點：整合影片處理流水線，包括視訊片段分析、文字生成語音（TTS）及自動化字幕生成與語言轉換模組。
-  - 安全風險：可能產生涉及著作權風險的二次創作內容，並存在自動生成內容被濫用於傳播誤導資訊或垃圾訊息的可能。
-
-- **[asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)** · GitHub · 其他
-  - 為什麼爆紅：滿足技術人員對頂尖模型「黑箱」內部邏輯的好奇心，揭露系統級提示詞能幫助開發者理解模型的行為限制、安全邊界與各家 AI 廠商的調整策略。
-  - 架構亮點：資料不足
-  - 安全風險：洩露各類 AI 模型的系統指令集，可能降低廠商的安全防禦層（如 jailbreak 門檻降低），引發 Prompt 注入與濫用風險。
-
-- **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** · GitHub · AI Agent
-  - 為什麼爆紅：彙整了超過 100 個實用的 AI Agent 與 RAG 應用程式碼，降低開發者學習與構建 AI 產品的門檻，滿足當前技術社群對 AI 落地應用的強烈需求。
-  - 架構亮點：涵蓋模組化 Agent 架構、RAG 資料檢索流程設計，以及多種 AI 代理工作流的實作範本。
-  - 安全風險：若開發者直接部署範例而未對 Prompt 注入進行防護，可能導致 Agent 被惡意控制或資料外洩。
-
-## 2026-09-13
-
-- **[SpaceDudem/text-humanizer](https://github.com/SpaceDudem/text-humanizer)** · GitHub · 其他
-  - 為什麼爆紅：直接解決學生與創作者面對 AI 偵測器（Turnitin/GPTZero）的生存焦慮，技術對抗特性極具傳播力。
-  - 架構亮點：基於 NLP 模型處理與風格化轉換邏輯，旨在模擬人類寫作的隨機性與語法特徵。
-  - 安全風險：助長學術造假與內容農場濫用，嚴重干擾 AI 偵測機制的有效性與內容誠信。
-
-- **[sumimakito/Mac-Duo](https://github.com/sumimakito/Mac-Duo)** · GitHub · 其他
-  - 為什麼爆紅：將 iPhone 的 UI 特性（Duo effect）移植至 macOS，滿足 Apple 生態系用戶對介面一致性與視覺新奇感的追求。
-  - 架構亮點：利用 Swift 與 macOS 原生 API 進行系統級 UI 擴充與渲染效果模擬。
-  - 安全風險：涉及 macOS 底層 UI 注入，可能因 Apple 系統更新導致穩定性問題或權限衝突。
-
-- **[gazijarin/itsgiving](https://github.com/gazijarin/itsgiving)** · GitHub · 其他
-  - 為什麼爆紅：針對現代遠端工作痛點，提供輕量化的「梗圖」溝通手段，具備極高的社群傳播性與娛樂價值。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
