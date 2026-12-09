@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-09
+
+- **[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)** · HN · HN 新聞
+  - 為什麼爆紅：Google 發布的新一代 Gemini 模型，因其市場影響力與技術迭代速度引發開發者社群高度關注。
+  - 架構亮點：資料不足
+  - 安全風險：大規模模型通常面臨提示詞注入與偏見輸出風險，需視其邊緣運算安全防護而定。
+
+- **[sai2fast/zword](https://github.com/sai2fast/zword)** · GitHub · 其他
+  - 為什麼爆紅：利用 AI 進行高效逆向工程，能大幅壓縮安全研究員與開發者分析二進位檔案的時間。
+  - 架構亮點：核心使用 Rust 編寫，具備高效記憶體管理；主打「以原始位元組為依據」的反編譯邏輯。
+  - 安全風險：該工具可用於自動化挖掘軟體漏洞，亦可能被惡意攻擊者用於拆解軟體邏輯以竊取敏感算法。
+
+- **[xikhar/pixelcore](https://github.com/xikhar/pixelcore)** · GitHub · Skills / Claude
+  - 為什麼爆紅：簡化了像素藝術遊戲與動畫的創作過程，降低了遊戲開發領域的藝術資產門檻。
+  - 架構亮點：作為 Agent Skill 架構設計，允許 AI 模組直接與遊戲引擎對接執行繪圖任務。
+  - 安全風險：若與執行環境未隔離，此類生成式插件可能執行惡意腳本，導致宿主環境遭攻擊。
+
+- **[RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading)** · GitHub · 其他
+  - 為什麼爆紅：結合 LLM（Claude）與金融交易的趨勢，滿足投資者對 AI 自動化分析與獲利工具的熱衷。
+  - 架構亮點：資料不足
+  - 安全風險：高風險。AI 若遭惡意篡改或產生幻覺，恐導致自動化交易策略執行錯誤而造成實質資產損失。
+
+- **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** · GitHub · 其他
+  - 為什麼爆紅：「從零開始」的實戰教學路徑符合學習者快速進入 AI 工程領域的需求，降低了理論門檻。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** · GitHub · AI Agent
+  - 為什麼爆紅：標榜多代理人協作與自適應記憶，切中當前開發者對複雜自動化工作流與系統整合的剛性需求。
+  - 架構亮點：支援多模型整合（Claude/Codex/Hermes）、向量資料庫 RAG 與聯邦式運算架構，具備自我學習能力。
+  - 安全風險：多代理人協作涉及權限隔離問題，若權限控管不足，代理人間的惡意指令注入風險較高。
+
 ## 2026-12-08
 
 - **[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** · GitHub · 其他
@@ -2639,35 +2671,3 @@
   - 為什麼爆紅：主打「最終會刪除」的極簡化語言學習體驗，利用現代人對數位減法與即時對話式學習的需求。
   - 架構亮點：資料不足
   - 安全風險：未見明顯風險
-
-- **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** · GitHub · AI Agent
-  - 為什麼爆紅：結合 AI 代理（Agent）自動化交易的市場熱點，降低散戶參與高階量化交易的技術門檻。
-  - 架構亮點：資料不足
-  - 安全風險：自動化金融交易風險極高，若演算法存在邏輯漏洞或遭惡意操縱，可能導致財務資產嚴重損失。
-
-- **[yuliskov/SmartTube](https://github.com/yuliskov/SmartTube)** · GitHub · 其他
-  - 為什麼爆紅：提供無廣告、自訂界面與播放控制的 Android TV 體驗，滿足使用者對官方 YouTube 應用的強烈痛點需求。
-  - 架構亮點：基於 Android 平台的原生 Java 實作，整合了針對媒體串流的最佳化控制邏輯，繞過官方受限的 UI 限制。
-  - 安全風險：涉及規避第三方平台服務條款與廣告機制，存在潛在的帳號封禁風險及依賴第三方 API 的不穩定性。
-
-- **[huggingface/transformers](https://github.com/huggingface/transformers)** · GitHub · 其他
-  - 為什麼爆紅：作為機器學習領域的業界標準庫，幾乎所有現代 AI 模型訓練與推論皆依賴此框架，維持極高的開發者黏著度與生態地位。
-  - 架構亮點：高度模組化的 Transformer 架構實作，統一了跨模組（文本、視覺、音訊）的 API 介面，並支援高效能的分散式訓練與模型壓縮技術。
-  - 安全風險：因支援從遠端下載權重，若模型來源未經審核，可能隱含惡意代碼注入或後門攻擊風險。
-
-## 2026-09-14
-
-- **[rizqinrr/viserys-agent](https://github.com/rizqinrr/viserys-agent)** · GitHub · AI Agent
-  - 為什麼爆紅：短期內吸引大量關注，可能源於其作為新興 AI Agent 專案在社群媒體的推廣，或因其解決特定場景自動化的潛力而引起開發者興趣。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[Why is Google still serving dodgy ads?](https://www.atomic14.com/2026/09/13/why-is-google-still-serving-dodgy-ads)** · HN · HN 新聞
-  - 為什麼爆紅：觸及大眾對於 Google 搜尋體驗惡化、廣告審核機制失效以及垃圾廣告氾濫的普遍不滿，引發對數位生態品質下降的共鳴。
-  - 架構亮點：資料不足
-  - 安全風險：文章中提到的 dodgy ads 可能連結至釣魚網站或惡意軟件下載點，對未加防備的點擊者構成資安威脅。
-
-- **[angusdevgo/IDM_Pro_Tool](https://github.com/angusdevgo/IDM_Pro_Tool)** · GitHub · 資安
-  - 為什麼爆紅：針對收費軟體 IDM 提供免費激活與維護功能，滿足使用者對於破解軟體工具的剛需，在非官方領域傳播速度極快。
-  - 架構亮點：資料不足
-  - 安全風險：屬破解類工具，可能捆綁惡意軟體、木馬或後門，嚴重危害使用者系統安全與隱私。
