@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-10
+
+- **[The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)** · HN · HN 新聞
+  - 為什麼爆紅：隱私議題與情報機構監控始終是技術界的敏感神經，該標題直指監控與加密博弈，極易觸發關於數位主權的公共討論。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)** · GitHub · 其他
+  - 為什麼爆紅：結合了金融量化交易的熱門需求與面試準備，提供具體的數學公式與實作程式碼，實用性高且易於快速變現或轉職。
+  - 架構亮點：整理了一套結構化的數學函數庫，針對交易策略進行數學建模與測試，強調演算法執行的數學正確性與邏輯驗證。
+  - 安全風險：提供的策略若被濫用於高風險投機或自動化刷單，可能違反交易所合規條款或導致嚴重的金融資產損失。
+
+- **[Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron)** · GitHub · 其他
+  - 為什麼爆紅：作為新興 AI 工具專案，因名稱與領域觸及神經網路底層實作，引發開發者社群對於自動化編碼或神經運算潛力的預期。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** · GitHub · 其他
+  - 為什麼爆紅：標榜在 Android 裝置上實現 iOS 環境，滿足了極客對於跨平台技術突破的好奇心，具備強烈的技術挑戰話題性。
+  - 架構亮點：利用 C++ 進行底層虛擬化與系統掛鉤，模擬 iOS API 層級，試圖在非原生硬體上運行 Apple 專有系統架構。
+  - 安全風險：透過非法手段模擬封閉系統，可能涉及破解與繞過硬體信任鏈，用戶設備面臨惡意軟體注入與數據盜取的嚴重風險。
+
+- **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** · GitHub · AI Agent
+  - 為什麼爆紅：AI Agent 的記憶體持久化與學習能力是當前技術熱點，解決了現有 LLM 應用在長期上下文與經驗積累上的痛點。
+  - 架構亮點：採用類似人類大腦的回顧式記憶處理機制，透過向量檢索與強化學習，實現 Agent 的動態行為調適與長期知識儲存。
+  - 安全風險：Agent 的長期記憶可能包含敏感的個人資訊或機密數據，若缺乏嚴格的隔離與加密機制，存在隱私外洩風險。
+
+- **[elastic/elasticsearch](https://github.com/elastic/elasticsearch)** · GitHub · 其他
+  - 為什麼爆紅：作為搜尋引擎領域的長青指標，其穩定性與生態系使其成為處理海量數據與日誌分析的行業基準，長期保持穩定關注度。
+  - 架構亮點：基於 Lucene 的分散式架構，支援即時索引、水平擴充與 RESTful API，並具備強大的分片與複寫機制。
+  - 安全風險：若配置不當（如未開啟授權或暴露在公網），極易成為被自動化攻擊掃描並刪除數據、勒索的目標。
+
 ## 2026-12-09
 
 - **[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)** · HN · HN 新聞
@@ -2639,35 +2671,3 @@
   - 為什麼爆紅：結合硬體工藝（電子紙）與軟體創意，將 AI 識別技術轉化為復古藝術品，擊中硬體愛好者與創客的審美偏好。
   - 架構亮點：整合音訊採樣分析（鳥鳴辨識）與繪圖生成演算法，將產出推送到低功耗電子紙顯示器，系統架構簡潔且具備低功耗特性。
   - 安全風險：未見明顯風險，主要為邊緣運算裝置的隱私問題，需確保麥克風僅在特定功能下啟動。
-
-- **[JustVugg/colibri](https://github.com/JustVugg/colibri)** · GitHub · 其他
-  - 為什麼爆紅：降低大語言模型硬體門檻，透過磁碟串流技術讓消費級設備也能運行大規模 MoE 模型。
-  - 架構亮點：採用 C 語言編寫的極簡引擎，核心亮點為「專家層（Experts）」按需即時從磁碟讀取，有效突破記憶體容量瓶頸。
-  - 安全風險：未見明顯風險，但大規模模型本地執行可能被用於生成惡意內容，且需確保模型權重來源的完整性與合法性。
-
-- **[localsend/localsend](https://github.com/localsend/localsend)** · GitHub · 其他
-  - 為什麼爆紅：解決了不同作業系統（Windows/macOS/Linux/iOS/Android）間跨平台檔案傳輸的痛點，且完全開源無廣告。
-  - 架構亮點：採用區域網路內的 HTTP 傳輸協定，無需伺服器中轉，並使用 Flutter/Dart 達成跨平台 UI 的一致性。
-  - 安全風險：若區域網路不安全（如公共 Wi-Fi），傳輸過程可能遭受攔截或中間人攻擊，需依賴使用者手動確認裝置信任。
-
-- **[ruvnet/RuView](https://github.com/ruvnet/RuView)** · GitHub · 其他
-  - 為什麼爆紅：利用現有 WiFi 訊號實現空間感知與生命體徵監測，無需攝影鏡頭，滿足了隱私保護下的監控需求。
-  - 架構亮點：透過 WiFi 通訊協定的訊號干擾與反射（CSI）進行空間建模，並結合 Rust 的記憶體安全與高效特性進行即時運算。
-  - 安全風險：可能遭濫用於未經授權的牆後偵測或人員軌跡追蹤，存在嚴重隱私外洩與穿牆監控的倫理風險。
-
-## 2026-09-15
-
-- **[yifanzhang-pro/recurrent-looped-tranformer](https://github.com/yifanzhang-pro/recurrent-looped-tranformer)** · GitHub · 其他
-  - 為什麼爆紅：針對現有 Transformer 在長序列處理上的效能限制，提出迴圈式改良方案，吸引學術界與效能優化工程師關注。
-  - 架構亮點：引入迴圈機制於 Transformer 結構中，旨在提升模型處理長文本的記憶效率與運算效能。
-  - 安全風險：未見明顯風險
-
-- **[kruzovic7/ai-data-extractor](https://github.com/kruzovic7/ai-data-extractor)** · GitHub · 開發工具
-  - 為什麼爆紅：解決了 AI 工程師在多種編程助理（Cursor、Aider等）間轉換時，難以匯出與管理過往聊天紀錄的痛點。
-  - 架構亮點：支援多源頭數據解析，針對主流 AI 助理的本地 Chat History 格式進行正規化與萃取。
-  - 安全風險：聊天紀錄可能包含敏感原始碼或 API 金鑰，匯出工具若處理不當，可能導致企業內部機密外洩。
-
-- **[Chuloo/mural](https://github.com/Chuloo/mural)** · GitHub · 其他
-  - 為什麼爆紅：主打「最終會刪除」的極簡化語言學習體驗，利用現代人對數位減法與即時對話式學習的需求。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
