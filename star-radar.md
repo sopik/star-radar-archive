@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-11
+
+- **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** · GitHub · AI Agent
+  - 為什麼爆紅：結合了 AI 代理技能與 WebGL2 即時渲染，實現了無需 SDK 即可運行的複雜 Live2D 互動，針對 VTuber 與數位人領域具吸引力。
+  - 架構亮點：利用 WebGL2 實現零 SDK 渲染，整合了本機 ARKit 52 臉部追蹤與 Physics3 物理模擬系統。
+  - 安全風險：本機臉部追蹤數據若處理不當可能導致隱私外洩，且該模組若被惡意注入，可能透過 WebGL 漏洞攻擊瀏覽器。
+
+- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** · GitHub · 其他
+  - 為什麼爆紅：Xbox 與 Windows 平台間的技術壁壘一直很高，此相容層實現了跨平台執行，對於遊戲開發與轉譯技術社群具有極高研究價值。
+  - 架構亮點：基於 HLSL 編寫的 D3D12 高效能相容層，專注於底層繪圖指令轉譯與效能優化。
+  - 安全風險：轉譯層可能被用於規避遊戲反作弊機制，或透過 API 鉤子（Hooking）劫持系統行程。
+
+- **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** · GitHub · 其他
+  - 為什麼爆紅：滿足用戶對於「無審查」AI 的高度需求，且透過自動化流程（安裝、調校）解決了在地端部屬 AI 的複雜門檻。
+  - 架構亮點：基於 Ollama 封裝，整合自動化環境檢測與裝置效能基準測試，實現一鍵式模型調適與部署。
+  - 安全風險：缺乏審查機制可能導致生成有害、非法或仇恨內容，且模型權重來源若未經嚴格校驗，存在惡意程式植入隱憂。
+
+- **[JustVugg/colibri](https://github.com/JustVugg/colibri)** · GitHub · 其他
+  - 為什麼爆紅：解決了超大型 MoE 模型對 VRAM 的嚴苛要求，讓個人硬體能運行企業級規模模型，顯著降低推論門檻。
+  - 架構亮點：採用分層推論架構，透過 CUDA/Vulkan 實現異質記憶體卸載：熱權重駐留 GPU、溫權重放記憶體、冷權重串流讀取 NVMe。
+  - 安全風險：未見明顯風險
+
+- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** · GitHub · AI Agent
+  - 為什麼爆紅：整合地緣政治、物流及市場數據的即時儀表板，填補了開源界對結構化全球情報監控工具的市場空白。
+  - 架構亮點：提供整合 MCP（Model Context Protocol）伺服器架構，支援即時 REST API 串接與多維度風險資料聚合。
+  - 安全風險：若 API 來源遭污染，可能輸出錯誤的市場或地緣政治情報，進而誤導高風險決策。
+
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** · GitHub · AI Agent
+  - 為什麼爆紅：NousResearch 在社群中具高度技術影響力，其開發的自主代理框架能隨用戶交互而自我演進，吸引了追求長期自動化效能的開發者關注。
+  - 架構亮點：資料不足
+  - 安全風險：自主代理具備系統存取與執行能力，若無沙盒限制，恐導致任意程式碼執行或敏感檔案遭竊取。
+
 ## 2026-12-10
 
 - **[The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/)** · HN · HN 新聞
@@ -2639,35 +2671,3 @@
   - 為什麼爆紅：AI 影片生成技術迭代極快，提供結構化的學習路徑與工具集，解決開發者與創作者的技術獲取焦慮。
   - 架構亮點：資料不足
   - 安全風險：未見明顯風險
-
-- **[zjwzcx/Awesome-Astra-Embodied-AI](https://github.com/zjwzcx/Awesome-Astra-Embodied-AI)** · GitHub · 其他
-  - 為什麼爆紅：結合熱門的具身智慧（Embodied AI）與前瞻性的 GPT-6 Astra 技術，吸引學界與機器人領域關注。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[danny-avila/LibreChat](https://github.com/danny-avila/LibreChat)** · GitHub · AI Agent
-  - 為什麼爆紅：作為開源界的 ChatGPT 強力替代品，具備多模型路由（MCP）、AI Agent 與多人權限管理，滿足企業級私有部署需求。
-  - 架構亮點：採用 Node.js/TypeScript 架構，支援 OpenAI、Anthropic 等多模型 API 聚合與 LangChain 工作流整合。
-  - 安全風險：支援多用戶權限與外掛系統，若部署配置不當，可能導致 API 金鑰洩漏或未授權的敏感資料存取。
-
-- **[earendil-works/pi](https://github.com/earendil-works/pi)** · GitHub · AI Agent
-  - 為什麼爆紅：提供整合型 Agent 工具套件，並包含開發者常用的 TUI 與 CLI 介面，降低構建 AI 自動化流程的門檻。
-  - 架構亮點：統一化 LLM API 介面、內建 Agent 循環控制邏輯、支援 CLI 互動與終端使用者介面。
-  - 安全風險：自動化編碼代理若無嚴格沙箱隔離，可能執行惡意指令或誤刪本地檔案。
-
-## 2026-09-16
-
-- **[ai-sucks-butt/ai-sucks-butt](https://github.com/ai-sucks-butt/ai-sucks-butt)** · GitHub · 其他
-  - 為什麼爆紅：作為社群迷因（Meme）專案，凝聚了對當前 AI 過度炒作（Hype）不滿的使用者情緒，產生共鳴。
-  - 架構亮點：資料不足。
-  - 安全風險：未見明顯風險，主要是網路虛擬標籤與群體意見表達的象徵性行為。
-
-- **[Introducing System One Models and Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev)** · HN · HN 新聞
-  - 為什麼爆紅：標榜「系統一（System One）」模型架構，試圖解決大模型在即時推理任務上的瓶頸與效能問題。
-  - 架構亮點：資料不足。
-  - 安全風險：未見明顯風險，但新穎的 AI 架構若未經廣泛安全驗證，可能存在難以預測的決策偏差或提示詞注入漏洞。
-
-- **[Show HN: An e-ink frame that hears birds and draws them as 1800s illustrations](https://github.com/arnegiacomo/fugleramme)** · HN · HN 新聞
-  - 為什麼爆紅：結合硬體工藝（電子紙）與軟體創意，將 AI 識別技術轉化為復古藝術品，擊中硬體愛好者與創客的審美偏好。
-  - 架構亮點：整合音訊採樣分析（鳥鳴辨識）與繪圖生成演算法，將產出推送到低功耗電子紙顯示器，系統架構簡潔且具備低功耗特性。
-  - 安全風險：未見明顯風險，主要為邊緣運算裝置的隱私問題，需確保麥克風僅在特定功能下啟動。
