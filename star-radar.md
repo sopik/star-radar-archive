@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-12
+
+- **[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)** · HN · HN 新聞
+  - 為什麼爆紅：作为 OpenAI 的最新模型版本发布，引发技术界对模型能力迭代、推理性能及对现行开发范式影响的广泛讨论。
+  - 架構亮點：资料不足
+  - 安全風險：高性能模型若未具备足够的对齐机制，可能生成高风险内容或被恶意操纵以进行自动化网络攻击。
+
+- **[RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)** · GitHub · 其他
+  - 為什麼爆紅：在 AI API 成本高昂的背景下，汇集大量经过验证的免费模型与高配额请求方案，精准命中开发者与创业者的降本需求。
+  - 架構亮點：汇编与筛选了 89 个验证过的 API 提供商，建立了一套标准化的免费模型接入清单与请求量化评估架构。
+  - 安全風險：整合大量第三方 API 来源存在数据私隐风险，且部分免额来源可能包含追踪脚本或短期诱导性质的滥用风险。
+
+- **[anshpay/simbox](https://github.com/anshpay/simbox)** · GitHub · 其他
+  - 為什麼爆紅：实现了在 Linux 上以接近原生速度运行 Apple 生态系统，且无需 macOS 硬件，对开发者而言具备极高的测试便利性与成本优势。
+  - 架構亮點：采用零 VM（Zero-VM）技术方案，针对 iOS/macOS 模拟器进行轻量化部署，并优化了 KVM 以实现极速唤醒性能。
+  - 安全風險：绕过 Apple 的硬件生态限制可能触及版权协议，且对系统内核的深入干预可能引发潜在的系统稳定性与安全漏洞。
+
+- **[QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** · GitHub · 其他
+  - 為什麼爆紅：依托 Qwen 模型系列的官方背书，解决 AI 在前端绘图及向量图形生成任务中的痛点，符合当前对多模态生成精确性的强烈需求。
+  - 架構亮點：资料不足
+  - 安全風險：未见明显风险
+
+- **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** · GitHub · AI Agent
+  - 為什麼爆紅：提供一站式接入多平台（微信、飞书、Discord 等）的 AI 代理解决方案，极大降低了在不同即时通讯工具中部署智能助手的门槛。
+  - 架構亮點：支持工作流编排与插件系统，广泛集成 Dify、n8n 等主流 AI 开发平台及多种 LLM 模型，架构具备高度可插拔性与跨平台统一接口。
+  - 安全風險：在企业 IM 中集成 AI 存在极高的敏感资料外泄风险；若未做好请求过滤与鉴权，可能导致聊天记录被第三方 AI 服务读取。
+
+- **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** · GitHub · Skills / Claude
+  - 為什麼爆紅：由「数字生命卡兹克」主导，整合了超过 40 个针对 Claude Code 等主流 AI 开发工具的高级代理（Agent）技能，直接满足了开发者自动化编程的需求。
+  - 架構亮點：模组化 Agent 框架设计，支援多模型协作（Agent-cast），包含针对文件分析、存储管理及特定开发场景（如 AI 热点分析）的专用功能单元。
+  - 安全風險：因涉及大量外部模型交互与代码执行权限，若 Agent 的沙箱隔离机制不严，可能面临恶意代码注入或敏感文件泄露风险。
+
 ## 2026-12-11
 
 - **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** · GitHub · AI Agent
@@ -2637,37 +2669,5 @@
 
 - **[TheoLeeCJ/openjev](https://github.com/TheoLeeCJ/openjev)** · GitHub · 其他
   - 為什麼爆紅：切中硬體發燒友痛點，試圖將原本高門檻的 Jev 模型或系統部署於消費級顯卡（如 RTX 3090），降低高性能 AI 的運行成本。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast)** · GitHub · 其他
-  - 為什麼爆紅：滿足大眾對網頁自動化工具極致速度的需求，針對 browser-use 流程進行了效能優化，在處理大量網頁交互時顯著減少等待時間。
-  - 架構亮點：資料不足
-  - 安全風險：高度自動化瀏覽器行為可能被用於機器人攻擊、網頁爬取規避或未經授權的自動化交互，存在違反服務條款風險。
-
-- **[supabase/supabase](https://github.com/supabase/supabase)** · GitHub · 其他
-  - 為什麼爆紅：作為開源界的 PostgreSQL 首選後端平台，整合了身份驗證、資料庫即服務與即時 API，大幅簡化了全端應用的開發流程。
-  - 架構亮點：基於 PostgreSQL 之上的擴充架構，透過 GoTrue 提供權限控管，並利用 PostgREST 將 DB 直接轉為 REST/GraphQL API。
-  - 安全風險：Row Level Security (RLS) 配置錯誤易導致資料洩漏，此外 API 層的過度開放若未嚴格控管策略，恐引發資料庫暴露風險。
-
-- **[anthropics/claude-code](https://github.com/anthropics/claude-code)** · GitHub · Skills / Claude
-  - 為什麼爆紅：由 Claude 原廠推出，直接整合於終端機，降低了 AI 輔助開發的門檻與上下文切換成本，滿足開發者對自動化處理 Git 與代碼維護的需求。
-  - 架構亮點：以 Agentic AI 為核心，深度綁定開發環境 CLI，能解析完整代碼庫，具備自主執行任務與調用工具的能力。
-  - 安全風險：授權 AI 修改代碼可能導致敏感資訊外洩或注入惡意代碼，且 Agent 若具備執行權限，可能遭濫用進行非預期的系統操作。
-
-## 2026-09-17
-
-- **[Training a 4B model to produce 81% faster query plans than Postgres](https://rohanbansal.com/qorl)** · HN · HN 新聞
-  - 為什麼爆紅：證實了針對性訓練的小型模型（4B）在特定領域（資料庫查詢最佳化）能超越通用型資料庫演算法的效能，具有指標意義。
-  - 架構亮點：利用 4B 參數輕量模型進行查詢計劃（Query Plan）預測與優化，針對 Postgres 查詢效能進行針對性調優。
-  - 安全風險：模型預測若出現錯誤或邊緣案例，可能導致查詢執行失敗或產生邏輯錯誤的資料存取路徑。
-
-- **[agentverse-os/AgentVerse-OS](https://github.com/agentverse-os/AgentVerse-OS)** · GitHub · AI Agent
-  - 為什麼爆紅：將伺服器轉化為個人化雲端作業系統，透過 Tailscale 內網穿透確保安全性，滿足開發者對 AI 隱私隔離的需求。
-  - 架構亮點：Rust 編寫的核心服務、Svelte 前端、整合 Tailscale 安全存取、容器化工作區管理。
-  - 安全風險：雖透過 Tailscale 限制入口，但若 OS 層級漏洞被利用，攻擊者可接管整個伺服器權限。
-
-- **[eternityspring/reelbench-skills](https://github.com/eternityspring/reelbench-skills)** · GitHub · Skills / Claude
-  - 為什麼爆紅：AI 影片生成技術迭代極快，提供結構化的學習路徑與工具集，解決開發者與創作者的技術獲取焦慮。
   - 架構亮點：資料不足
   - 安全風險：未見明顯風險
