@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-13
+
+- **[How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)** · HN · HN 新聞
+  - 為什麼爆紅：以專業視角深入剖析外交官的決策模式，在當前複雜的地緣政治背景下提供稀缺的高層次觀察。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險。
+
+- **[shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3)** · GitHub · 媒體／創作
+  - 為什麼爆紅：開源影片生成技術引入即時互動與編碼驅動遊戲控制，推進 AI 影片應用層的邊界。
+  - 架構亮點：資料不足
+  - 安全風險：生成高品質偽造影像的能力可能被濫用於製造誤導性視覺內容。
+
+- **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** · GitHub · 其他
+  - 為什麼爆紅：實現本機端高效生成完整歌曲，低延遲串流效能讓音樂生成進入即時應用領域。
+  - 架構亮點：結合 2B 語言模型、DiT 與音訊解碼器，並針對 MLX、PyTorch/vLLM 與 C++ 進行優化。
+  - 安全風險：可能遭濫用生成未經授權的版權音樂或深偽（Deepfake）語音內容。
+
+- **[anomalyco/tear](https://github.com/anomalyco/tear)** · GitHub · 其他
+  - 為什麼爆紅：針對測試自動化痛點提供確定性模擬（Deterministic Simulation），解決測試 flaky 問題，受到工程團隊青睞。
+  - 架構亮點：基於確定性模型與模型驅動測試（Model-based testing），確保模擬環境與測試邏輯的一致性。
+  - 安全風險：未見明顯風險。
+
+- **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** · GitHub · 其他
+  - 為什麼爆紅：聚合跨平台成人內容與強大離線功能，精準對接市場對於隱私與便捷瀏覽的需求。
+  - 架構亮點：整合式架構設計，包含跨平台 UI、高效搜尋引擎及本地緩存與內容加密機制。
+  - 安全風險：涉及灰色地帶內容的法律風險，且用戶端數據隱私安全性高度依賴開發者實作的加密程度。
+
+- **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** · GitHub · AI Agent
+  - 為什麼爆紅：提供企業級 AI 代理開發的開源替代方案，滿足開發者對數據隱私與高度客製化的剛性需求。
+  - 架構亮點：模組化設計，支援多種 AI 模型、代理程式框架及外部工具的無縫接入，具備高可擴展性。
+  - 安全風險：因支援自託管，若部署配置不當可能導致敏感資料外洩或權限控管漏洞。
+
 ## 2026-12-12
 
 - **[GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)** · HN · HN 新聞
@@ -2639,35 +2671,3 @@
   - 為什麼爆紅：實現 AI 模型本地化部署，讓一般硬體（如 RTX 3090）即可執行語義判斷，切中開源社群對隱私與效能的渴望。
   - 架構亮點：針對家用硬體優化，實現輕量化且獨立運作的語義模型推理架構。
   - 安全風險：未見明顯風險，但本地運行大型模型若無良好記憶體控管，可能導致系統資源耗盡。
-
-- **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** · GitHub · AI Agent
-  - 為什麼爆紅：背靠阿里巴巴大規模實戰驗證，解決傳統 Code Review 的效率瓶頸，精準的規則檢查深具吸引力。
-  - 架構亮點：混合式架構，結合確定性 pipeline 與 LLM Agent，實現行級別（line-level）的精確程式碼評註。
-  - 安全風險：整合外部 LLM API 時若傳輸敏感程式碼片段，存在隱私外洩風險；規則引擎錯誤可能導致誤報或漏報。
-
-- **[cline/cline](https://github.com/cline/cline)** · GitHub · AI Agent
-  - 為什麼爆紅：提供完整的自治式編碼體驗，將 AI Agent 直接嵌入 IDE 或 CLI，大幅提升開發者的開發效率。
-  - 架構亮點：模組化架構設計，同時支援 SDK、IDE 擴充套件及 CLI 三種接入模式，具備高擴充性。
-  - 安全風險：AI 自動執行程式碼具備高度權限，若未嚴格隔離執行環境，可能遭惡意指令注入或意外刪除系統檔案。
-
-- **[n8n-io/n8n](https://github.com/n8n-io/n8n)** · GitHub · 其他
-  - 為什麼爆紅：結合視覺化流程編排與 AI 原生功能，滿足企業自動化需求且支援私有化部署，降低導入門檻。
-  - 架構亮點：採用節點式架構，支援 400+ API 整合，結合 TypeScript 允許插入自定義程式碼執行複雜邏輯。
-  - 安全風險：因支援私有化部署，若權限控管不當或 API 金鑰管理鬆散，易成為內部資料外洩的攻擊向量。
-
-## 2026-09-18
-
-- **[Fujitsu launches made-in-Japan next-generation CPU FUJITSU-MONAKA](https://global.fujitsu/en-global/pr/news/2026/09/14-02)** · HN · HN 新聞
-  - 為什麼爆紅：在 ARM 架構崛起背景下，富士通推出強調高效能與國產血統的「MONAKA」處理器，引發針對 HPC 與資料中心硬體自主化的技術討論。
-  - 架構亮點：採用 ARM 架構，專為高效能計算（HPC）設計，強調低功耗與卓越的計算吞吐量，意圖挑戰主流伺服器晶片市場。
-  - 安全風險：硬體供應鏈透明度與韌體級安全性評估，涉及國家級基礎設施部署，需面對供應鏈與側通道攻擊的安全挑戰。
-
-- **[tamaratran/fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction)** · GitHub · Skills / Claude
-  - 為什麼爆紅：針對 Claude Code 的脈絡壓縮（compaction）效率痛點提供優化方案，透過快速請求決定決策取捨，解決長對話導致的效率衰減問題。
-  - 架構亮點：將工具呼叫與結果評分邏輯集中化，透過單次快速請求決定保留與裁減內容，確保重要資訊不遺失並優化 token 使用。
-  - 安全風險：若壓縮過程中裁減邏輯出現漏洞，可能導致 AI 失去關鍵的程式安全上下文，進而產出含有安全瑕疵的錯誤代碼。
-
-- **[TheoLeeCJ/openjev](https://github.com/TheoLeeCJ/openjev)** · GitHub · 其他
-  - 為什麼爆紅：切中硬體發燒友痛點，試圖將原本高門檻的 Jev 模型或系統部署於消費級顯卡（如 RTX 3090），降低高性能 AI 的運行成本。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
