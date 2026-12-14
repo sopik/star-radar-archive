@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-14
+
+- **[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)** · HN · HN 新聞
+  - 為什麼爆紅：AI 展示了其在逆向工程與密碼破解方面的潛力，成功繞過業界廣泛使用的 HDCP 2.x 數位版權保護。
+  - 架構亮點：利用大規模提取的洩漏金鑰進行分析，AI 展現了處理硬體密碼學逆向工程的自動化能力。
+  - 安全風險：此方法直接侵蝕數位影音內容保護機制，可能導致受著作權保護的內容遭大規模非法複製。
+
+- **[petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)** · GitHub · 其他
+  - 為什麼爆紅：將複雜的 3D 動畫美學轉化為可復用的 C++ 代碼，降低了開發者製作高品質視覺特效的門檻。
+  - 架構亮點：包含大規模樣式庫與長片案例，利用 C++ 實作複雜渲染流程，結構化封裝動態場景風格。
+  - 安全風險：未見明顯風險
+
+- **[facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain)** · GitHub · 其他
+  - 為什麼爆紅：首個跨模態神經影像基底模型，將 EEG、fMRI 等多元資料統一處理，對醫學影像分析具革命意義。
+  - 架構亮點：多模態學習架構，將多種腦波與神經影像數據轉化為統一的表徵空間，支援跨感測器數據遷移。
+  - 安全風險：醫療影像數據的隱私保護與去識別化挑戰，若遭濫用可能導致高度敏感的個人大腦數據外洩。
+
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** · GitHub · 其他
+  - 為什麼爆紅：系統程式語言強調零不安全操作（Zero unsafe）及值語意，吸引追求極致記憶體安全與編譯器效率的開發者。
+  - 架構亮點：採用強型別效果系統（Typed effects）、值語意與自託管編譯器，旨在透過語言層面消除記憶體漏洞。
+  - 安全風險：新生語言的編譯器若存在邏輯缺陷，可能導致底層記憶體管理出現未預期的行為。
+
+- **[AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)** · GitHub · 其他
+  - 為什麼爆紅：解決了終端用戶面對繁雜 LLM 模型與供應商時，無法快速確認硬體兼容性的痛點。
+  - 架構亮點：以 Rust 編寫，具備高效能跨平台檢測能力，能自動掃描本地硬體並匹配適用模型。
+  - 安全風險：未見明顯風險
+
+- **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** · GitHub · 資安
+  - 為什麼爆紅：自動化滲透測試需求大，且能執行真實攻擊以驗證弱點，對 DevOps 流程具備高吸引力。
+  - 架構亮點：整合源碼分析與自動化攻擊執行引擎，能針對 API 與 Web 應用主動驗證安全性。
+  - 安全風險：可能被用於未經授權的惡意滲透，自動化攻擊若缺乏嚴格隔離，恐導致目標系統崩潰或數據遺失。
+
 ## 2026-12-13
 
 - **[How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)** · HN · HN 新聞
@@ -2639,35 +2671,3 @@
   - 為什麼爆紅：名稱與近期 AI 領域討論的決策模型連結，短期內因技術關注度與社群討論效應導致爆紅。
   - 架構亮點：資料不足。
   - 安全風險：未見明顯風險。
-
-- **[robbietilton/Compositor](https://github.com/robbietilton/Compositor)** · GitHub · 其他
-  - 為什麼爆紅：針對 Mac 用戶市場，以原生 Swift 效能挑戰 Adobe Photoshop 的壟斷地位，吸引尋求輕量化與高效工具的社群。
-  - 架構亮點：使用 Swift 原生開發，預計深度整合 macOS Metal 或 Core Image 以達到高性能圖形運算。
-  - 安全風險：未見明顯風險，主要需確保其匯入/匯出檔案格式的解析安全性，防止惡意圖形檔導致緩衝區溢位。
-
-- **[rustfs/rustfs](https://github.com/rustfs/rustfs)** · GitHub · 基礎設施
-  - 為什麼爆紅：利用 Rust 語言的記憶體安全與高效能特性，提供與 S3 相容的儲存方案，且能無縫銜接現有 MinIO/Ceph 環境。
-  - 架構亮點：S3 相容架構，支援資料遷移與多平台共存，強調 Rust 實作帶來的併發效能優勢。
-  - 安全風險：儲存系統若權限配置不當，可能導致大規模資料外洩；需關注 Rust 實作中 unsafe block 的潛在漏洞。
-
-- **[Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)** · GitHub · AI Agent
-  - 為什麼爆紅：解決開發者在 AI 輔助編碼中常見的規格不一致問題，透過標準化定義提升自動化編碼的準確率與開發效率。
-  - 架構亮點：專注於規範驅動開發（SDD），旨在為 AI Agent 提供結構化的溝通與需求規格介面。
-  - 安全風險：若規格定義檔案被惡意注入，可能導致 AI 自動生成的程式碼包含後門或執行危險路徑。
-
-## 2026-09-19
-
-- **[jarrodwatts/jev-trader](https://github.com/jarrodwatts/jev-trader)** · GitHub · AI Agent
-  - 為什麼爆紅：將 AI 決策模型與區塊鏈高頻交易（Monad 區塊）結合，滿足自動化量化交易的市場熱點。
-  - 架構亮點：基於區塊觸發事件的交易執行引擎，將 AI Agent 決策即時同步至 Kuru MON-USDC 市場。
-  - 安全風險：交易類 Agent 風險極高，AI 模型決策失誤可能導致瞬間資產歸零；私鑰管理不當則面臨直接盜竊風險。
-
-- **[mcncarl/jianying-headless](https://github.com/mcncarl/jianying-headless)** · GitHub · 媒體／創作
-  - 為什麼爆紅：將繁瑣的剪映影音編輯流程無頭化（headless），實現自動化剪輯與導出，極大提升影音生產效率。
-  - 架構亮點：逆向封裝剪映專案格式，實現本地隔離環境下的影音編輯與自動化操作串接。
-  - 安全風險：依賴逆向技術，若剪映版本更新調整資料結構，可能導致軟體失效，且未獲官方授權存在合規隱憂。
-
-- **[TheoLeeCJ/SemIf](https://github.com/TheoLeeCJ/SemIf)** · GitHub · 其他
-  - 為什麼爆紅：實現 AI 模型本地化部署，讓一般硬體（如 RTX 3090）即可執行語義判斷，切中開源社群對隱私與效能的渴望。
-  - 架構亮點：針對家用硬體優化，實現輕量化且獨立運作的語義模型推理架構。
-  - 安全風險：未見明顯風險，但本地運行大型模型若無良好記憶體控管，可能導致系統資源耗盡。
