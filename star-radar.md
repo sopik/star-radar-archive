@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-16
+
+- **[maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax)** · GitHub · 其他
+  - 為什麼爆紅：運用深度學習模型一鍵將靜態圖轉為動態視覺，提供符合社群媒體需求的 2.5D 高幀率特效，低成本產出高品質短影音。
+  - 架構亮點：支援 Nano Banana 3 原生 RGBA 層處理，採用 SSIM 驗證的像素嫁接技術，並優化多執行緒渲染效能以達到 60fps 輸出。
+  - 安全風險：未見明顯風險，但若模型被用於製作虛假人物動態素材，可能被用於網路釣魚或社交工程詐騙。
+
+- **[warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec)** · GitHub · 其他
+  - 為什麼爆紅：業界對軟體供應鏈安全性與標準化需求增加，透過宣告式規範統一軟體工廠流程，能大幅降低 DevOps 管理複雜度。
+  - 架構亮點：採用宣告式（Declarative）架構，旨在定義軟體建構與發佈流程的標準介面，強調環境一致性與自動化編排。
+  - 安全風險：若規範定義的供應鏈配置被篡改，可能導致下游軟體建構過程中被植入惡意後門，影響整個軟體生態系統。
+
+- **[Skydive](https://openai.com/index/meet-skydive/)** · HN · HN 新聞
+  - 為什麼爆紅：OpenAI 官方推出的重磅產品，代表 AI 代理（Agent）進入深度系統整合時代，具備極高的市場與技術指標意義。
+  - 架構亮點：資料不足
+  - 安全風險：具備深層系統交互權限，存在資料隱私外洩與誤執行高風險系統指令的潛在隱患，需嚴謹的安全邊界設定。
+
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** · GitHub · AI Agent
+  - 為什麼爆紅：作為 OpenAI Skydive 的開源替代品，提供跨模型的語音與螢幕代理功能，滿足用戶對本地化、可控 AI 代理的需求。
+  - 架構亮點：模組化架構設計，支援接入多種 LLM 與 VLM，實現 macOS 原生螢幕捕捉與即時語音轉譯的交互閉環。
+  - 安全風險：具備 macOS 全螢幕與語音存取權限，若模型被誘導執行敏感操作，可能導致用戶隱私資料外洩或系統被自動化指令惡意竄改。
+
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** · GitHub · Skills / Claude
+  - 為什麼爆紅：將繁瑣的影音剪輯轉化為 HTML 程式碼編寫，結合 AI 自動化，降低專業影像創作門檻，符合 AI 影音編輯的趨勢潮流。
+  - 架構亮點：結合 Claude Code 與 Codex 模型，將 HTML 作為影視場景描述語言，並整合 HeyGen 的渲染管線實現影片自動化生成。
+  - 安全風險：AI 自動生成內容可能產生 Deepfake 偽造影音，且處理腳本若包含惡意程式碼注入，可能在渲染環境中執行非法指令。
+
+- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** · GitHub · 其他
+  - 為什麼爆紅：提供極致低延遲的 Android 螢幕鏡像與控制，且無需 Root，解決了開發者與一般使用者遠端操控手機的強烈剛需。
+  - 架構亮點：透過 ADB 通訊協定運作，在主機端運行伺服器執行檔，採用 H.264/H.265 硬體編碼串流，具備高效的螢幕擷取與渲染機制。
+  - 安全風險：因具備螢幕控制權限，若 ADB 連線未經加密且暴露於公開網路，存在被未授權第三方遠端操控裝置或側錄螢幕的潛在風險。
+
 ## 2026-12-14
 
 - **[AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/)** · HN · HN 新聞
@@ -2639,35 +2671,3 @@
   - 為什麼爆紅：利用 Apple Silicon 的 MLX 框架達成極致效能，極短決策延遲滿足了對即時性有嚴苛要求的小型決策模型需求。
   - 架構亮點：原生 MLX 運行時，捨棄 PyTorch 與雲端依賴，針對決策模型實現 7-14ms 的極速推理。
   - 安全風險：若模型權重未經數位簽章驗證，存在被植入後門以操控決策邏輯的風險。
-
-- **[zai-org/ZCode](https://github.com/zai-org/ZCode)** · GitHub · AI Agent
-  - 為什麼爆紅：受惠於 AI Coding Agent 賽道的爆發，專注於提供可擴充的編碼框架，吸引追求自動化開發流程的工程師。
-  - 架構亮點：模組化設計的 AI 編碼代理工具（Agent Harness），強調可擴充性與對異質開發環境的適應能力。
-  - 安全風險：自動化編碼工具若權限管控不當，可能執行惡意程式碼或意外修改專案環境配置。
-
-- **[docling-project/docling](https://github.com/docling-project/docling)** · GitHub · 基礎設施
-  - 為什麼爆紅：解決了 GenAI 開發中最痛苦的文件解析與清洗問題，將複雜的非結構化數據轉化為模型友善格式，切中當前剛需。
-  - 架構亮點：提供 PDF 到多種格式（JSON/Markdown/Text）的轉換管道，針對 AI 訓練與 RAG 場景進行優化。
-  - 安全風險：若用戶提交含有敏感內容的 PDF，在解析流程中若未做去識別化處理，可能造成隱私洩露。
-
-- **[ruanyf/weekly](https://github.com/ruanyf/weekly)** · GitHub · 其他
-  - 為什麼爆紅：長期累積的華語技術圈影響力，內容涵蓋廣泛且具備高度選文品味，成為開發者獲取資訊的指標性知識庫。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-## 2026-09-20
-
-- **[I built non-autoregressive decision models with RL a year ago](https://laya.convaiinnovations.com/)** · HN · HN 新聞
-  - 為什麼爆紅：探討非自迴歸（non-autoregressive）決策模型在強化學習（RL）的應用，提供超越現有 LLM 主流路徑的技術思路。
-  - 架構亮點：採用非自迴歸模型架構，相較傳統自迴歸模型，在決策速度與推理效率上有顯著差異。
-  - 安全風險：若強化學習獎勵函數設計不當，模型可能出現不可預測的決策行為，引發安全疑慮。
-
-- **[AI-generated posters don’t have to be horrible](https://john.hartnup.uk/2026/06/07/ai-event-posters.html)** · HN · HN 新聞
-  - 為什麼爆紅：直擊 AI 生成內容「品質低劣」的痛點，提供具體的優化實踐指南，引發關於設計專業與 AI 生成邊界的討論。
-  - 架構亮點：資料不足。
-  - 安全風險：未見明顯風險。
-
-- **[NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)** · GitHub · 其他
-  - 為什麼爆紅：名稱與近期 AI 領域討論的決策模型連結，短期內因技術關注度與社群討論效應導致爆紅。
-  - 架構亮點：資料不足。
-  - 安全風險：未見明顯風險。
