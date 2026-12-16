@@ -4,6 +4,36 @@
 
 ## 2026-12-16
 
+- **[lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)** · GitHub · 其他
+  - 為什麼爆紅：該專案對應 iOS 零時差漏洞揭露事件，開發者社群因其觸及 Apple 底層安全防護而受到高度關注。
+  - 架構亮點：資料不足。
+  - 安全風險：屬於惡意漏洞利用代碼（Exploit），直接下載或執行可能導致裝置權限被繞過，存在極大安全與穩定性風險。
+
+- **[saadkamal/opensky](https://github.com/saadkamal/opensky)** · GitHub · 媒體／創作
+  - 為什麼爆紅：提供跨平台桌面控制的開源替代方案，且支援離線運作（Ollama/Whisper），滿足用戶對隱私保護及自由替換 AI 模型的渴望。
+  - 架構亮點：支援多模態輸入（語音/文字），可靈活整合雲端（ChatGPT/Gemini）或本地模型（Ollama）進行桌面協作控制。
+  - 安全風險：授予桌面控制權限的 AI 代理若遭惡意指令注入或提示詞注入（Prompt Injection），可能導致惡意程式執行或敏感資料外洩。
+
+- **[Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g)** · HN · HN 新聞
+  - 為什麼爆紅：涉及 iOS 高嚴重等級漏洞的零時差公開披露，且背後存在研究員與廠商溝通失能的爭議，引發對系統安全性與揭露政策的討論。
+  - 架構亮點：資料不足。
+  - 安全風險：公開發布零時差攻擊代碼意味著攻擊者可直接利用該漏洞對未更新的 iOS 裝置進行攻擊，具有高度威脅性。
+
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · GitHub · AI Agent
+  - 為什麼爆紅：紅隊測試自動化是安全圈熱點，將攻擊鏈自動化能大幅降低滲透測試門檻，符合自動化駭客工具的市場需求。
+  - 架構亮點：自主執行紅隊攻擊流程的代理架構，具備自動決策能力以執行滲透測試任務。
+  - 安全風險：工具極易被濫用於惡意攻擊，若缺乏適當的授權驗證機制，可能成為攻擊者對未授權目標進行自動化掃描的利器。
+
+- **[NandhaKishorM/laya](https://github.com/NandhaKishorM/laya)** · GitHub · 其他
+  - 為什麼爆紅：標榜非自回歸（Non-autoregressive）決策引擎，強調單次前向傳遞即可完成判斷，解決了傳統 LLM 推論延遲問題。
+  - 架構亮點：採用非自回歸架構，內建路由機制可根據請求自動選擇檢查點，支援多語言輸入並進行 typed choice 與決策評分。
+  - 安全風險：決策邏輯若缺乏足夠的約束或邊界驗證，可能導致自動化決策系統做出偏差性或不安全的指令輸出。
+
+- **[mattpocock/skills](https://github.com/mattpocock/skills)** · GitHub · Skills / Claude
+  - 為什麼爆紅：由知名技術教育者 Matt Pocock 發布，將其個人 AI Agent 運作的技能集開源，吸引尋求工程師級自動化方案的開發者關注。
+  - 架構亮點：資料不足。
+  - 安全風險：因包含個人 .agents 設定檔，若用戶直接複製使用，可能誤將個人私鑰、API Keys 或敏感系統路徑暴露於執行環境中。
+
 - **[maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax)** · GitHub · 其他
   - 為什麼爆紅：運用深度學習模型一鍵將靜態圖轉為動態視覺，提供符合社群媒體需求的 2.5D 高幀率特效，低成本產出高品質短影音。
   - 架構亮點：支援 Nano Banana 3 原生 RGBA 層處理，採用 SSIM 驗證的像素嫁接技術，並優化多執行緒渲染效能以達到 60fps 輸出。
@@ -2639,35 +2669,3 @@
   - 為什麼爆紅：利用 iOS 18+ 的系統特性實現免越獄的 Apple Wallet 客製化，滿足用戶對個性化顯示與 UI 調整的需求。
   - 架構亮點：利用 Apple Wallet 的 PKPass 格式標準與 iOS 公開 API，繞過系統限制實現 UI 客製化，無需修改系統底層。
   - 安全風險：濫用可能導致 Wallet 應用詐騙，或在非授權平台上生成偽造憑證，存在被 Apple 封鎖接口的風險。
-
-- **[jaredpalmer/kev](https://github.com/jaredpalmer/kev)** · GitHub · 其他
-  - 為什麼爆紅：主打基於 Qwen 3.5 的輕量化決策模型，降低了個人微調與部署專屬決策模型的技術門檻，符合當前在地化 AI 的趨勢。
-  - 架構亮點：基於輕量級架構設計，專注於決策推理任務，支援在邊緣設備或個人硬體環境下進行微調與執行。
-  - 安全風險：模型訓練若使用未經清洗的數據可能引入偏見，且本地部署時若缺乏輸出過濾機制，可能引導用戶做出不當決策。
-
-- **[anthropics/financial-services](https://github.com/anthropics/financial-services)** · GitHub · 其他
-  - 為什麼爆紅：由 Anthropic 官方發布，針對金融垂直領域的 AI 應用框架，市場對大廠級別的金融合規與自動化解決方案關注度極高。
-  - 架構亮點：資料不足
-  - 安全風險：涉及高度監管的金融數據，若模型產生幻覺或數據處理未隔離，可能導致合規違規或重大財務決策錯誤。
-
-- **[paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** · GitHub · 其他
-  - 為什麼爆紅：數位轉型需求強勁，提供開源、自託管的高效文檔索引與存檔解決方案，解決企業與個人處理大量紙本檔案的痛點。
-  - 架構亮點：基於 Python 開發，整合 OCR（如 Tesseract）與機器學習分類引擎，具備強大的全文搜尋與自動化標籤歸檔功能。
-  - 安全風險：因涉及高敏感私人或商業文件，若權限控管配置不當或暴露於公網，存在嚴重的隱私外洩風險。
-
-## 2026-09-21
-
-- **[ChatGPT now knows what you do on other websites via ad collector](https://www.buchodi.com/chatgpt-now-knows-what-you-do-on-other-websites-via-ad-collector/)** · HN · HN 新聞
-  - 為什麼爆紅：揭露了知名 AI 產品透過廣告追蹤器收集跨站行為數據，觸及大眾對於 AI 公司數據收集隱私邊界的敏感神經。
-  - 架構亮點：資料不足
-  - 安全風險：涉及跨站追蹤（Cross-site Tracking），導致用戶側寫資訊被過度收集，存在嚴重的隱私保護與資訊透明度隱憂。
-
-- **[TianyuCodings/NanoJev](https://github.com/TianyuCodings/NanoJev)** · GitHub · 其他
-  - 為什麼爆紅：提供輕量化的平行決策模擬訓練框架，降低了實作複雜決策系統的門檻，符合學術與實驗性開發需求。
-  - 架構亮點：支援平行決策、動態候選機制及完整的端到端訓練管線，強調輕量級與執行效率。
-  - 安全風險：未見明顯風險
-
-- **[mizorewww/laya-mlx](https://github.com/mizorewww/laya-mlx)** · GitHub · 其他
-  - 為什麼爆紅：利用 Apple Silicon 的 MLX 框架達成極致效能，極短決策延遲滿足了對即時性有嚴苛要求的小型決策模型需求。
-  - 架構亮點：原生 MLX 運行時，捨棄 PyTorch 與雲端依賴，針對決策模型實現 7-14ms 的極速推理。
-  - 安全風險：若模型權重未經數位簽章驗證，存在被植入後門以操控決策邏輯的風險。
