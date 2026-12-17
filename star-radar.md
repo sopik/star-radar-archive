@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-17
+
+- **[huami1314/Facet](https://github.com/huami1314/Facet)** · GitHub · 其他
+  - 為什麼爆紅：滿足了 iOS 進階用戶追求 UI 個性化的需求，特別是針對錢包介面與系統狀態列的深度自定義功能，屬於硬核玩家領域。
+  - 架構亮點：利用 Swift 開發，針對 iOS 系統底層介面（錢包與狀態列）進行 Hook 或屬性覆寫，實現原生風格的自定義 UI。
+  - 安全風險：修改系統層級 UI 可能導致裝置崩潰或安全檢測機制觸發，建議僅在測試機使用，避免影響 iOS 安全架構。
+
+- **[I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)** · HN · HN 新聞
+  - 為什麼爆紅：反映了技術社群對 AI 生成內容泛濫（AI-generated slop）的疲勞與反感，引發關於開發效率與代碼品質的主體性討論。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** · GitHub · AI Agent
+  - 為什麼爆紅：以 Rust 打造極輕量（16MB）且低延遲（<6ms）的桌面捕捉工具，並無縫整合多種主流模型與 MCP 標準，切中開發者對於高效 AI 桌面應用的需求。
+  - 架構亮點：使用 Rust 實現高性能螢幕捕捉，支援 stdio 介面並整合 DeepSeek/Ollama 等多模型後端，具備模組化擴充能力。
+  - 安全風險：螢幕捕捉軟體具高權限，若遭惡意程式碼注入，可能導致機敏資訊外洩，需審慎評估其存取系統權限的範圍。
+
+- **[The end of Anna's Archive](https://annas-archive.gl/)** · HN · HN 新聞
+  - 為什麼爆紅：此站點作為龐大資源庫，其關閉引發關於「數位存取權」、「著作權執法」與「文化遺產備份」的廣泛社會辯論。
+  - 架構亮點：資料不足
+  - 安全風險：相關網域若被接管，可能被用於傳播惡意軟體或釣魚頁面，用戶應注意避免訪問任何聲稱重啟的詐騙網站。
+
+- **[gofiber/fiber](https://github.com/gofiber/fiber)** · GitHub · 其他
+  - 為什麼爆紅：其架構模仿 Express.js 語法，大幅降低了 Node.js 開發者轉向 Go 的學習門檻，並利用 Fasthttp 提供極高的效能。
+  - 架構亮點：基於 Fasthttp 實作，針對零記憶體配置（Zero Memory Allocation）進行優化，顯著提升併發處理能力與吞吐量。
+  - 安全風險：雖然框架本身穩定，但開發者若未正確處理中間件與參數過濾，仍可能面臨常見的注入或伺服器端請求偽造 (SSRF) 風險。
+
+- **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** · GitHub · Skills / Claude
+  - 為什麼爆紅：開發者急於將 AI Agent 整合進生產工作流，此專案提供了系統性的實作指引與提示詞工程經驗，解決了實戰中指令無效的痛點。
+  - 架構亮點：資料不足
+  - 安全風險：若過度依賴自動化 Agent 執行程式碼，可能導致誤刪檔案或執行惡意腳本，建議嚴格執行沙盒環境控管。
+
 ## 2026-12-16
 
 - **[lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)** · GitHub · 其他
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：作為 Jev 生態系的彙整列表，提供開發者快速切入「系統一模型」開發的資源索引，滿足社群對新興 AI 架構的需求。
   - 架構亮點：資料不足。
   - 安全風險：清單中的第三方整合專案來源廣泛，若未經嚴格安全審查，可能引導開發者誤用含有漏洞的 AI 工具鏈。
-
-- **[bespokelabsai/nimble](https://github.com/bespokelabsai/nimble)** · GitHub · 其他
-  - 為什麼爆紅：將「決策」過程類型化（Typed Decisions），解決 AI 模型輸出不穩定及難以進行程序化驗證的痛點，具備高開發價值。
-  - 架構亮點：引入對比式數據策展（Contrastive Data Curation）與型別安全決策框架，將非結構化 AI 推論轉化為可測試流程。
-  - 安全風險：未見明顯風險。
-
-- **[xai-org/x-algorithm](https://github.com/xai-org/x-algorithm)** · GitHub · 其他
-  - 為什麼爆紅：公開社交媒體龍頭的核心推薦演算法，吸引研究人員與工程師驗證其排序公平性及探討黑箱模型對輿論的影響。
-  - 架構亮點：資料不足。
-  - 安全風險：演算法公開可能導致惡意用戶進行逆向工程，發起演算法操縱攻擊（如灌水推薦）或濫用系統漏洞以獲取曝光。
-
-- **[Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad)** · GitHub · 其他
-  - 為什麼爆紅：滿足對網路中斷的焦慮感，強調自備硬體即可離線存取大規模知識庫與 AI，符合數據主權與數位存檔趨勢。
-  - 架構亮點：離線優先架構，整合在地化 AI 模型推論引擎與靜態資源傳輸協定，確保無網環境下的知識檢索效率。
-  - 安全風險：因不依賴雲端更新，若缺乏完善的簽章驗證機制，離線知識庫容易被植入惡意內容或篡改數據。
-
-## 2026-09-22
-
-- **[MiMo v2.6](https://mimo.xiaomi.com/mimo-v2-6)** · HN · HN 新聞
-  - 為什麼爆紅：小米生態系統的新版本更新，結合硬體聯動與 AI 功能升級，在技術社群引發關於小米軟體佈局的廣泛討論。
-  - 架構亮點：資料不足
-  - 安全風險：資料不足
-
-- **[jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis)** · GitHub · 其他
-  - 為什麼爆紅：透過螢幕識別實現跨 App 的 AI 輔助，非侵入式（無需 Hook）設計降低了隱私憂慮與被封號的風險。
-  - 架構亮點：採用螢幕 OCR 與視覺感知技術捕捉內容，結合端側 LLM 進行語意分析與回應推薦，與目標 App 解耦。
-  - 安全風險：需取得螢幕讀取權限，若該應用將截圖數據上傳至雲端，可能導致嚴重的用戶隱私資訊洩漏。
-
-- **[Mak5er/AirCard](https://github.com/Mak5er/AirCard)** · GitHub · 其他
-  - 為什麼爆紅：利用 iOS 18+ 的系統特性實現免越獄的 Apple Wallet 客製化，滿足用戶對個性化顯示與 UI 調整的需求。
-  - 架構亮點：利用 Apple Wallet 的 PKPass 格式標準與 iOS 公開 API，繞過系統限制實現 UI 客製化，無需修改系統底層。
-  - 安全風險：濫用可能導致 Wallet 應用詐騙，或在非授權平台上生成偽造憑證，存在被 Apple 封鎖接口的風險。
