@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-18
+
+- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** · GitHub · 其他
+  - 為什麼爆紅：提供將 Siri 功能「個人化」與「模組化」的捷徑，迎合用戶對 AI 助理自主權的強烈需求。
+  - 架構亮點：JavaScript 實作的 LLM 整合層，允許使用者替換底層模型與處理對話邏輯，彈性高。
+  - 安全風險：若模型路徑配置不當或缺乏存取控制，可能導致個人裝置上的敏感資料被模型外洩。
+
+- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** · GitHub · 其他
+  - 為什麼爆紅：填補了網頁端 3D 角色製作工具的開源缺口，具備高度視覺化編輯能力，降低創作門檻。
+  - 架構亮點：基於 WebGL/Three.js 或相關技術，於前端實現複雜的 3D 幾何處理與毛髮設計演算法。
+  - 安全風險：若允許使用者匯入外部資產，需防範惡意 JavaScript 或惡意模型檔案導致的 XSS 攻擊。
+
+- **[Own Your Phone](https://www.ownyourphone.org/)** · HN · HN 新聞
+  - 為什麼爆紅：呼應數位主權趨勢，滿足使用者脫離大型科技公司監控、擁有個人資料控制權的需求。
+  - 架構亮點：資料不足
+  - 安全風險：若自行維護服務缺乏專業資安配置，反而可能導致個人隱私資料外洩。
+
+- **[Internet Friends](https://xkcd.com/3338/)** · HN · HN 新聞
+  - 為什麼爆紅：xkcd 以極簡幽默諷刺現代人對網路人際關係的矛盾情感，精準命中社群共鳴。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** · GitHub · 其他
+  - 為什麼爆紅：利用 Rust 高效能優勢重寫 Minecraft，引發遊戲社群對於效能提升與底層實作的高度關注。
+  - 架構亮點：使用 Rust 重構遊戲引擎，利用記憶體安全性與高效能執行緒模型替換 JVM 負擔。
+  - 安全風險：大規模重寫可能導致舊版 Mod 不相容，若未經嚴格驗證，記憶體安全性錯誤仍可能引發漏洞。
+
+- **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** · GitHub · 其他
+  - 為什麼爆紅：作為雲原生安全性掃描工具的業界標準，能整合於 CI/CD 流程中，滿足企業自動化合規需求。
+  - 架構亮點：模組化架構，支援多維度掃描（容器、雲環境、原始碼、SBOM），整合多種漏洞掃描資料庫。
+  - 安全風險：若與 CI/CD 管道權限綁定過深，掃描工具本身可能成為惡意攻擊者的權限提升目標。
+
 ## 2026-12-17
 
 - **[huami1314/Facet](https://github.com/huami1314/Facet)** · GitHub · 其他
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：降低 Android 逆向工程分析難度，直接擊中資安研究人員與 App 安全分析者的痛點。
   - 架構亮點：資料不足
   - 安全風險：極易被用於破解付費 App、植入惡意程式碼或提取受保護的專有演算法。
-
-- **[unreallabsai/unreal-agent](https://github.com/unreallabsai/unreal-agent)** · GitHub · AI Agent
-  - 為什麼爆紅：強調「Async-first」架構，解決了現有 AI Agent 框架在處理高併發任務時的瓶頸。
-  - 架構亮點：原生支援非同步執行，優化了 AI Agent 的任務調度與執行效率。
-  - 安全風險：非同步執行模式可能造成執行順序混亂，進而引發競爭條件（Race Condition）安全漏洞。
-
-- **[davila7/claude-code-templates](https://github.com/davila7/claude-code-templates)** · GitHub · Skills / Claude
-  - 為什麼爆紅：隨 Claude Code 生態興起，開發者對標準化配置、自動化編碼工作流的需求劇增。
-  - 架構亮點：資料不足
-  - 安全風險：若模板包含惡意腳本或硬編碼憑證，可能導致使用者開發環境被植入後門。
-
-- **[usestrix/strix](https://github.com/usestrix/strix)** · GitHub · 資安
-  - 為什麼爆紅：AI 滲透測試工具滿足了開發者對自動化安全稽核的需求，降低了發現潛在漏洞的技術門檻。
-  - 架構亮點：資料不足
-  - 安全風險：可能被惡意人士用於自動化掃描並攻擊他人伺服器，或因 AI 誤判導致系統誤報。
-
-## 2026-09-23
-
-- **[mizorewww/laya-coreml](https://github.com/mizorewww/laya-coreml)** · GitHub · 其他
-  - 為什麼爆紅：標榜在 M3 Max 上達到 5ms 的極速決策，將 AI 推理效能與硬體（Apple Neural Engine）優化做到極致，展示了邊緣運算的極限。
-  - 架構亮點：針對 Apple Core ML 深度優化，實現決策模型在專用神經引擎上的低延遲執行，並提供可驗證的能源效率基準。
-  - 安全風險：在地化部署雖然隱私較佳，但若未進行模型加密，執行檔與權重權限可能遭惡意進程攔截或盜用。
-
-- **[Claude Opus 5.5](https://www.anthropic.com/claude-opus-5-5)** · HN · HN 新聞
-  - 為什麼爆紅：AI 領域的標竿模型更新，直接影響生產力工具與應用程式效能上限，引發技術社群關於推理成本與模型能力的廣泛討論。
-  - 架構亮點：資料不足。
-  - 安全風險：模型性能增強後，可能降低生成釣魚郵件、惡意程式碼的門檻，進一步擴大自動化社交工程攻擊的影響規模。
-
-- **[yibie/awesome-jev](https://github.com/yibie/awesome-jev)** · GitHub · 其他
-  - 為什麼爆紅：作為 Jev 生態系的彙整列表，提供開發者快速切入「系統一模型」開發的資源索引，滿足社群對新興 AI 架構的需求。
-  - 架構亮點：資料不足。
-  - 安全風險：清單中的第三方整合專案來源廣泛，若未經嚴格安全審查，可能引導開發者誤用含有漏洞的 AI 工具鏈。
