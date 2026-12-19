@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-19
+
+- **[Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)** · HN · HN 新聞
+  - 為什麼爆紅：針對 Anna's Archive 的種子流進行 triage（分診/篩選），解決了大型資料集難以獲取、索引與驗證的用戶痛點。
+  - 架構亮點：資料不足
+  - 安全風險：涉及非法資源下載與版權爭議內容的傳播，該工具本身可能面臨法律審查或被用於非法存取受保護著作。
+
+- **[nexu-io/opentv](https://github.com/nexu-io/opentv)** · GitHub · AI Agent
+  - 為什麼爆紅：精準切中短劇變現浪潮，提供自動化剪輯與 AI 混編工作流，將高成本的影視製作轉化為低成本的自動化內容生產。
+  - 架構亮點：針對 AI 編程代理（Coding Agents）優化工作流，整合本地與輕量化模型以降低 API 調用成本。
+  - 安全風險：產出內容極易用於大規模製作垃圾訊息或深偽（Deepfake）影視詐騙內容，且著作權歸屬不明確。
+
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** · GitHub · 其他
+  - 為什麼爆紅：挑戰硬體限制，證明了僅需 5 美元的 ESP32 硬體即可透過軟體定義無線電 (SDR) 實現 LTE 通訊，具備極高極客吸引力。
+  - 架構亮點：透過位元翻轉與頻率控制，將標準 Wi-Fi 射頻模擬為 LTE 發射器，結合 SoftSIM 實現網路協定堆疊。
+  - 安全風險：可能違反各國無線電通訊頻段法規，且該技術繞過運營商網路鑑權機制，容易被用於開發未授權的行動通訊設備。
+
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** · GitHub · 其他
+  - 為什麼爆紅：由 Anthropic 發佈，具備極高的成長速度，市場對其在 Rust 生態中處理 AI 相關底層邏輯或模型執行有高度期待。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[openai/plugins](https://github.com/openai/plugins)** · GitHub · 其他
+  - 為什麼爆紅：作為 AI 擴充生態的早期定義者，展示了語言模型從單純對話轉向與外部 API 交互、解決實體任務的可能性。
+  - 架構亮點：採用基於 OpenAPI 規範的插件架構，利用模型識別工具呼叫時機並自動解析 JSON 格式的回應。
+  - 安全風險：存在指令注入風險，AI 可能因惡意網頁內容而執行非預期的 API 呼叫，導致數據洩漏或未經授權的操作。
+
+- **[commaai/openpilot](https://github.com/commaai/openpilot)** · GitHub · 其他
+  - 為什麼爆紅：提供平價且開源的 ADAS 升級方案，允許用戶以低成本賦予舊車款自動駕駛功能，打破車廠對駕駛輔助技術的壟斷。
+  - 架構亮點：採用模組化作業系統架構，能與多種車型 CAN bus 通訊，並透過端到端深度學習模型進行路徑規劃與控制。
+  - 安全風險：因涉及車輛控制權限，若軟體瑕疵或被惡意注入控制代碼，恐導致車輛行駛安全事故，且軟體更新缺乏車廠官方認證。
+
 ## 2026-12-18
 
 - **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** · GitHub · 其他
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：F-Droid 作為自由軟體生態的指標，2.0 大版本更新涉及使用者體驗、安裝與應用分發機制的重要變革，受開源社群與隱私倡議者高度重視。
   - 架構亮點：資料不足
   - 安全風險：雖致力於安全性，但其分發模式允許用戶安裝第三方儲存庫，若來源未受嚴格驗證，仍存在軟體供應鏈風險。
-
-- **[driceroland/Search](https://github.com/driceroland/Search)** · GitHub · 其他
-  - 為什麼爆紅：輕量化瀏覽器在 macOS 生態中因效能需求常具備吸引力，特別是針對特定功能極簡化的實現，能吸引追求操作效率的用戶群。
-  - 架構亮點：基於 WebKit 引擎構建，強調針對 macOS 環境進行高度優化，屬於輕量級瀏覽器架構。
-  - 安全風險：第三方瀏覽器若缺乏持續的安全性更新機制與強大的隔離沙盒保護，相比原生瀏覽器更容易暴露於網頁攻擊中。
-
-- **[DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp)** · GitHub · AI Agent
-  - 為什麼爆紅：透過 MCP 標準優化代碼檢索效能，解決 AI 編碼助手讀取大型專案時的 token 溢出與延遲問題，是開發者提升 AI 工具生產力的關鍵基礎設施。
-  - 架構亮點：採用持久化知識圖譜架構，單一靜態二進位執行檔、零依賴，支援 158 種語言且達到子毫秒級查詢效能。
-  - 安全風險：由於索引整個代碼庫並儲存於持久化圖譜中，若存取控制機制不嚴，可能導致敏感原始碼外洩或被惡意注入查詢。
-
-- **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** · GitHub · 其他
-  - 為什麼爆紅：AI 產出的 UI 介面常缺乏專業設計語感，該專案直接切入「AI 設計語言」痛點，能大幅提升 AI 生成物的專業度與視覺一致性，受開發者與設計師高度關注。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-## 2026-09-24
-
-- **[Italian parliament votes for return to nuclear energy](https://apnews.com/article/italy-nuclear-chernobyl-4891b6b7c7791ae84db6b0bf0f7cf567)** · HN · HN 新聞
-  - 為什麼爆紅：義大利從核能禁令轉向支持，具有極高的地緣政治與全球能源政策敏感度。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[Lumid-Off/AirCard-Windows](https://github.com/Lumid-Off/AirCard-Windows)** · GitHub · 其他
-  - 為什麼爆紅：Rust 語言實現的高效能 Windows 工具，在效能優化需求強烈的系統工具市場具有吸引力。
-  - 架構亮點：使用 Rust 編寫，提供記憶體安全性與高效的系統底層互動能力。
-  - 安全風險：若具備對系統底層的寫入權限，可能被濫用於惡意驅動注入或非法權限提升。
-
-- **[newliver666/apk-reverse](https://github.com/newliver666/apk-reverse)** · GitHub · 資安
-  - 為什麼爆紅：降低 Android 逆向工程分析難度，直接擊中資安研究人員與 App 安全分析者的痛點。
-  - 架構亮點：資料不足
-  - 安全風險：極易被用於破解付費 App、植入惡意程式碼或提取受保護的專有演算法。
