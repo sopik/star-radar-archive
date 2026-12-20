@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-20
+
+- **[stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator)** · GitHub · 媒體／創作
+  - 為什麼爆紅：提供無審查的 AI 生成工具，切中市場對於內容創作限制的避開需求，吸引尋求高度自由的使用者。
+  - 架構亮點：資料不足
+  - 安全風險：極高的濫用風險，易被用於製作 Deepfake、虛假資訊或違法內容；缺乏審查機制可能導致嚴重的倫理與法律後果。
+
+- **[MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)** · HN · HN 新聞
+  - 為什麼爆紅：回應了 AI 模型訓練數據隱私與授權困境，開發者試圖透過授權條款對抗大型 AI 公司的自動爬蟲與模型訓練。
+  - 架構亮點：資料不足
+  - 安全風險：該授權可能導致代碼庫無法被主流開源生態（如 OSI 標準）認可，進而影響專案的生態兼容性。
+
+- **[Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497)** · HN · HN 新聞
+  - 為什麼爆紅：觸發了社群對 AI 壟斷與科研開放性的焦慮，使用者擔憂頂尖科技公司透過排他手段限制學術研究與開源發展。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** · GitHub · 其他
+  - 為什麼爆紅：透過限制特定公司（Anthropic）使用，在開源授權爭議中強烈表態，引發開發者社群對於 AI 公司數據取用政策的討論。
+  - 架構亮點：資料不足
+  - 安全風險：法律效力不明確。此類「歧視性」授權條款可能導致合規性風險，限制專案在企業環境的廣泛採用。
+
+- **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** · GitHub · 其他
+  - 為什麼爆紅：解決了大型專案難以理解的痛點，透過將程式碼與文件結構化為知識圖譜，顯著降低了對複雜系統的維護門檻。
+  - 架構亮點：採用本地確定性 AST 解析器，不依賴向量資料庫，直接將語法樹轉化為可查詢的知識圖譜，架構精簡透明。
+  - 安全風險：分析工具若處理包含敏感憑證或機密配置的程式碼，可能導致知識圖譜洩露內部邏輯或安全漏洞資訊。
+
+- **[public-apis/public-apis](https://github.com/public-apis/public-apis)** · GitHub · 其他
+  - 為什麼爆紅：長期累積的免費 API 資源聚合，解決了開發者尋找測試數據與串接服務的需求，已成為開發者社群的基礎知識庫。
+  - 架構亮點：資料不足
+  - 安全風險：列表中的 API 來源良莠不齊，使用者串接第三方 API 時可能面臨資料隱私外洩或惡意程式碼風險。
+
 ## 2026-12-19
 
 - **[Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/)** · HN · HN 新聞
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：結合 Rust 的高效能與 GPUI 的現代化 UI，解決了硬碟空間清理工具效能低落、視覺化不直覺的長期痛點。
   - 架構亮點：採用 Rust 語言編寫，並整合 GPUI 框架，實現極致的硬碟掃描效率與流暢的圖形介面渲染。
   - 安全風險：具有刪除硬碟檔案的權限，若軟體設計邏輯有誤，可能導致使用者誤刪系統核心或關鍵資料檔案。
-
-- **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** · GitHub · 媒體／創作
-  - 為什麼爆紅：提供全本地化運行的語音克隆與轉錄功能，擺脫了雲端服務（如 ElevenLabs）的訂閱費用限制與隱私疑慮，且支援語系極廣。
-  - 架構亮點：資料不足
-  - 安全風險：語音克隆技術極易被濫用於深偽（Deepfake）詐騙、偽造身份語音或製作詐欺性音訊內容。
-
-- **[langchain-ai/deepagents](https://github.com/langchain-ai/deepagents)** · GitHub · AI Agent
-  - 為什麼爆紅：由 LangChain 官方推出，提供「開箱即用」的 Agent 整合方案，大幅降低了建構複雜 AI 工作流的門檻與開發複雜度。
-  - 架構亮點：資料不足
-  - 安全風險：代理行為權限若配置過高，可能導致 AI 在處理自動化任務時，無意間執行具破壞性的系統命令或越權存取。
-
-- **[vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)** · GitHub · AI Agent
-  - 為什麼爆紅：解決了 AI Agent 在長期任務中記憶遺失的問題，提供主動學習機制，滿足開發者對 Agent 進化與狀態持續性的強烈需求。
-  - 架構亮點：資料不足
-  - 安全風險：記憶體中若累積敏感用戶對話或個人隱私資料，未妥善加密或清除可能造成嚴重的資料洩漏風險。
-
-## 2026-09-25
-
-- **[Contrastive-LM/CLM](https://github.com/Contrastive-LM/CLM)** · GitHub · 其他
-  - 為什麼爆紅：對比學習（Contrastive Learning）在大型語言模型中的應用仍屬前沿領域，該專案標題直接指向該技術方向，吸引了研究人員與極客的高度關注。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[deepopen-com/deepopen](https://github.com/deepopen-com/deepopen)** · GitHub · 其他
-  - 為什麼爆紅：傳統自回歸式模型在決策反應速度上有侷限，該專案主打「非自回歸」架構，針對結構化決策場景提供近乎即時的推理表現。
-  - 架構亮點：非自回歸（Non-autoregressive）System 1 決策引擎架構，專為結構化類型決策場景進行針對性優化。
-  - 安全風險：決策模型若未經嚴謹測試與校準，在自動化決策過程中的錯誤推理可能導致系統性業務邏輯錯誤。
-
-- **[F-Droid 2.0](https://f-droid.org/2026/09/24/f-droid-2.0-a-new-chapter-for-android-freedom.html)** · HN · HN 新聞
-  - 為什麼爆紅：F-Droid 作為自由軟體生態的指標，2.0 大版本更新涉及使用者體驗、安裝與應用分發機制的重要變革，受開源社群與隱私倡議者高度重視。
-  - 架構亮點：資料不足
-  - 安全風險：雖致力於安全性，但其分發模式允許用戶安裝第三方儲存庫，若來源未受嚴格驗證，仍存在軟體供應鏈風險。
