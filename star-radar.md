@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-21
+
+- **[Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)** · HN · HN 新聞
+  - 為什麼爆紅：回應了網站擁有者對 AI 公司未經授權爬取內容進行訓練的反感，提供了一鍵屏蔽爬蟲的工具以捍衛內容所有權。
+  - 架構亮點：通常透過修改 robots.txt 或攔截特定 User-Agent 與 IP 區段來達成，邏輯相對簡單且具針對性。
+  - 安全風險：若濫用機器人攔截技術，可能導致誤封合法爬蟲或影響網站 SEO 權重，甚至可能被 AI 公司調整反爬策略針對性報復。
+
+- **[emberian/swarmholler](https://github.com/emberian/swarmholler)** · GitHub · 其他
+  - 為什麼爆紅：提供離線搜尋大規模知識庫（如 Anna’s Archive）的能力，並整合 P2P 技術，突破了傳統知識獲取的限制與審查。
+  - 架構亮點：採用 BitTorrent 協議進行檔案分發與取回，並結合本地索引機制來優化對大型論文資料庫的查詢效率。
+  - 安全風險：涉及規避版權與學術資料庫存取限制，使用者可能面臨法律風險；同時 P2P 傳輸可能導致 IP 位址洩露。
+
+- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** · GitHub · AI Agent
+  - 為什麼爆紅：實現極致輕量化（1.15MB 且零依賴），針對 AI 代理（Agents）場景優化，降低了 3D 建模運算的門檻與資源佔用。
+  - 架構亮點：單檔案設計，具備快速、記憶體洩漏極少的布林運算能力，專注於產生高效的 GLB 格式，適合嵌入式或輕量化 AI 工作流。
+  - 安全風險：未見明顯風險，但因強調底層運算與低依賴，需關注其在處理惡意構造的 3D 模型檔案時的記憶體安全性。
+
+- **[ChipBeeRegister/Lossless-Scaling-2026](https://github.com/ChipBeeRegister/Lossless-Scaling-2026)** · GitHub · 基礎設施
+  - 為什麼爆紅：影像無損縮放技術在 AI 生成內容爆炸的時期具極高剛需，能解決畫質降級痛點，且具備跨平台通用性。
+  - 架構亮點：資料不足。
+  - 安全風險：若該工具引入第三方加密演算法或二進位執行檔，需防範隱含的惡意程式碼植入或供應鏈攻擊風險。
+
+- **[Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** · GitHub · 基礎設施
+  - 為什麼爆紅：將繁雜的 PDF 編輯需求整合為單一 UI，提供豐富且免費的離線功能，精準解決了企業與個人用戶對線上 PDF 工具隱私疑慮的痛點。
+  - 架構亮點：採用 Spring Boot 開發的 Java 應用，整合 LibreOffice 進行文件轉換與處理，架構簡潔且易於透過 Docker 容器部署。
+  - 安全風險：雖為離線執行，但若部署在公開網路且未設密碼防護，可能造成伺服器被濫用作為惡意 PDF 處理節點，或導致機密文件外流。
+
+- **[immich-app/immich](https://github.com/immich-app/immich)** · GitHub · 基礎設施
+  - 為什麼爆紅：作為 Google Photos 的開源替代品，滿足了用戶對隱私保護及擺脫雲端訂閱服務的需求，加上持續迭代的高性能表現，獲得極高關注。
+  - 架構亮點：採用微服務架構，利用 Docker 容器化部署；影像處理結合機器學習模型（如 CLIP、Face Recognition）並透過 Node.js 與 PostgreSQL 進行高效管理。
+  - 安全風險：因屬於自架服務，若未正確設定反向代理或缺乏適當的存取控制，可能導致照片隱私外洩。需依賴用戶自行維護伺服器安全性。
+
 ## 2026-12-20
 
 - **[stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator)** · GitHub · 媒體／創作
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：隨區塊鏈網路熱度上升，開發者需要底層節點客戶端來參與驗證與網絡維護，屬基礎設施層需求。
   - 架構亮點：採用 Go 實現節點守護進程，設計用於執行驗證邏輯與分布式網路通信的 worker 機制。
   - 安全風險：節點程式直接參與權益驗證，需防範惡意節點發動 Sybil 攻擊或透過節點漏洞進行拒絕服務（DoS）攻擊。
-
-- **[yetone/magpie](https://github.com/yetone/magpie)** · GitHub · 其他
-  - 為什麼爆紅：提供跨模型整合的選單欄介面，簡化了在不同 AI 模型（DeepSeek、Kimi 等）間切換與呼叫的繁瑣程序。
-  - 架構亮點：使用 Go 語言編寫，具備輕量化常駐特性，透過 API 橋接不同模型供應商，實現統一的輸入輸出介面。
-  - 安全風險：集中託管 API Key 可能引發帳號盜用風險，且該工具直接存取模型能力，需防範 Prompt Injection 攻擊。
-
-- **[kelseyhightower/kubernetes-the-hard-way](https://github.com/kelseyhightower/kubernetes-the-hard-way)** · GitHub · 基礎設施
-  - 為什麼爆紅：作為 Kubernetes 學習的經典教科書，其「手動部署」的特性有效揭露了隱藏在自動化工具下的複雜度。
-  - 架構亮點：展示了從證書產生、etcd 設定到組件通信的底層實作，不依賴任何自動化腳本。
-  - 安全風險：未見明顯風險；此為教育性質專案，強調手動設定能提升對系統安全邊界（如 TLS 通信）的理解。
-
-- **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** · GitHub · AI Agent
-  - 為什麼爆紅：企業對 AI Agent 協作管理需求激增，該專案提供了統一介面降低跨代理程式管理的技術負擔。
-  - 架構亮點：基於 TypeScript 開發，針對工作流中多代理程式的部署、監控與生命週期管理進行抽象化設計。
-  - 安全風險：集中管理多個 Agent 可能導致單點權限過大，若整合至企業內部需注意代理程式間的存取控制與資料洩漏。
-
-## 2026-09-26
-
-- **[JohnHeibel/PDoomVideo](https://github.com/JohnHeibel/PDoomVideo)** · GitHub · 媒體／創作
-  - 為什麼爆紅：緊扣 AI 安全（P(doom)）議題並以迷因影片形式傳播，引起社群對 AI 發展風險的共鳴與討論。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險。
-
-- **[mikehasa/golive-skill](https://github.com/mikehasa/golive-skill)** · GitHub · Skills / Claude
-  - 為什麼爆紅：讓 AI Agent 能直接操作雲端環境部署產品，實現從代碼到上線的完全自動化，且強調零相依與無遙測的隱私特性。
-  - 架構亮點：基於 Node CLI 的 Agent 技能擴充，整合了偵測、計畫、審核、執行與驗證流程，支援原生串接第三方帳號。
-  - 安全風險：將雲端資源管理權限交付給 Agent 處理，若 Agent 判斷失誤，可能導致雲端架構配置錯誤甚至產生巨額流量費用。
-
-- **[tobi/disktree](https://github.com/tobi/disktree)** · GitHub · 其他
-  - 為什麼爆紅：結合 Rust 的高效能與 GPUI 的現代化 UI，解決了硬碟空間清理工具效能低落、視覺化不直覺的長期痛點。
-  - 架構亮點：採用 Rust 語言編寫，並整合 GPUI 框架，實現極致的硬碟掃描效率與流暢的圖形介面渲染。
-  - 安全風險：具有刪除硬碟檔案的權限，若軟體設計邏輯有誤，可能導致使用者誤刪系統核心或關鍵資料檔案。
