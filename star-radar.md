@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-22
+
+- **[khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)** · GitHub · 資安
+  - 為什麼爆紅：提供繞過 Apple 簽名機制的方法，允許安裝已下架或未授權的應用程式，滿足破解圈需求。
+  - 架構亮點：透過植入 FairPlay 憑證進行永久簽名，達成繞過應用安裝限制的目標。
+  - 安全風險：涉及規避系統安全機制的行為，可能導致設備安全風險及隱私數據洩漏。
+
+- **[julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator)** · GitHub · 媒體／創作
+  - 為什麼爆紅：提供網頁端動漫角色生成與互動，且明確標註 18+ 內容，精準打擊小眾市場需求。
+  - 架構亮點：資料不足
+  - 安全風險：生成內容易涉及有害資訊，且 18+ 內容在多國法律中具備嚴格合規風險。
+
+- **[GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release)** · GitHub · 其他
+  - 為什麼爆紅：將 macOS 強行移植至非 Apple 硬體（OPPO 平板），滿足技術愛好者的極致硬體改裝需求。
+  - 架構亮點：包含專屬 Boot Image、觸控 UX 優化以及與 Android 雙啟動的引導方案。
+  - 安全風險：硬體驅動非原生，系統穩定性極低，且違反 Apple 的 EULA 授權條款。
+
+- **[yetone/magpie](https://github.com/yetone/magpie)** · GitHub · AI Agent
+  - 為什麼爆紅：允許使用者將多個付費 AI 訂閱（如 Claude, ChatGPT, Copilot）打包成統一池，最大化資源利用率。
+  - 架構亮點：實作自動負載切換機制，當單一服務額度耗盡時，自動轉接至其他可用模型。
+  - 安全風險：違反多數 AI 供應商的使用條款（ToS），帳號有被封禁的風險。
+
+- **[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)** · GitHub · AI Agent
+  - 為什麼爆紅：針對開發者最痛點的 Token 消耗問題，提供無損壓縮方案，能顯著降低 API 成本。
+  - 架構亮點：針對程式碼與 JSON 數據進行針對性壓縮，支援作為 Proxy 或 MCP 伺服器運作。
+  - 安全風險：壓縮過程若未完善處理 Context，可能導致 LLM 解析錯誤或產生幻覺。
+
+- **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** · GitHub · 媒體／創作
+  - 為什麼爆紅：提供全本地部署的 ElevenLabs 替代方案，解決了雲端語音服務的高昂成本與隱私疑慮。
+  - 架構亮點：支援 646 種語言，整合語音克隆、設計、配音與轉錄功能，強調低延遲在地化運算。
+  - 安全風險：語音克隆技術易被用於製作深偽（Deepfake）詐騙或惡意合成音訊。
+
 ## 2026-12-21
 
 - **[Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)** · HN · HN 新聞
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：結合社群熱門的「P(doom)」AI 議題與創意影音製作，透過程式碼渲染呈現的藝術表現形式極具話題性。
   - 架構亮點：運用 TypeScript 進行圖形渲染邏輯編排，可能結合了 WebGL 或相關網頁圖形庫以即時產生視覺影像。
   - 安全風險：未見明顯風險
-
-- **[freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)** · GitHub · 其他
-  - 為什麼爆紅：滿足大眾對圖像生成提示詞工程（Prompt Engineering）的高需求，提供直接可用的工業級模板，縮短生產力門檻。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[microsoft/vscode](https://github.com/microsoft/vscode)** · GitHub · 開發工具
-  - 為什麼爆紅：憑藉極佳的擴充性與開發體驗，成為多語言開發者首選工具，且背靠龐大社群與 Microsoft 的持續迭代。
-  - 架構亮點：基於 Electron 框架，將 UI 渲染與語言伺服器協議 (LSP) 分離，確保核心編輯器的高效能與外掛的靈活性。
-  - 安全風險：惡意擴充套件可取得開發環境權限，進行供應鏈攻擊或竊取原始碼及 API Key 等敏感機密。
-
-- **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** · GitHub · 其他
-  - 為什麼爆紅：作為機器學習領域的基礎設施，擁有龐大的生態系統與長期的開發者依賴，是進行 AI 研究與部署的事實標準之一。
-  - 架構亮點：採用數據流圖計算模型，支援多平台部署（TPU/GPU/CPU），具備強大的自動微分引擎與靜態圖優化編譯器。
-  - 安全風險：模型檔案可能遭惡意注入序列化代碼，且複雜的底層 C++ 實作存在緩衝區溢位等記憶體安全風險。
-
-## 2026-09-27
-
-- **[Fifteen years later, the Apple Cards origin story](https://lexontech.org/fifteen-years-later-the-apple-cards-origin-story)** · HN · HN 新聞
-  - 為什麼爆紅：Apple 產品背後的開發內幕因其歷史價值，對科技業從業者具高度吸引力，引發社群回顧與辯論。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險；純屬技術歷史回顧與產品設計觀點討論。
-
-- **[riba2534/claude-opus-5-5-demo](https://github.com/riba2534/claude-opus-5-5-demo)** · GitHub · 其他
-  - 為什麼爆紅：市場對新世代 AI 模型（Claude Opus 5.5）表現極度好奇，此展示專案提供了第一手體驗入口。
-  - 架構亮點：資料不足
-  - 安全風險：可能存在非官方來源的 API 濫用，或透過演示腳本誘導用戶輸入敏感資訊至第三方模型介面。
-
-- **[kryvora-network/kryvora-node](https://github.com/kryvora-network/kryvora-node)** · GitHub · 其他
-  - 為什麼爆紅：隨區塊鏈網路熱度上升，開發者需要底層節點客戶端來參與驗證與網絡維護，屬基礎設施層需求。
-  - 架構亮點：採用 Go 實現節點守護進程，設計用於執行驗證邏輯與分布式網路通信的 worker 機制。
-  - 安全風險：節點程式直接參與權益驗證，需防範惡意節點發動 Sybil 攻擊或透過節點漏洞進行拒絕服務（DoS）攻擊。
