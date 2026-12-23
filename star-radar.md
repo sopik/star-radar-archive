@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-23
+
+- **[51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3)** · GitHub · 資安
+  - 為什麼爆紅：標榜「解鎖」與「最佳化」最新 GPT 模型效能，利用安裝腳本滿足用戶對於突破模型限制或達到最佳輸出品質的心理需求。
+  - 架構亮點：資料不足
+  - 安全風險：該類工具通常涉及修改系統環境參數或 API 調用配置，存在機敏 Token 外洩或被惡意指令竄改環境設定的隱憂。
+
+- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** · GitHub · AI Agent
+  - 為什麼爆紅：專注於 AI 模型預訓練知識庫的結構化處理，透過輕量級圖譜與多重 API 支援，解決了大規模數據集整理的混亂問題。
+  - 架構亮點：以 Markdown 為核心，結合輕量級圖譜資料庫（Lite-graph）與 MCP 標準，提供 REST/Scalar API 存取介面。
+  - 安全風險：若知識庫來源未經嚴格校驗，可能被惡意注入錯誤資料，進而「污染」AI 模型的訓練權重。
+
+- **[21ar/open-ui](https://github.com/21ar/open-ui)** · GitHub · 其他
+  - 為什麼爆紅：UI/UX 設計趨勢轉換快速，開發者急需標準化的互動模式與動態設計指南來減少前端重複造輪子的時間。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** · GitHub · 其他
+  - 為什麼爆紅：原生 Windows 任務管理器的現代化替代品需求強勁，結合 Rust 的執行效率與 GPUI 的流暢渲染，優化了開發者操作體驗。
+  - 架構亮點：基於 Rust 語言編寫，並採用 GPUI 高效能 UI 工具包進行渲染，確保低資源佔用與極致介面流暢度。
+  - 安全風險：任務管理器具備高權限進程操作能力，若被漏洞利用可能導致權限提升或惡意進程隱蔽。
+
+- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** · GitHub · Skills / Claude
+  - 為什麼爆紅：提供了超過 3,900 種現成的 AI 代理技能，極大降低了開發者自定義 AI 工作流程的門檻，具備高度開箱即用的吸引力。
+  - 架構亮點：包含本地目錄發現（local catalog discovery）、代理自主選擇與任務執行前預覽機制，並支援 MCP 協定。
+  - 安全風險：大量外部來源的技能指令可能隱含「指令注入（Prompt Injection）」風險，若缺乏隔離層，可能造成代理執行非預期指令。
+
+- **[affaan-m/ECC](https://github.com/affaan-m/ECC)** · GitHub · Skills / Claude
+  - 為什麼爆紅：針對目前熱門的 AI 編碼代理（Cursor, Claude Code 等）提供效能優化與記憶體管理，解決代理執行任務時的資源消耗與穩定性痛點。
+  - 架構亮點：資料不足
+  - 安全風險：代理系統擁有寫入權限，若系統層級的安全性設定被繞過，可能導致惡意程式碼被自動注入開發環境。
+
 ## 2026-12-22
 
 - **[khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)** · GitHub · 資安
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：實現了從信源抓取、資訊篩選到內容生成的自動化閉環，極大降低了維護垂直領域熱點網站的技術門檻與營運成本。
   - 架構亮點：模組化內容爬取與 AI 總結管道，允許用戶定義特定的輸入源與篩選演算法，實現客製化的自動發布工作流。
   - 安全風險：自動化生成內容可能被用於大規模洗稿、垃圾郵件傳播或 SEO 操縱，具備散佈誤導性資訊的風險。
-
-- **[InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe)** · GitHub · 其他
-  - 為什麼爆紅：作為一個無需 API Key 的開源 YouTube 客戶端，解決了用戶對繞過廣告、限制與追蹤機制的剛性需求。
-  - 架構亮點：資料不足
-  - 安全風險：違反平台服務條款，可能面臨封號風險；若代碼包含非官方 API 抓取邏輯，存在被注入惡意插件的安全隱憂。
-
-- **[alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill)** · GitHub · Skills / Claude
-  - 為什麼爆紅：透過技術手段「蒸餾」特定個體的思維模式與決策邏輯，精準切中了數位孿生與個人化 AI Agent 的熱門賽道。
-  - 架構亮點：資料不足
-  - 安全風險：存在嚴重的數位隱私與倫理風險，包含非授權複製他人思維、濫用個人數據進行行為模擬，以及潛在的社會工程學攻擊。
-
-- **[dream-num/univer](https://github.com/dream-num/univer)** · GitHub · AI Agent
-  - 為什麼爆紅：提供全套辦公軟體（表格、文件、簡報）作為 AI Agent 的底層運行環境，滿足了開發者構建垂直領域 AI 辦公自動化工具的迫切需求。
-  - 架構亮點：採用模組化架構，將 Office 各組件抽象化並統一 runtime，支援 AI Agent 進行資料交互與控制，具備高擴展性與嵌入能力。
-  - 安全風險：因涉及處理敏感辦公文檔，若接入第三方 AI 接口，存在用戶數據洩漏或指令注入導致數據被惡意操作的風險。
-
-## 2026-09-28
-
-- **[dzhng/jevgrep](https://github.com/dzhng/jevgrep)** · GitHub · AI Agent
-  - 為什麼爆紅：回應了 AI 輔助開發的趨勢，讓開發者能以自然語言語意化搜索複雜程式碼庫，解決傳統 grep 定位效率低的問題。
-  - 架構亮點：結合 Jev 向量索引與代碼上下文分析，提供針對代理程式 (Agent) 優化的 CLI 搜尋介面，實現語意搜尋。
-  - 安全風險：若代碼索引處理不當，可能將機密原始碼上傳至外部 API 進行向量化，導致數據隱私外洩風險。
-
-- **[When did Google get so weird?](https://sancho.bearblog.dev/google-weird/)** · HN · HN 新聞
-  - 為什麼爆紅：觸發開發者對 Google 產品品質、搜尋精準度下降及企業文化轉變的強烈共鳴與批評討論。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[mexicat/pdoom-video](https://github.com/mexicat/pdoom-video)** · GitHub · 媒體／創作
-  - 為什麼爆紅：結合社群熱門的「P(doom)」AI 議題與創意影音製作，透過程式碼渲染呈現的藝術表現形式極具話題性。
-  - 架構亮點：運用 TypeScript 進行圖形渲染邏輯編排，可能結合了 WebGL 或相關網頁圖形庫以即時產生視覺影像。
-  - 安全風險：未見明顯風險
