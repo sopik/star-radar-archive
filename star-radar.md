@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-25
+
+- **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** · GitHub · 其他
+  - 為什麼爆紅：利用 Prompt Engineering 技術繞過模型安全護欄（Jailbreak），滿足使用者獲取受限或被封禁內容的需求。
+  - 架構亮點：資料不足。
+  - 安全風險：違反各大模型供應商的使用條款 (ToS)，可能導致服務帳號被封鎖，並助長惡意內容生成。
+
+- **[cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators)** · GitHub · 媒體／創作
+  - 為什麼爆紅：主打「無審查」與成人內容生成，直接切入主流 AI 服務因合規限制而無法滿足的灰色地帶需求。
+  - 架構亮點：資料不足。
+  - 安全風險：高度濫用風險，包含生成非合意色情內容 (NCII)、侵害肖像權，並可能連結至具風險的第三方網站。
+
+- **[yetone/alma](https://github.com/yetone/alma)** · GitHub · AI Agent
+  - 為什麼爆紅：具備強大的跨平台能力，同時涵蓋桌面與行動裝置 (iOS/Android)，並提供 GUI 作為 AI Agent 操作入口，提升易用性。
+  - 架構亮點：採用 Go 語言開發，具備輕量化跨平台部署架構，並作為 AI Agent 指揮系統 (Harness) 的前端整合器。
+  - 安全風險：若 Agent 具備執行系統權限且缺乏權限管理，可能存在越權操作風險。
+
+- **[Niko1221/Strata](https://github.com/Niko1221/Strata)** · GitHub · 其他
+  - 為什麼爆紅：解決了運行大型 AI 模型對硬體要求過高的痛點，並強調跨平台（Intel/AMD/Nvidia/Apple）的部署便利性。
+  - 架構亮點：通用的推理引擎架構，針對主流消費級 GPU 與 SoC 進行了硬體層面的最佳化與抽象處理。
+  - 安全風險：未見明顯風險，但在本地執行模型時需注意模型權重來源的完整性與潛在惡意負載。
+
+- **[hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)** · GitHub · 開發工具
+  - 為什麼爆紅：實現了極低的技術門檻，僅需單張圖片即可執行即時人臉替換，滿足大眾對換臉技術的獵奇與應用需求。
+  - 架構亮點：整合即時影像處理 Pipeline 與單張影像特徵提取算法，以實現高效能的換臉渲染。
+  - 安全風險：極高的深偽 (Deepfake) 濫用風險，易被用於製作詐騙內容、未經同意的成人影像或散佈假訊息。
+
+- **[earendil-works/pi](https://github.com/earendil-works/pi)** · GitHub · AI Agent
+  - 為什麼爆紅：提供整合式 Agent 開發環境，簡化了從 API 管理到 TUI 互動與 CLI 程式碼生成的工作流，降低開發者門檻。
+  - 架構亮點：模組化設計，包含統一 LLM API 介面、Agent 執行迴圈邏輯及內建終端使用者介面 (TUI)。
+  - 安全風險：自動化編碼功能若未經嚴格沙盒隔離，可能執行惡意程式碼或導致系統檔案被竄改。
+
 ## 2026-12-24
 
 - **[Shellvetica](https://eieio.games/shellvetica/)** · HN · HN 新聞
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：標榜具備「不會被封鎖」的自主瀏覽器能力，觸動了使用者對於 AI 爬蟲與代理自動化操作的強烈需求。
   - 架構亮點：資料不足
   - 安全風險：極高濫用風險，極易被用於規避網站反爬蟲機制、惡意刷流量或進行大規模自動化爬蟲攻擊。
-
-- **[virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill)** · GitHub · Skills / Claude
-  - 為什麼爆紅：將技術書內容直接轉化為 Claude Code 可使用的「技能庫」，實現個人化 AI 輔助學習與實作流程的自動化。
-  - 架構亮點：資料不足
-  - 安全風險：可能涉及技術書籍版權問題，且若處理包含 API 金鑰或內部架構的技術 PDF，存在將敏感資訊匯入 AI 工具的風險。
-
-- **[t8y2/dbx](https://github.com/t8y2/dbx)** · GitHub · AI Agent
-  - 為什麼爆紅：以 Rust 打造極致輕量（25MB），整合 AI 輔助與 MCP 標準，解決開發者需切換多種資料庫工具的痛點。
-  - 架構亮點：支援 100+ 資料庫類型、提供 Desktop/Docker/CLI 多型態部署，並內建 Model Context Protocol (MCP) 實現 AI 深度整合。
-  - 安全風險：作為資料庫管理工具，若加密儲存金鑰機制薄弱，可能導致多個線上資料庫連線資訊被一併洩漏。
-
-- **[VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex)** · GitHub · 其他
-  - 為什麼爆紅：解決傳統 RAG 對向量資料庫的過度依賴，透過推理能力直接對文件進行索引，降低技術複雜度與建置門檻。
-  - 架構亮點：不使用向量索引的推理導向 RAG（Vectorless, Reasoning-based RAG）架構，強調語意理解而非純粹的向量相似度匹配。
-  - 安全風險：若推理引擎處理權限控管不足，可能導致機敏文件內容在未授權情況下被模型提取與索引。
-
-## 2026-09-30
-
-- **[GPT 6.1 Sol: Near-Astra intelligence for a fifth of the price](https://openai.com/index/introducing-gpt-6-1-sol/)** · HN · HN 新聞
-  - 為什麼爆紅：OpenAI 發布的高性價比模型，以極低的成本提供接近 Astra 的智能水準，對企業與開發者產生強烈的算力成本誘因。
-  - 架構亮點：針對推理成本進行深度優化，透過模型壓縮或架構改良達成高效能與低預算比。
-  - 安全風險：價格下調導致 AI 使用門檻降低，可能加劇自動化垃圾內容產生、大規模釣魚攻擊或自動化欺詐風險。
-
-- **[feitangyuan/onetake](https://github.com/feitangyuan/onetake)** · GitHub · AI Agent
-  - 為什麼爆紅：結合 Claude Agent 實現自動化分鏡與連續運鏡，能大幅降低影片行銷與產品展示的製作成本。
-  - 架構亮點：利用 Claude Agent 作為核心控制器，配合「預言機（oracle）」模型測量鏡頭連續性，達成一鏡到底的生成邏輯。
-  - 安全風險：AI 自動生成內容易被濫用於製作 Deepfake 或誤導性行銷影片，存在內容真實性驗證問題。
-
-- **[shihabal3amri/DiPlay](https://github.com/shihabal3amri/DiPlay)** · GitHub · 其他
-  - 為什麼爆紅：解決了 Android 車機原生不支援 CarPlay 的市場需求，支援有線與無線接入，具備高實用性。
-  - 架構亮點：基於 Kotlin 開發，實現了 CarPlay 協議棧在 Android 設備上的模擬與封包轉換。
-  - 安全風險：車載系統涉及駕駛安全，第三方實作若延遲過高或系統崩潰，可能分散駕駛注意力或影響車輛核心功能。
