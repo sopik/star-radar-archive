@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-26
+
+- **[khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)** · GitHub · 資安
+  - 為什麼爆紅：將 AI 導入滲透測試流程，涵蓋 AST 枚舉、參數 fuzzing 等自動化攻擊向量，大幅縮短資安評估的技術門檻。
+  - 架構亮點：整合 AST 靜態分析與動態模糊測試（Fuzzing），並支援多格式報告輸出（SARIF/JSON/DOCX）。
+  - 安全風險：該工具具有高度攻擊性，若遭濫用可能導致大規模自動化漏洞掃描或對未經授權目標執行攻擊。
+
+- **[adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert)** · GitHub · Skills / Claude
+  - 為什麼爆紅：將 Claude Code 應用於具體的商業決策（付費牆與定價），精準對接了開發者與產品經理將 AI 變現的直接需求。
+  - 架構亮點：整合 LLM 進行資料決策分析，並結合 CI/CD 工作流實現價格策略的自動化部署與回滾。
+  - 安全風險：若決策邏輯被反向工程或操縱，可能導致價格策略錯誤，產生營收損失或暴露敏感定價數據。
+
+- **[fursonek/smooth](https://github.com/fursonek/smooth)** · GitHub · 其他
+  - 為什麼爆紅：針對 Windows 11 系統 UI 進行深度自定義，以 Rust 高效能優勢改善系統列與視窗切換體驗，符合客製化需求。
+  - 架構亮點：採用 Rust 編寫，強調效能與記憶體安全，與 Windows 原生 API 進行底層整合。
+  - 安全風險：需處理系統層級 Hook 或注入，若代碼處理不當可能導致系統崩潰或成為惡意程式入侵的切入點。
+
+- **[google-research/harness2](https://github.com/google-research/harness2)** · GitHub · AI Agent
+  - 為什麼爆紅：Google Research 的背書，加上 Harness 系列在模型評測與對齊領域的影響力，備受技術社群期待。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[anthropics/skills](https://github.com/anthropics/skills)** · GitHub · Skills / Claude
+  - 為什麼爆紅：作為 Anthropic 官方發布的 Agent 技能集，代表開發者能直接復用官方標準化行為模型，加速 AI 代理實作。
+  - 架構亮點：資料不足
+  - 安全風險：若技能庫包含未經嚴格驗證的外部執行權限，可能引發注入攻擊或繞過安全沙盒的行為。
+
+- **[stablyai/orca](https://github.com/stablyai/orca)** · GitHub · Skills / Claude
+  - 為什麼爆紅：提供統一介面整合多個頂級 AI Agent（如 Claude Code, Grok），解決用戶需頻繁切換訂閱或平台執行自動化任務的痛點。
+  - 架構亮點：支援跨裝置（桌面、行動端）與遠端執行時（Remote Runtime）的代理機器人集群管理架構。
+  - 安全風險：集中管理多個 API Key 與訂閱帳號，若遭遇攻擊可能導致大規模算力被盜用或帳號權限外洩。
+
 ## 2026-12-25
 
 - **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** · GitHub · 其他
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：作為知名工具 CodexApp 的生態擴充，解決了使用者對介面與功能體驗的進階需求，帶動現有用戶社群的擴展。
   - 架構亮點：使用 Rust 語言編寫，提供高性能的插件化擴充架構，優化原生應用的體驗。
   - 安全風險：外掛程式若未經官方安全審核，可能在執行時存取並洩漏使用者的 Codex 會話數據或 API 金鑰。
-
-- **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** · GitHub · 媒體／創作
-  - 為什麼爆紅：將大模型生成的文本轉化為短影音的自動化流程，精準擊中自媒體與內容創作者對高產量、低成本產出的需求。
-  - 架構亮點：整合 LLM 工作流與自動化視頻剪輯引擎，並利用 Python 串聯影像處理與合成模組。
-  - 安全風險：可能用於大量生產深偽內容（Deepfake）或低質量的垃圾訊息，面臨違反平台 AI 內容規範的潛在風險。
-
-- **[eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)** · GitHub · 其他
-  - 為什麼爆紅：將碎片化的生活生存指南高度結構化，並強調以期刊論文與官方文件為依據的實證主義，滿足大眾對資訊過濾的需求。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險。惟建議使用者對特定法律或醫學建議應諮詢專業人士，避免因時效性落差導致風險。
-
-- **[openclaw/openclaw](https://github.com/openclaw/openclaw)** · GitHub · AI Agent
-  - 為什麼爆紅：標榜跨 OS 與跨平台的 AI 自動化操作能力，切中開發者對「AI 代理主動執行任務」的需求，引發極高關注。
-  - 架構亮點：資料不足
-  - 安全風險：因涉及跨平台操作系統的權限控管，若 Agent 權限過大，存在被惡意腳本接管系統及外洩敏感數據的風險。
-
-## 2026-10-01
-
-- **[Gemini 4 Argon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/)** · HN · HN 新聞
-  - 為什麼爆紅：作為 Google Gemini 系列的新一代重大更新，開發者高度關注其在推理效率、上下文長度及模型效能的突破。
-  - 架構亮點：資料不足
-  - 安全風險：模型可能存在提示詞注入攻擊或輸出偏見內容，需考量企業級整合時的資料隱私與合規性風險。
-
-- **[Louis-CFM/coucou](https://github.com/Louis-CFM/coucou)** · GitHub · Skills / Claude
-  - 為什麼爆紅：提供 AI 代理開發的視覺化監控，藉由「桌面寵物」形式讓開發者隨時掌握 Claude Code 的執行狀態與進度。
-  - 架構亮點：採用 Swift 開發，透過作業系統 UI 層（macOS Notch 或 Windows 螢幕頂部）進行輕量級狀態同步與監測。
-  - 安全風險：未見明顯風險，但需確保其監控代理程序時不會誤觸或外洩開發環境中的機敏變數。
-
-- **[feder-cr/dots](https://github.com/feder-cr/dots)** · GitHub · AI Agent
-  - 為什麼爆紅：標榜具備「不會被封鎖」的自主瀏覽器能力，觸動了使用者對於 AI 爬蟲與代理自動化操作的強烈需求。
-  - 架構亮點：資料不足
-  - 安全風險：極高濫用風險，極易被用於規避網站反爬蟲機制、惡意刷流量或進行大規模自動化爬蟲攻擊。
