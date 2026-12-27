@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-27
+
+- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** · GitHub · 其他
+  - 為什麼爆紅：整合多種主流瀏覽器自動化框架功能於單一檔案，挑戰了傳統瀏覽器自動化工具的臃腫架構，展現極高技術壓縮效率。
+  - 架構亮點：以單一檔案實現無頭瀏覽器架構，整合了 HTML 解析、Markdown 轉換、螢幕截圖及主流自動化庫之功能。
+  - 安全風險：由於整合了廣泛的自動化協議，若攻擊者惡意構造網頁內容，可能利用瀏覽器層級漏洞進行沙箱逃逸或遠端執行代碼。
+
+- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** · GitHub · 媒體／創作
+  - 為什麼爆紅：以極簡化技術棧（C語言）作為「程式碼優先」的製片工具，具備強烈技術實驗性質與極簡主義美學，引發開發者群體的技術獵奇。
+  - 架構亮點：使用 C 語言編寫的底層製片引擎，專注於透過程式碼邏輯實現影片生成與處理功能。
+  - 安全風險：C 語言編寫的處理器可能存在記憶體管理風險（如緩衝區溢位），若處理不受信任的外部輸入檔案可能導致漏洞。
+
+- **[xai-org/x-algorithm](https://github.com/xai-org/x-algorithm)** · GitHub · 其他
+  - 為什麼爆紅：滿足大眾對社交平台演算法的審查心理，且開源行為提升了平台演算法的透明度與公信力，吸引技術人員與一般用戶關注。
+  - 架構亮點：以 Rust 語言開發，著重於高效能的推薦邏輯處理與大規模資料集的即時評分機制。
+  - 安全風險：演算法透明化可能導致惡意使用者針對權重邏輯進行操作，進而影響平台內容生態的公平性與資訊流操縱。
+
+- **[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** · GitHub · 其他
+  - 為什麼爆紅：打破了影視創作依賴影像生成模型的現狀，利用提示詞與程式碼驅動創作，不僅具備高度可控性，更展現了 AI 應用的新途徑。
+  - 架構亮點：利用 Claude Opus 5.5 模型驅動程式碼生成，透過提示詞編碼風格，不依賴傳統大型影像生成模型。
+  - 安全風險：未見明顯風險
+
+- **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** · GitHub · AI Agent
+  - 為什麼爆紅：結合了確定性靜態分析與 LLM Agent，解決了企業級程式碼審查中自動化與精確度難以平衡的痛點，且經阿里巴巴內部驗證。
+  - 架構亮點：採用混合架構（Hybrid Architecture），結合決定性流程管線與 LLM Agent，支援多語言規則集及主流模型接口。
+  - 安全風險：處理程式碼時若將敏感邏輯傳送至雲端 API，可能引發企業機密外洩；此外，自動化審查建議可能引入偽陽性漏洞。
+
+- **[eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter)** · GitHub · 其他
+  - 為什麼爆紅：回應了當前社會對高壓生活的焦慮，透過結構化、實證導向的知識整理，降低了民眾獲取專業建議與生存技能的認知門檻。
+  - 架構亮點：資料不足
+  - 安全風險：醫療與法律建議具高度敏感性，若資訊未及時更新或存在內容偏差，可能誤導使用者造成實質財產或健康損失。
+
 ## 2026-12-26
 
 - **[khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)** · GitHub · 資安
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：強調 AI 代理在多平台上跨應用（文字、通話、Slack）的無縫作業能力，滿足自動化辦公流程的極致需求。
   - 架構亮點：資料不足
   - 安全風險：這類代理擁有存取通訊與會議的權限，若遭劫持可能導致機密會議內容洩漏或執行未經授權的操作。
-
-- **[tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)** · GitHub · 其他
-  - 為什麼爆紅：整合 34 個免費 LLM 提供商，提供統一 API 端點並具備自動故障轉移機制，極大降低開發者的 API 接入成本。
-  - 架構亮點：實現了智慧路由引擎與自動故障轉移（failover）機制，將碎片化的免費接口轉化為標準化 OpenAI API 協議格式。
-  - 安全風險：濫用免費額度可能引發服務端封禁；若密鑰加密機制薄弱，存在密鑰洩漏與被惡意繞過使用的風險。
-
-- **[colbymchenry/codegraph](https://github.com/colbymchenry/codegraph)** · GitHub · AI Agent
-  - 為什麼爆紅：標榜 100% 本地運作且預先構建代碼知識圖譜，能顯著降低代理模型（Agent）所需的 Token 消耗與工具調用次數。
-  - 架構亮點：將原始碼轉換為向量化知識圖譜並實現變更自動同步，支援多種 AI 開發環境與代理工具的查詢接口。
-  - 安全風險：若圖譜解析器處理惡意建構的代碼檔案，可能導致路徑遍歷或拒絕服務風險。
-
-- **[modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)** · GitHub · AI Agent
-  - 為什麼爆紅：提供統一標準介面，解決 AI 模型與各種數據源（如資料庫、檔案系統）整合的碎片化難題，降低開發成本。
-  - 架構亮點：採用客戶端-伺服器模型，定義了標準化協議（MCP），允許 LLM 以通用方式掛載與訪問不同的數據源。
-  - 安全風險：若 Server 未做權限隔離，LLM 可能透過協議越權讀取敏感數據或執行異常寫入操作。
-
-## 2026-10-02
-
-- **[kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill)** · GitHub · Skills / Claude
-  - 為什麼爆紅：將設計邏輯與 SVG 工藝標準化並匯入 AI 模型，大幅簡化 AI 輔助設計的流程，對非專業設計師極具吸引力。
-  - 架構亮點：建立了一套結構化的 Prompt Engineering 與 SVG 工具庫映射機制，強化 AI 生成 Logo 的技術可行性。
-  - 安全風險：生成的 SVG 內容若引用授權不明的圖庫資源，可能產生版權侵權糾紛。
-
-- **[rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder)** · GitHub · AI Agent
-  - 為什麼爆紅：結合 AI Agent 與逆向工程技術，將枯燥的遊戲 Mod 製作流程 AI 化，極大降低了對 PC 遊戲進行修改與二次創作的門檻。
-  - 架構亮點：結合 MCP (Model Context Protocol) 框架與 LLM，整合逆向工程工具鏈與 fal 生成模型進行遊戲資產處理。
-  - 安全風險：可能繞過防作弊系統（Anti-cheat），引發遊戲商封號風險，或被利用於植入惡意代碼至 Mod 檔案中。
-
-- **[BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus)** · GitHub · 其他
-  - 為什麼爆紅：作為知名工具 CodexApp 的生態擴充，解決了使用者對介面與功能體驗的進階需求，帶動現有用戶社群的擴展。
-  - 架構亮點：使用 Rust 語言編寫，提供高性能的插件化擴充架構，優化原生應用的體驗。
-  - 安全風險：外掛程式若未經官方安全審核，可能在執行時存取並洩漏使用者的 Codex 會話數據或 API 金鑰。
