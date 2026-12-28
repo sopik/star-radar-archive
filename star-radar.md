@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-28
+
+- **[Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)** · HN · HN 新聞
+  - 為什麼爆紅：探討技術圈壟斷與門檻封閉化，直指當前硬體與軟體封閉化趨勢對開發者未來影響，引發工程師群體焦慮共鳴。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[jualatikah/rob](https://github.com/jualatikah/rob)** · GitHub · 其他
+  - 為什麼爆紅：因名稱簡短、來源不明確，可能被作為測試專案或佔位符，其爆紅主要源於社群的好奇心驅動。
+  - 架構亮點：資料不足
+  - 安全風險：來源不明的熱門儲存庫可能隱藏惡意腳本，若包含執行檔或安裝腳本應謹慎評估。
+
+- **[User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator)** · GitHub · 媒體／創作
+  - 為什麼爆紅：精準鎖定 NSFW（成人內容）AI 生成市場，透過分類評比提供成人內容創作者與使用者搜尋清單，滿足灰色地帶需求。
+  - 架構亮點：資料不足
+  - 安全風險：存在高度潛在濫用，包括製作非意願的合成色情內容，以及相關網站可能帶有惡意軟體或釣魚風險。
+
+- **[arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter)** · GitHub · 媒體／創作
+  - 為什麼爆紅：使用者對於AI生成工具的審查機制感到厭倦，尋求無限制的生成環境，此類標註「無過濾」的清單具有高度市場吸引力。
+  - 架構亮點：資料不足
+  - 安全風險：容易被濫用於製作 Deepfake 虛假影音、散佈仇恨言論或非法生成成人內容，缺乏安全防護邊界。
+
+- **[KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)** · GitHub · 開發工具
+  - 為什麼爆紅：將複雜程式碼轉化為互動式知識圖譜，透過視覺化降低開發者理解大型專案邏輯的認知負荷，整合多種主流 AI 工具。
+  - 架構亮點：結合圖論與 AI 分析技術，將原始碼解析為節點與邊，支援與多種 CLI 及開發者工具進行介面串接。
+  - 安全風險：在處理私有程式碼庫時，若未妥善隔離可能導致程式碼結構外洩，增加企業敏感資訊暴露風險。
+
+- **[openai/whisper](https://github.com/openai/whisper)** · GitHub · 媒體／創作
+  - 為什麼爆紅：開源了高效、泛化能力強的語音轉文字模型，大幅降低語音識別技術的門檻與成本，並支援多語言轉錄。
+  - 架構亮點：採用 Encoder-Decoder Transformer 架構，以大規模弱監督學習（Weak Supervision）於 68 萬小時的語音數據進行訓練。
+  - 安全風險：可能被用於大規模監控語音內容，或因自動轉錄誤判導致傳播錯誤資訊。
+
 ## 2026-12-27
 
 - **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** · GitHub · 其他
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：結合視覺風格模仿與 AI 協作編排，允許使用者透過對話式 AI 參與影片創作的規劃與審閱。
   - 架構亮點：整合 Claude Code 或 Codex 執行編碼與多代理協作（Multi-Agent），實現影片風格分析與生成。
   - 安全風險：涉及視覺媒體處理，可能存在著作權侵權疑慮，且 AI 生成影片易被濫用於深度偽造。
-
-- **[nanaism/yomiyasu](https://github.com/nanaism/yomiyasu)** · GitHub · 其他
-  - 為什麼爆紅：精準切入「AI 產生的日文語氣生硬」這一細分市場，提供自動化校對與自然化優化功能。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[getsentry/sentry](https://github.com/getsentry/sentry)** · GitHub · 其他
-  - 為什麼爆紅：作為業界標準的開源監控方案，其強大的錯誤追蹤與效能監控生態系已深植於開發者工作流中。
-  - 架構亮點：採用分散式系統架構處理大規模即時異常事件，支援多語言 SDK 聚合並提供完整的堆疊追蹤分析。
-  - 安全風險：若部署於內部網路，需注意監控數據中可能包含敏感的客戶隱私資料或洩露系統內部錯誤詳情。
-
-- **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** · GitHub · AI Agent
-  - 為什麼爆紅：解決了 AI Agent 獲取即時網路資訊需支付高額 API 費用的痛點，透過統一 CLI 介面直接爬取各大主流社群平台。
-  - 架構亮點：整合多平台爬蟲（Twitter/Reddit/GitHub等）與 CLI 統一調用介面，針對免 API 費用進行優化。
-  - 安全風險：大量爬取社群平台數據易觸發網站防爬機制（WAF），並可能涉及違反各平台的服務條款（ToS）。
-
-## 2026-10-03
-
-- **[wy51ai/floorplan-3d](https://github.com/wy51ai/floorplan-3d)** · GitHub · 其他
-  - 為什麼爆紅：針對 3D 空間設計領域，解決平面圖轉 3D 模型的自動化視覺需求，是空間數據處理類的熱門工具。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[yihui-dev/awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos)** · GitHub · 媒體／創作
-  - 為什麼爆紅：作為 Claude Opus 5.5 生成內容的展示與 Prompt 學習中心，滿足開發者與內容創作者對高品質 AI 影音製程的強烈需求。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[CopilotKit/OpenDots](https://github.com/CopilotKit/OpenDots)** · GitHub · AI Agent
-  - 為什麼爆紅：強調 AI 代理在多平台上跨應用（文字、通話、Slack）的無縫作業能力，滿足自動化辦公流程的極致需求。
-  - 架構亮點：資料不足
-  - 安全風險：這類代理擁有存取通訊與會議的權限，若遭劫持可能導致機密會議內容洩漏或執行未經授權的操作。
