@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-29
+
+- **[Time to DeClaude](https://de-claude.net/)** · HN · HN 新聞
+  - 為什麼爆紅：反映了社群對單一 AI 供應商（如 Anthropic/Claude）依賴的反思與「反壟斷」情緒，該項目名稱具煽動性，容易引發對 AI 生態去中心化的討論。
+  - 架構亮點：資料不足
+  - 安全風險：可能作為資訊操弄的工具，或引導使用者遷移至安全性未經證實的替代服務，存在資料外洩或服務中斷風險。
+
+- **[canaone-ca/canada-one](https://github.com/canaone-ca/canada-one)** · GitHub · 其他
+  - 為什麼爆紅：整合了多項生活應用（交通、天氣等），針對特定地理區域（加拿大）提供雙語服務，解決了新移民或當地居民的資訊聚合需求。
+  - 架構亮點：資料不足
+  - 安全風險：若應用程式涉及接入第三方地圖或位置 API，需注意個人隱私資料與 API Key 的妥善管理。
+
+- **[rysana-os/ftlc](https://github.com/rysana-os/ftlc)** · GitHub · 其他
+  - 為什麼爆紅：作為一個全新的 C/C++ 編譯器，在開發工具領域具有較高的技術指標意義，吸引了關注底層語言編譯優化與工具鏈建構的社群目光。
+  - 架構亮點：資料不足
+  - 安全風險：未見明顯風險
+
+- **[LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)** · GitHub · Skills / Claude
+  - 為什麼爆紅：針對 Claude Code 的限制提供繞過手段，其「反檢測」功能吸引了希望規避服務限制或進行逆向工程的開發者群體。
+  - 架構亮點：基於 JavaScript 的桌面端插件框架，透過注入機制與反檢測模組實現對主程序行為的監控與干擾。
+  - 安全風險：涉及規避商業軟體保護機制，可能面臨嚴重的法律風險，且插件程式碼可能遭植入惡意邏輯，存在高度資安隱憂。
+
+- **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** · GitHub · AI Agent
+  - 為什麼爆紅：為 RAG（檢索增強生成）流程提供高品質的資料預處理，將複雜的 PDF 或 Office 文件轉化為 LLM 友善格式，直接緩解了模型輸入品質低落的問題。
+  - 架構亮點：支援多模態文件解析，包含版面分析、表格結構化識別及公式轉錄，專為 Agentic Workflow 的自動化管線設計。
+  - 安全風險：未見明顯風險
+
+- **[Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)** · GitHub · AI Agent
+  - 為什麼爆紅：解決了 AI Agent 獲取即時公開數據的痛點，透過統一 CLI 介面串接多平台且無需支付昂貴的 API 費用，符合開發者對低成本數據獲取的需求。
+  - 架構亮點：資料不足
+  - 安全風險：自動化大量抓取社群平台內容可能觸發反爬蟲機制或違反服務條款，導致 IP 被封禁或帳號停權。
+
 ## 2026-12-28
 
 - **[Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)** · HN · HN 新聞
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：打破 AI 文字對話限制，利用 HTML 的排版能力將複雜的邏輯分析結果可視化，大幅提升長內容的可讀性與組織性。
   - 架構亮點：實現 AI 輸出結構化資料轉換為單頁 HTML 應用（SPA）的轉換邏輯，允許在對話窗內渲染即時資訊圖表或排版文件。
   - 安全風險：若 HTML 內容由 AI 直接產生並於本地渲染，可能因跨站腳本攻擊（XSS）導致執行惡意程式碼的風險。
-
-- **[facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk)** · GitHub · 其他
-  - 為什麼爆紅：Meta 官方孵化項目吸引關注，降低了開發者構建腦機接口（BCI）設備配套應用的門檻，具有開發硬體生態的先發優勢。
-  - 架構亮點：由 C 語言編寫，提供底層設備交互 API，旨在優化硬體感測數據的低延遲處理與即時傳輸。
-  - 安全風險：涉及生理數據採集，若未妥善處理原始 EEG 訊號傳輸加密或隱私遮蔽，存在重大的生物特徵隱私外洩隱患。
-
-- **[OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut)** · GitHub · 媒體／創作
-  - 為什麼爆紅：CapCut 在創作工具市場佔有率高，開源替代品滿足了用戶對隱私保護、無付費訂閱限制以及本地化運行的強烈剛需。
-  - 架構亮點：基於 TypeScript 開發，預計封裝了高效能影像處理庫（如 FFmpeg/WebAssembly），提供類似商業剪輯軟體的圖形介面與軌道編輯系統。
-  - 安全風險：影像處理軟體處理本地媒體檔案，若未嚴格控管外部插件權限，可能存在遠端程式碼執行（RCE）的安全漏洞。
-
-- **[thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)** · GitHub · Skills / Claude
-  - 為什麼爆紅：解決了 AI Agent 長期記憶碎片化的痛點，透過自動壓縮歷史會話注入上下文，顯著提升了跨會話的任務連續性與關聯度。
-  - 架構亮點：採用會話歷史捕捉、AI 摘要壓縮機制，並設計了跨多平台（Claude Code, Gemini, Copilot 等）的通用上下文注入層。
-  - 安全風險：自動儲存並壓縮用戶歷史互動，若本地儲存未加密，極易導致敏感的程式碼庫或個人對話紀錄洩露。
-
-## 2026-10-04
-
-- **[Kolibri: A Sovereign Open-Weight Model](https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/)** · HN · HN 新聞
-  - 為什麼爆紅：強調「主權（Sovereign）」概念的開源權重模型，回應了歐洲對於 AI 技術自主與隱私監管的強烈需求。
-  - 架構亮點：資料不足
-  - 安全風險：開源模型權重可能遭惡意微調以繞過安全圍欄，需建立審計機制確保符合地緣法律規範。
-
-- **[CAPCOM-TD-OSS/REDox](https://github.com/CAPCOM-TD-OSS/REDox)** · GitHub · 其他
-  - 為什麼爆紅：由遊戲大廠 Capcom 開源，為 .NET 環境提供高效能結構化資料引擎，具備工業級應用背書。
-  - 架構亮點：基於 Token 的高效結構化資料處理，針對遊戲引擎的高頻數據傳輸與解析需求進行極致效能優化。
-  - 安全風險：未見明顯風險
-
-- **[edenfunf/reelmimic](https://github.com/edenfunf/reelmimic)** · GitHub · Skills / Claude
-  - 為什麼爆紅：結合視覺風格模仿與 AI 協作編排，允許使用者透過對話式 AI 參與影片創作的規劃與審閱。
-  - 架構亮點：整合 Claude Code 或 Codex 執行編碼與多代理協作（Multi-Agent），實現影片風格分析與生成。
-  - 安全風險：涉及視覺媒體處理，可能存在著作權侵權疑慮，且 AI 生成影片易被濫用於深度偽造。
