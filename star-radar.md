@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-30
+
+- **[Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)** · HN · HN 新聞
+  - 為什麼爆紅：Google 公開發布關於測試環境外洩的資安事件報告，引發社群對 AI 開發管線安全與內部測試流程的廣泛討論。
+  - 架構亮點：資料不足
+  - 安全風險：反映了 AI 供應鏈中測試數據與環境隔離的脆弱性，顯示內部研發工具鏈可能成為資料外洩的突破口。
+
+- **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** · GitHub · AI Agent
+  - 為什麼爆紅：透過集成多款熱門 AI 模型與 Google Flow，大幅降低了 AI 創作視覺內容的技術門檻，填補了 agent 到生成工具的串接市場。
+  - 架構亮點：利用 MCP/REST 介面協議實現代理模型與 Google Flow 服務之間的自動化工作流串接。
+  - 安全風險：涉及 API 金鑰與服務帳號的授權管理，若安全配置失當，可能導致第三方服務帳戶被盜用或濫用。
+
+- **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** · GitHub · 其他
+  - 為什麼爆紅：允許在 Android 手機上直接執行 Windows 程式，且無需重型虛擬機，滿足了跨平台執行 Desktop 軟體的需求。
+  - 架構亮點：採用使用者模式（user-mode）NT 核心架構，結合 Windows 原生轉譯器實現 ARM64 與 x86/x64 的跨指令集運行。
+  - 安全風險：作為使用者模式核心實現，其安全性取決於對 Windows API 映射的健全性，可能存在權限逃逸風險。
+
+- **[zhinea/tinydroid](https://github.com/zhinea/tinydroid)** · GitHub · 其他
+  - 為什麼爆紅：極致的輕量化設計（50MB RAM 運作），能在瀏覽器與多平台上執行 Android App，挑戰傳統虛擬化技術限制。
+  - 架構亮點：不使用傳統虛擬機（VM），透過單一執行緒模式（single process）實現 Android 應用容器化執行。
+  - 安全風險：繞過虛擬化隔離層運行應用程式，可能增加宿主機遭受惡意 App 攻擊或越獄的潛在風險。
+
+- **[langchain-ai/deepagents](https://github.com/langchain-ai/deepagents)** · GitHub · AI Agent
+  - 為什麼爆紅：由 LangChain 官方推出的代理開發框架，解決了當前 AI Agent 開發環境零散的痛點，成為構建代理的標準化選擇。
+  - 架構亮點：提供整合式的代理開發環境（harness），簡化了複雜任務自動化的編排流程與環境配置。
+  - 安全風險：Agent 自動化執行任務時，若權限控制不當，可能導致 LLM 被利用執行未經授權的系統操作或資料外洩。
+
+- **[usestrix/strix](https://github.com/usestrix/strix)** · GitHub · 資安
+  - 為什麼爆紅：資安領域對自動化滲透測試工具需求高，開源 AI 驅動的檢測方案能降低技術門檻，吸引開發者與白帽駭客關注。
+  - 架構亮點：資料不足
+  - 安全風險：該工具具備攻擊模擬能力，若遭濫用可能被用於未經授權的滲透測試或惡意漏洞挖掘。
+
 ## 2026-12-29
 
 - **[Time to DeClaude](https://de-claude.net/)** · HN · HN 新聞
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：滿足企業對輕量級、開源 CRM 解決方案的迫切需求，降低了企業管理客戶數據的門檻與授權成本。
   - 架構亮點：資料不足
   - 安全風險：作為客戶關係管理系統，若未妥善處理訪問控制、數據加密及 SQL 注入防禦，將面臨重大數據外洩風險。
-
-- **[storytold/photocraft](https://github.com/storytold/photocraft)** · GitHub · 其他
-  - 為什麼爆紅：以 Rust 重寫專業圖形處理軟體 Adobe Photoshop 的構想極具挑戰性，吸引了追求效能與記憶體安全的開源開發者關注。
-  - 架構亮點：完全使用 Rust 編寫，強調記憶體安全性與高效能運算，旨在擺脫對傳統 C++ 遺留代碼的依賴。
-  - 安全風險：若涉及複雜的檔案格式解析（如 PSD），處理惡意構造的檔案時可能出現緩衝區溢位或邏輯漏洞。
-
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** · GitHub · 其他
-  - 為什麼爆紅：受惠於 T3 Stack 生態系的熱度，開發者對全端 TypeScript 整合方案的需求強勁，短期內吸引大量關注。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[caddyserver/caddy](https://github.com/caddyserver/caddy)** · GitHub · 其他
-  - 為什麼爆紅：提供原生自動化 HTTPS (Let's Encrypt 整合) 與簡單的設定格式，解決了傳統 Web Server 配置繁瑣的痛點。
-  - 架構亮點：基於 Go 語言編寫，具備高度模組化架構，原生支援 HTTP/3，並透過中間件 (Middleware) 實現功能擴充。
-  - 安全風險：配置不當可能導致敏感資訊外洩；作為邊緣網路服務，若未更新核心組件，存在遭漏洞利用的風險。
-
-## 2026-10-05
-
-- **[Tell HN: Bob Cringely has died](https://news.ycombinator.com/item?id=49949438)** · HN · HN 新聞
-  - 為什麼爆紅：Bob Cringely 作為資深技術評論家與矽谷傳奇記者，其逝世引發了科技界對個人電腦時代黃金歲月的回憶與追悼。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[nykooi1/vibe-wise](https://github.com/nykooi1/vibe-wise)** · GitHub · Skills / Claude
-  - 為什麼爆紅：將 AI 從「代碼代筆者」轉型為「互動式導師」，迎合了開發者在輔助編程過程中渴望學習與理解代碼邏輯的需求。
-  - 架構亮點：以 Claude Code 插件形式運作，透過攔截與分析生成式代碼過程，即時生成解釋性輔助教學內容。
-  - 安全風險：未見明顯風險，但需留意 AI 生成的教學說明可能包含誤導性的程式設計建議或不安全的最佳實踐。
-
-- **[QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html)** · GitHub · 媒體／創作
-  - 為什麼爆紅：打破 AI 文字對話限制，利用 HTML 的排版能力將複雜的邏輯分析結果可視化，大幅提升長內容的可讀性與組織性。
-  - 架構亮點：實現 AI 輸出結構化資料轉換為單頁 HTML 應用（SPA）的轉換邏輯，允許在對話窗內渲染即時資訊圖表或排版文件。
-  - 安全風險：若 HTML 內容由 AI 直接產生並於本地渲染，可能因跨站腳本攻擊（XSS）導致執行惡意程式碼的風險。
