@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2026-12-31
+
+- **[DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels)** · GitHub · AI Agent
+  - 為什麼爆紅：結合 AI Agent 技能與即時 3D 光影，解決了傳統像素藝術在現代遊戲引擎中表現力不足的痛點。
+  - 架構亮點：Python 工具庫與 Godot 引擎深度整合，實現像素層級的動態照明與氣象模擬。
+  - 安全風險：AI 自動化腳本若未受限，可能在遊戲環境中進行惡意執行，或被利用於生成具備混淆特性的遊戲資產。
+
+- **[constantterm/gln](https://github.com/constantterm/gln)** · GitHub · 其他
+  - 為什麼爆紅：使用 Lean 語言開發，在形式化驗證領域具備高關注度，針對複雜邏輯的數學證明或程式驗證。
+  - 架構亮點：資料不足。
+  - 安全風險：未見明顯風險。
+
+- **[NarYuki/Droidmony](https://github.com/NarYuki/Droidmony)** · GitHub · 其他
+  - 為什麼爆紅：實現了在 Android 上無 Root、無 VM 原生運行 HarmonyOS 應用的技術突破，跨系統相容性需求極高。
+  - 架構亮點：利用 Kotlin 在用戶空間解析並映射系統 API，繞過傳統虛擬化技術，達成輕量級運行。
+  - 安全風險：透過 Hook 或封裝系統接口運行，可能導致沙盒隔離失效，敏感數據存在被跨應用竊取的風險。
+
+- **[storytold/photocraft](https://github.com/storytold/photocraft)** · GitHub · 其他
+  - 為什麼爆紅：完全以 Rust 重寫高性能照片編輯器，吸引追求系統效能與記憶體安全、厭倦 Electron 臃腫架構的開發者。
+  - 架構亮點：純 Rust 實作，摒棄依賴大型框架，從底層構建影像渲染與編輯邏輯。
+  - 安全風險：原生代碼處理複雜影像格式時，若記憶體邊界檢查不足，仍可能存在緩衝區溢位等傳統系統級漏洞。
+
+- **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)** · GitHub · AI Agent
+  - 為什麼爆紅：將單純的 RAG 引擎進化為「Agent 原生資料庫」，解決了企業部署知識庫時的語意檢索與上下文管理痛點。
+  - 架構亮點：使用 Go 開發，整合複雜的 RAG 流程，將資料管理與 Agent 互動深度耦合。
+  - 安全風險：資料庫可能存有大量機密文檔，若檢索權限控管不當，可能導致內部資料透過 Agent 被越權洩漏。
+
+- **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** · GitHub · AI Agent
+  - 為什麼爆紅：解決開發者對 AI 生成程式碼品質（AI slop）的焦慮，提供標準化的「設計詞彙」進行程式碼審查與稽核。
+  - 架構亮點：基於 Rust 開發，強調為 AI Agent 提供結構化的程式碼規範與審查流程。
+  - 安全風險：可能作為自動化注入攻擊的工具，若對 AI 的審查邏輯過度信任，可能導致潛在的安全漏洞被自動化規避。
+
 ## 2026-12-30
 
 - **[Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)** · HN · HN 新聞
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：OpenAI 官方發佈並採用 Lean 語言，展現其對於形式化驗證（Formal Verification）與數學推理精準度的技術轉向。
   - 架構亮點：資料不足
   - 安全風險：未見明顯風險
-
-- **[earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)** · GitHub · AI Agent
-  - 為什麼爆紅：填補了 AI 生成模型與工業設計 CAD 軟體之間的工具鏈空白，讓 AI 代理人直接生成可製造的 3D 模型。
-  - 架構亮點：建立自然語言到 CAD 指令的映射模型，可能整合了 OpenCASCADE 或類似的幾何建模引擎以確保模型可編輯性。
-  - 安全風險：生成的 CAD 模型若包含錯誤幾何參數，可能導致硬體製造端的機械故障或生產損耗。
-
-- **[anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)** · GitHub · 其他
-  - 為什麼爆紅：緊跟 DeepSeek 生態熱度，提供桌面級整合方案，滿足開發者在本地環境高效呼叫 DeepSeek 模型及其外掛的需求。
-  - 架構亮點：全插件化架構設計，不僅擴展功能模組，連桌面本身也由插件構成，提供高度靈活的 UI 與功能擴展介面。
-  - 安全風險：插件生態若缺乏嚴格的代碼審核機制，惡意插件可能竊取本地執行環境的 API 金鑰或環境變數。
-
-- **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** · GitHub · AI Agent
-  - 為什麼爆紅：標榜提供「AI 代理人團隊」解決方案，滿足開發者對自動化業務流程與多代理人協作（Multi-Agent System）的高度需求。
-  - 架構亮點：模組化代理人架構，為不同任務配置專屬個性、專業知識及執行流程，具備模擬真實人類團隊分工的作業模式。
-  - 安全風險：代理人若取得過多系統執行權限（如文件讀寫或網路訪問），可能導致注入攻擊或敏感資料洩漏。
-
-## 2026-10-06
-
-- **[Anthropic reported diary entry to police, woman faces felony charge](https://www.techspot.com/news/114091-florida-woman-used-claude-diary-anthropic-reported-shoot.html)** · HN · HN 新聞
-  - 為什麼爆紅：涉及 AI 服務商對用戶隱私數據的監控與警務合作，引發了對於 AI 工具隱私邊界及數據審查義務的廣泛社會討論。
-  - 架構亮點：資料不足
-  - 安全風險：隱私權風險：用戶輸入的私人日記內容可能被自動監測機制觸發並轉交執法部門，使用者應警覺 AI 平台的數據處理政策。
-
-- **[chasmlol/SkyCraft](https://github.com/chasmlol/SkyCraft)** · GitHub · 其他
-  - 為什麼爆紅：結合《上古卷軸》與《Minecraft》兩大熱門遊戲 IP，透過 Mod 實現機制融合，精準擊中兩款遊戲的重疊玩家群體。
-  - 架構亮點：透過 SKSE (Skyrim Script Extender) 插件與 Fabric Mod 橋接，實現跨遊戲引擎的物理與物品交互機制。
-  - 安全風險：需載入第三方 Mod 與插件，若來源不明可能存在執行惡意腳本的風險；對遊戲檔案的修改亦可能導致穩定性問題。
-
-- **[kargulstudio/sales-crm](https://github.com/kargulstudio/sales-crm)** · GitHub · 其他
-  - 為什麼爆紅：滿足企業對輕量級、開源 CRM 解決方案的迫切需求，降低了企業管理客戶數據的門檻與授權成本。
-  - 架構亮點：資料不足
-  - 安全風險：作為客戶關係管理系統，若未妥善處理訪問控制、數據加密及 SQL 注入防禦，將面臨重大數據外洩風險。
