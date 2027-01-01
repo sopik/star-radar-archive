@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2027-01-01
+
+- **[andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot)** · GitHub · 其他
+  - 為什麼爆紅：整合 Clay Engine 引擎實現基於代碼的動態角色建模，展現了結合傳統前端與 3D 角色動畫的新型開發路徑。
+  - 架構亮點：利用 Clay Engine 進行渲染，透過 TypeScript 定義角色屬性與動畫邏輯，實現動態的編碼驅動視覺。
+  - 安全風險：未見明顯風險
+
+- **[colombo-77/Trapman](https://github.com/colombo-77/Trapman)** · GitHub · AI Agent
+  - 為什麼爆紅：針對 AI Agents 的自動化探測與滲透行為，提供了一個動態誘餌迷宮，滿足資安防禦對抗機器人的需求。
+  - 架構亮點：構建複雜的 honeypot 網路迷宮，透過路徑陷阱捕捉並隔離惡意 AI Agent 的探測請求。
+  - 安全風險：設定若不當，可能反被進階攻擊者利用為反射型攻擊的跳板，或因處理過多請求導致系統資源耗竭。
+
+- **[mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy)** · GitHub · 其他
+  - 為什麼爆紅：以科學化方式實現「物理模擬」的需求，結合 Python 針對特定視覺效果進行精細建模，吸引技術愛好者測試。
+  - 架構亮點：應用物理引擎演算法於 Python 環境，處理軟體碰撞與非線性運動規律，實現擬真的動畫效果。
+  - 安全風險：未見明顯風險
+
+- **[anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop)** · GitHub · AI Agent
+  - 為什麼爆紅：將 DeepSeek Harness 插件生態與桌面端結合，極致的模組化設計符合當前對 AI Agent 介面客製化的需求。
+  - 架構亮點：全模組化架構，桌面環境與應用功能均以「插件」形式存在，利於擴充與跨平台的生態系統整合。
+  - 安全風險：插件系統若缺乏嚴格的沙盒隔離機制，惡意插件可能直接存取用戶系統權限或竊取敏感資訊。
+
+- **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** · GitHub · 媒體／創作
+  - 為什麼爆紅：提出 Tokenizer-Free 的多語言語音生成架構，大幅簡化語音合成流程並提高聲音克隆的真實度。
+  - 架構亮點：採用 Tokenizer-Free 架構，省去傳統語音處理的符號化步驟，直接進行端到端的語音建模與生成。
+  - 安全風險：高度擬真的語音克隆技術極易被用於製作 Deepfake 詐騙音訊，具有嚴重的身份冒用風險。
+
+- **[coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)** · GitHub · Skills / Claude
+  - 為什麼爆紅：滿足開發者利用 Claude Code 與 AI Agent 進行商業自動化、成長駭客的需求，將「行銷策略」代碼化以提升工具效益。
+  - 架構亮點：資料不足
+  - 安全風險：生成的自動化行銷腳本可能被用於發送大量垃圾郵件或惡意廣告，造成平台帳號遭封禁。
+
 ## 2026-12-31
 
 - **[DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels)** · GitHub · AI Agent
@@ -2636,36 +2668,4 @@
 - **[Sharing AI progress in mathematics](https://openai.com/index/sharing-ai-progress-in-mathematics/)** · HN · HN 新聞
   - 為什麼爆紅：OpenAI 發佈數學 AI 進展直接影響科研範式，引發數學界與 AI 工程師對證明輔助與推理能力的高度關注。
   - 架構亮點：強化 AI 在形式化邏輯與嚴謹數學證明中的推理能力，並強調 AI 與數學家的協作框架。
-  - 安全風險：未見明顯風險
-
-- **[alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)** · GitHub · 其他
-  - 為什麼爆紅：簡化藝術動畫製作流程，透過代碼語法即可生成複雜藝術風格，降低了多媒體創作的專業技術門檻。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)** · GitHub · 其他
-  - 為什麼爆紅：打破遊戲平台封閉性，滿足使用者將 PS5 原生執行檔移植至開源平台（Linux/Windows）的需求。
-  - 架構亮點：資料不足
-  - 安全風險：涉及嚴重的著作權侵權與數位版權管理（DRM）破解，且可能因非官方移植導致惡意代碼注入風險。
-
-- **[morluto/rea](https://github.com/morluto/rea)** · GitHub · AI Agent
-  - 為什麼爆紅：自動化逆向工程需求龐大，利用 AI Agent 處理應用程式行為分析與二進位檔案，顯著降低技術門檻。
-  - 架構亮點：結合多個專用 AI Agent 進行解析、反編譯與模式識別，實現端到端的逆向自動化工作流。
-  - 安全風險：極高的惡意軟體分析濫用風險，若被用於自動化探勘私有軟體弱點或輔助編寫 exploit，將造成嚴重威脅。
-
-## 2026-10-07
-
-- **[deadinside28/bloodborne_pc](https://github.com/deadinside28/bloodborne_pc)** · GitHub · 開發工具
-  - 為什麼爆紅：回應了遊戲玩家長期以來要求《血源詛咒》移植至 PC 平台的巨大需求，具有高度的話題性與收藏價值。
-  - 架構亮點：資料不足
-  - 安全風險：這類非官方移植專案常被惡意程式開發者用於夾帶木馬，且涉及違反遊戲智慧財產權的法律風險。
-
-- **[Mistral Large 4](https://mistral.ai/news/mistral-large-4/\)** · HN · HN 新聞
-  - 為什麼爆紅：作為 Mistral 最新旗艦模型，其性能指標與對抗頂尖閉源模型的潛力在社群引起廣泛關注與效能討論。
-  - 架構亮點：資料不足
-  - 安全風險：大型語言模型常見的幻覺（Hallucination）或輸出不當偏見風險。
-
-- **[openai/math](https://github.com/openai/math)** · GitHub · 其他
-  - 為什麼爆紅：OpenAI 官方發佈並採用 Lean 語言，展現其對於形式化驗證（Formal Verification）與數學推理精準度的技術轉向。
-  - 架構亮點：資料不足
   - 安全風險：未見明顯風險
