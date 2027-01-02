@@ -2,6 +2,38 @@
 
 每日 bot 選入的 GitHub 新星與 Hacker News。由新到舊。
 
+## 2027-01-02
+
+- **[anomalyco/switchblade](https://github.com/anomalyco/switchblade)** · GitHub · 其他
+  - 為什麼爆紅：跨平台的原生鍵盤啟動器，標榜以特製語言（Blood）撰寫，高性能與跨作業系統體驗吸引了追求極致效能的開發者。
+  - 架構亮點：以 C 語言開發，具備高效率的系統級快捷指令攔截與執行引擎，針對低延遲呼叫進行優化。
+  - 安全風險：作為系統層級工具，若存在漏洞可能被用於鍵盤側錄（Keylogging）或攔截敏感輸入資訊。
+
+- **[WindySha/WinDroid](https://github.com/WindySha/WinDroid)** · GitHub · 其他
+  - 為什麼爆紅：實現了 Windows 10 Mobile 原生運行於 Android 且無需 Root 或虛擬機，技術突破極大，滿足懷舊與開發測試需求。
+  - 架構亮點：採用 ARM64 原生掛載技術，透過 App 層繞過虛擬化，直接調度 Android 核心資源執行 Windows 作業系統組件。
+  - 安全風險：底層權限存取可能導致 Android 系統架構不穩定，或被利用來繞過移動裝置的安全沙盒機制。
+
+- **[anomalyco/bleed](https://github.com/anomalyco/bleed)** · GitHub · AI Agent
+  - 為什麼爆紅：整合設計、影像編輯與即時著色器，並強調「支援 AI 代理」與「無需帳號」的便捷性，打破傳統設計軟體封閉體系。
+  - 架構亮點：基於瀏覽器開發，具備統一畫布渲染引擎，支援程式碼編輯與多種媒體混合處理的互動式架構。
+  - 安全風險：若開放瀏覽器直接執行惡意 Shader 或腳本，可能引發客戶端遠端代碼執行（RCE）風險。
+
+- **[boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)** · GitHub · 其他
+  - 為什麼爆紅：解決了遊戲機專有格式轉移至通用平台（Linux/Windows）的技術壁壘，對遊戲開發與模擬社群具有極高吸引力。
+  - 架構亮點：使用 C++ 開發，包含 PS5 可執行檔（ELF）的動態重新編譯或指令集翻譯層，以達成跨平台執行。
+  - 安全風險：涉及遊戲硬體保護機制的破解，可能面臨嚴重的法律風險及違反遊戲軟體版權協議。
+
+- **[soxoj/maigret](https://github.com/soxoj/maigret)** · GitHub · 其他
+  - 為什麼爆紅：整合全球超過 3 萬個網站的搜尋能力，能一鍵生成個人數位足跡檔案，滿足資訊收集與調查需求，技術門檻低。
+  - 架構亮點：基於 Python 的模組化爬蟲架構，支援針對特定使用者名稱進行大規模並行查詢與資料彙整。
+  - 安全風險：具高度隱私侵犯風險，易被用於惡意肉搜、網路霸凌或進行社交工程攻擊。
+
+- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** · GitHub · AI Agent
+  - 為什麼爆紅：由字節跳動開源，針對長週期任務設計，整合記憶、工具與子代理機制，能處理需數小時的複雜自動化工作，具備高度自主性。
+  - 架構亮點：包含沙盒執行環境、持久化記憶模組、多層級任務處理器，以及支援複雜工作流的消息網關架構。
+  - 安全風險：代理程式可能在未受控情況下執行惡意代碼，或因權限過高導致沙盒逃逸與敏感數據洩露。
+
 ## 2027-01-01
 
 - **[andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot)** · GitHub · 其他
@@ -2637,35 +2669,3 @@
   - 為什麼爆紅：將「逆向工程、重建、測試、修復」流程自動化，大幅降低軟體開發與二次開發的技術門檻。
   - 架構亮點：包含十一組針對 Claude 的自動化技能集，自動化程式碼剖析與生成邏輯，強調應用程式功能複製能力。
   - 安全風險：恐遭用於開發惡意軟體的變體（惡意複製），或未經授權反編譯商業閉源軟體造成智財權爭議。
-
-- **[nullmoth/nvidia-macos-driver](https://github.com/nullmoth/nvidia-macos-driver)** · GitHub · 其他
-  - 為什麼爆紅：滿足了 macOS 用戶長期渴求在 Apple 平台上使用高性能 NVIDIA GPU 的硬體支援需求，特別是在 macOS Sequoia 環境下。
-  - 架構亮點：利用 Rust 開發，針對 NVIDIA RTX 卡實作 Metal 驅動層，結合 OpenCore 實現非原廠硬體在 macOS 上的兼容。
-  - 安全風險：底層驅動涉及核心權限，若穩定性不足或含有惡意代碼，極易導致系統崩潰或 root 級別安全風險。
-
-- **[manaflow-ai/cmux](https://github.com/manaflow-ai/cmux)** · GitHub · AI Agent
-  - 為什麼爆紅：直接整合 AI 編碼 Agent 需求，透過 Ghostty 提供極致效能體驗，解決開發者在多工狀態下與 Agent 互動的窗口管理問題。
-  - 架構亮點：基於 Ghostty 終端架構，內建垂直標籤頁與針對 AI 代理的通知系統，具高度程式化設計。
-  - 安全風險：若與 AI Agent 深度整合，可能成為釣魚攻擊的入口，特別是若 Agent 具備執行 shell 命令的權限。
-
-- **[trycua/cua](https://github.com/trycua/cua)** · GitHub · AI Agent
-  - 為什麼爆紅：回應當前 AI Agent 領域對於大規模、跨平台電腦操作（Computer Use）自動化與訓練基準的需求，解決了閉源解決方案缺乏透明度的痛點。
-  - 架構亮點：採用 Rust 編寫，強調跨 OS 設備集群管理，具備針對 AI 訓練、評估與合成數據生成的基準測試架構。
-  - 安全風險：自動化操作系統權限極高，若遭惡意指令注入，可能導致系統檔案遭刪除或敏感資訊外洩。
-
-## 2026-10-08
-
-- **[mizorewww/x_gift_bot](https://github.com/mizorewww/x_gift_bot)** · GitHub · 開發工具
-  - 為什麼爆紅：自動化處理 X (Twitter) Premium 禮物兌換，利用腳本優勢搶佔稀缺資源，符合機器人刷取利益的驅動邏輯。
-  - 架構亮點：基於 Go 語言的高效能 CLI 工具，整合自動化登入、監控推文通知及即時兌換 API 接口。
-  - 安全風險：涉及自動化機器人違規行為，帳戶可能因異常頻率兌換而被鎖定，並有帳號憑證外洩風險。
-
-- **[Margaret Hamilton has died](https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007)** · HN · HN 新聞
-  - 為什麼爆紅：Margaret Hamilton 作為阿波羅登月計劃軟體工程先驅，其離世引發科技界對早期工程卓越性與軟體歷史的集體緬懷。
-  - 架構亮點：資料不足
-  - 安全風險：未見明顯風險
-
-- **[Sharing AI progress in mathematics](https://openai.com/index/sharing-ai-progress-in-mathematics/)** · HN · HN 新聞
-  - 為什麼爆紅：OpenAI 發佈數學 AI 進展直接影響科研範式，引發數學界與 AI 工程師對證明輔助與推理能力的高度關注。
-  - 架構亮點：強化 AI 在形式化邏輯與嚴謹數學證明中的推理能力，並強調 AI 與數學家的協作框架。
-  - 安全風險：未見明顯風險
